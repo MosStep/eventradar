@@ -1,44 +1,48 @@
 {
- "finishedAt": "2026-11-28T09:49:14.509Z",
+ "finishedAt": "2026-11-28T18:30:04.975Z",
  "runner": "github",
- "total": 17452,
- "upcoming": 8633,
- "added": 28,
- "pending": 16123,
- "withDate": 50,
+ "total": 17529,
+ "upcoming": 8708,
+ "added": 10,
+ "pending": 16938,
+ "withDate": 51,
  "withImage": 86,
  "withPrice": 13,
  "ai": {
-  "calls": 914,
-  "failed": 785,
-  "quota": [],
-  "billing": false,
-  "billingBy": [],
-  "billingText": "",
+  "calls": 94,
+  "failed": 45,
+  "quota": [
+   "txc_345f"
+  ],
+  "billing": true,
+  "billingBy": [
+   "tenixe"
+  ],
+  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait f",
   "errorSample": {
-   "tenixe": "empty completion (finish=stop)",
-   "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
+   "tenixe": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit ",
+   "aiu": "403: {\"error\":{\"message\":\"This API key has no active plan. Purchase a plan to continue.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"subscription_inacti"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 130,
-    "failed": 1
+    "calls": 82,
+    "failed": 33
    },
    "aiu": {
-    "calls": 784,
-    "failed": 784
+    "calls": 12,
+    "failed": 12
    }
   },
   "down": false,
-  "budget": true
+  "budget": false
  },
  "streak": {
   "rate": 0,
-  "failed": 2,
-  "billing": 0
+  "failed": 0,
+  "billing": 1
  },
  "problems": [
-  "เรียก AI ล้มเหลว 785/914 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe"
  ]
 }
