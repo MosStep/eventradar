@@ -131058,7 +131058,7 @@
    "movie"
   ],
   "summary_th": "รอบปฐมทัศน์หนังไทย คนเก็บผี พร้อมผู้กำกับแดนนี่-ออกไซด์ แปง ก่อนฉายจริง 5 พฤศจิกายน",
-  "image": "https://storage-wp.naewna.com/2026/09/IMG_3108.jpeg",
+  "image": "https://media.komchadluek.net/uploads/images/md/2026/09/JJP1tUkeFGkccLDomzbR.webp",
   "official": null,
   "sources": [
    {
@@ -131075,7 +131075,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.naewna.com/n/breaking/59382/",
-  "imageFrom": "https://www.naewna.com/n/breaking/59382/",
+  "imageFrom": "https://www.komchadluek.net/entertainment/movies/623089",
   "placeChecked": true,
   "imageHash": null,
   "regionTried": true,
@@ -382097,7 +382097,7 @@
    "concert"
   ],
   "summary_th": null,
-  "image": "https://p-u.popcdn.net/event_details/poster_squares/000/008/405/large/a24399486a3d1aeae6a1cb3aa0b65de4ed23640c.jpg?1583183466",
+  "image": null,
   "official": "https://www.eventpop.me/e/8405",
   "sources": [
    {
@@ -382115,7 +382115,7 @@
   "placeChecked": true,
   "imageTried": true,
   "imageFrom": null,
-  "imageTriedAt": "2026-11-28",
+  "imageTriedAt": "2026-11-29",
   "article": null,
   "verified": true,
   "imageOfficial": true
@@ -444506,7 +444506,7 @@
    "festival"
   ],
   "summary_th": "경희대·경기대·아주대 연합 AI·SW 페스티벌 개최",
-  "image": "http://www.bing.com/th?id=ONUT.xnEZ_y1a825gkQWOyT1xQg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.c4y00zhKoLkPlOin3dtEgA&pid=News",
   "official": null,
   "sources": [
    {
@@ -444521,10 +444521,10 @@
   "updated": "2026-11-16",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-16",
+  "imageTriedAt": "2026-11-29",
   "article": "https://www.mk.co.kr/news/business/12209869",
-  "imageFrom": "https://www.mk.co.kr/news/business/12209869",
-  "imageHash": "7ac8b0d7d573b1a9",
+  "imageFrom": "https://www.kyeonggi.com/article/20261118580581",
+  "imageHash": "45d9aecc2f1df1a3",
   "placeChecked": true
  },
  {
@@ -447810,6 +447810,42 @@
   "imageFrom": "https://www.sanook.com/music/2476721/",
   "imageHash": "0f5584d830ada068",
   "placeChecked": true,
+  "verified": true
+ },
+ {
+  "id": "d608072ce3a1",
+  "name": "Pameran Karya Terbaru Heri Dono di ARMA Museum",
+  "name_th": "นิทรรศการผลงานล่าสุดของเฮรี โดโน โอมุเซียม ARMA",
+  "start": "2026-11-16",
+  "end": "2026-11-29",
+  "venue": "ARMA Museum",
+  "city": "Ubud",
+  "country": "ID",
+  "region": "bali",
+  "online": false,
+  "price_th": null,
+  "tags": [
+   "art",
+   "museum"
+  ],
+  "summary_th": "นิทรรศการภาพวาดและศิลปะสมัยใหม่ของ maestro เฮรี โดโน ที่ ARMA Museum อูบูด 29 พ.ย. 2569",
+  "image": "https://awsimages.detik.net.id/api/wm/2026/11/17/karya-seni-heri-dono-1794907109969_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
+  "official": null,
+  "sources": [
+   {
+    "title": "Usai Pameran di Bali, Karya Heri Dono Bakal Diboyong ke Galeri Nasional",
+    "link": "https://www.detik.com/pop/culture/d-8757173/usai-pameran-di-bali-karya-heri-dono-bakal-diboyong-ke-galeri-nasional",
+    "source": "detikcom",
+    "date": "2026-11-16",
+    "image": "http://www.bing.com/th?id=ONUT.ZKApagMYUsptAPUYlaQhkw&pid=News"
+   }
+  ],
+  "added": "2026-11-17",
+  "updated": "2026-11-17",
+  "enriched": true,
+  "imageHash": "81aa582ed5b270d2",
+  "placeChecked": true,
+  "priceTriedAt": "2026-11-28",
   "verified": true
  },
  {
@@ -552108,7 +552144,7 @@
    "nightmarket"
   ],
   "summary_th": "ฮานอยเปิดตัวกิจกรรมส่งเสริมดิจิทัลและเศรษฐกิจยามค่ำคืน",
-  "image": "http://www.bing.com/th?id=ONUT.Xu3YOfTA1_FGN0_w3P62bA&pid=News",
+  "image": "https://imghappyvietnam.vnanet.vn/MediaUpload/Medium/2026/11/25/130521-art.jpg",
   "official": null,
   "sources": [
    {
@@ -552123,10 +552159,10 @@
   "updated": "2026-11-24",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-24",
+  "imageTriedAt": "2026-11-29",
   "article": "https://vietnamnet.vn/en/nearly-1-000-creatives-gather-at-hanoi-creative-design-festival-2026-2574822.html",
-  "imageFrom": "https://english.vov.vn/en/multimedia/photos/hanois-creative-spirit-comes-alive-at-2026-design-festival-post1350456.vov",
-  "imageHash": "5b78f9f0b1d1dadb",
+  "imageFrom": "https://happyvietnam.vnanet.vn/en/hanoi-opens-new-night-time-venue-showcasing-cultural-heritage/64553.html",
+  "imageHash": null,
   "placeChecked": true,
   "priceTriedAt": "2026-11-24"
  },
@@ -604234,7 +604270,7 @@
    "museum"
   ],
   "summary_th": "ปะมะนศิลป์รูป 62 ศิลปิน ที่พิพิธภัณฑ์ OHD มะเกลัง",
-  "image": "http://www.bing.com/th?id=ONUT.9m25UPULYHFzGRpIwNbTHw&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.rZBDKKzemrCx_pbEDIzCRA&pid=News",
   "official": null,
   "sources": [
    {
@@ -604249,10 +604285,10 @@
   "updated": "2026-11-28",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-28",
+  "imageTriedAt": "2026-11-29",
   "article": "https://jogja.tribunnews.com/jawa/1229183/seabad-nu-dirayakan-lewat-seni-66-karya-dari-62-seniman-hadir-di-museum-ohd-magelang",
-  "imageFrom": "https://jogja.tribunnews.com/jawa/1229183/seabad-nu-dirayakan-lewat-seni-66-karya-dari-62-seniman-hadir-di-museum-ohd-magelang",
-  "imageHash": "f66135d4c55cd54c",
+  "imageFrom": "https://jateng.antaranews.com/berita/656171/wakil-wali-kota-sebut-pameran-62-perupa-menggambarkan-nu-kemanusiaan",
+  "imageHash": "509effe89850a7e3",
   "placeChecked": true,
   "priceTriedAt": "2026-11-28",
   "verified": true
@@ -609144,7 +609180,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลหมากรุกประจำปีรุย ลอเปซ จัดขึ้นที่ซาฟรา สเปน ในวันสุดสัปดาห์",
-  "image": "http://www.bing.com/th?id=ONUT.X7qD_BEwnoPUaOlGyKrYWQ&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.oB4l0Fl1BBSROVb74Prb_A&pid=News",
   "official": null,
   "sources": [
    {
@@ -609162,8 +609198,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.hoy.es/prov-badajoz/festival-ajedrez-ruy-lopez-celebra-fin-semana-20261128191949-nt.html",
-  "imageFrom": "https://www.hoy.es/prov-badajoz/festival-ajedrez-ruy-lopez-celebra-fin-semana-20261128191949-nt.html",
-  "imageHash": "9e75115eb64e0b9a",
+  "imageFrom": "https://zafra.hoy.es/deportes/fin-semana-celebra-festival-internacional-ajedrez-ruy-20261124183707-nt.html",
+  "imageHash": "c798dfdc700eaaaa",
   "placeChecked": true,
   "priceTriedAt": "2026-11-29"
  },
@@ -609513,7 +609549,8 @@
   "article": "https://www.abc57.com/news/st-marys-inn-brings-cheer-with-their-holladay-christkindl-fest",
   "imageFrom": "https://www.abc57.com/news/st-marys-inn-brings-cheer-with-their-holladay-christkindl-fest",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "imageHash": "a816d96e9dae5a3d"
  },
  {
   "id": "b097ed241bb7",
@@ -609638,7 +609675,8 @@
   "article": null,
   "imageFrom": "https://www.yahoo.com/lifestyle/articles/whats-kings-island-winterfest-2025-093328833.html",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "imageHash": "787d700bb8eb6957"
  },
  {
   "id": "bf1016052edf",
@@ -610028,7 +610066,7 @@
    "museum"
   ],
   "summary_th": "นิทรรศการฉลองหนึ่งศตวรรษ NU ที่พิพิธภัณฑ์ OHD มะเกลัง จัดแสดง 62 รูปปั้น",
-  "image": "http://www.bing.com/th?id=ONUT.9m25UPULYHFzGRpIwNbTHw&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.1wilxs3CYW1lBmw9g0lN5A&pid=News",
   "official": null,
   "sources": [
    {
@@ -610045,8 +610083,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://jogja.tribunnews.com/jawa/1229183/seabad-nu-dirayakan-lewat-seni-66-karya-dari-62-seniman-hadir-di-museum-ohd-magelang",
-  "imageFrom": "https://jogja.tribunnews.com/jawa/1229183/seabad-nu-dirayakan-lewat-seni-66-karya-dari-62-seniman-hadir-di-museum-ohd-magelang",
-  "imageHash": "f66135d4c55cd54c",
+  "imageFrom": "https://www.beritasatu.com/jateng/3044358/menelusuri-jejak-perjalanan-1-abad-nu-lewat-66-lukisan-di-museum-ohd",
+  "imageHash": "c8f46d4735bbc764",
   "placeChecked": true
  },
  {
@@ -610271,7 +610309,8 @@
   "article": "https://www.kmbc.com/article/festival-of-trees-independence-2025-shriners-fundraiser/69501634",
   "imageFrom": "https://www.kmbc.com/article/festival-of-trees-independence-2025-shriners-fundraiser/69501634",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "imageHash": "1b54f96476755691"
  },
  {
   "id": "e130204ed2b9",
@@ -610991,7 +611030,8 @@
    "32fbcd521b79"
   ],
   "regionTried": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "944e52126571",
@@ -611081,7 +611121,8 @@
   "imageHash": "2d1571390376d7f3",
   "placeChecked": true,
   "regionTried": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "be2245388644",
@@ -611155,7 +611196,8 @@
    "6b84905666d0",
    "fe03ca6a63e2"
   ],
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "a0d97749fdc5",
@@ -611256,7 +611298,8 @@
    "c0df21c587c3",
    "06dbd550b513",
    "e280d9450abb"
-  ]
+  ],
+  "verified": true
  },
  {
   "id": "126ea5726b4d",
@@ -611302,7 +611345,8 @@
   "imageTriedAt": "2026-11-26",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "d5ab89d7b0e9",
@@ -611547,7 +611591,8 @@
    "9014ca19f488",
    "78fe5e9a1064"
   ],
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "f9c475c6f40d",
@@ -611592,7 +611637,8 @@
    "aea271b4b553",
    "32fbcd521b79"
   ],
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "77cd1e019e28",
@@ -611635,7 +611681,8 @@
   "notDupWith": [
    "fc96638e52d6"
   ],
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "2503dcb15e27",
@@ -611863,7 +611910,8 @@
   "article": "https://news.dellows.jp/982669/",
   "placeChecked": true,
   "imageFrom": "https://news.dellows.jp/982669/",
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "df7dab78c8bf",
@@ -611907,7 +611955,8 @@
    "e8d7b71b13df",
    "4e01ff263752"
   ],
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "bade60ad9a93",
@@ -611989,7 +612038,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-04",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "24d2c18158df",
@@ -612034,7 +612084,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-27",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "076fcaf8dc95",
@@ -612171,12 +612222,13 @@
   "imageTried": true,
   "imageTriedAt": "2026-10-31",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "37f1a902aa0a",
   "name": "ポートライナーフェスティバル2026",
-  "name_th": "เทศกาลพอร์ตไลเนอร์ 2026",
+  "name_th": "ポートライナーフェスティバル2026（兵庫運河祭）",
   "start": "2026-11-29",
   "end": "2026-11-29",
   "venue": "ポートライナー車両基地",
@@ -612189,7 +612241,8 @@
   "tags": [
    "kids",
    "workshop",
-   "local"
+   "local",
+   "food"
   ],
   "summary_th": "งานเปิดโรงเก็บรถไฟพอร์ตไลเนอร์ให้สัมผัสและทดลองกิจกรรมสำหรับครอบครัว",
   "image": "http://www.bing.com/th?id=ONUT.37I-zGDZs0wKp4LCgC8mXg&pid=News",
@@ -612243,12 +612296,13 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-01",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "814a5b313798",
   "name": "ケーブルテレビ合同会社紹介フェスinメタバース コアデー",
-  "name_th": "วันคอรีของเทศกาลแนะนำบริษัทเคเบิลทีวีร่วมในเมตaverse",
+  "name_th": "ケーブルテレビ合同会社紹介フェスinメタバース コアデー",
   "start": "2026-11-29",
   "end": "2026-11-29",
   "venue": "メタバース（オンライン、ブラウザ参加）",
@@ -612256,11 +612310,12 @@
   "country": "JP",
   "region": null,
   "regionTried": true,
-  "online": false,
+  "online": true,
   "price_th": null,
   "tags": [
    "expo",
-   "edu"
+   "edu",
+   "vtuber"
   ],
   "summary_th": "วันที่พนักงานบริษัทเคเบิลทีวีมาร่วมตอบคำถามผ่านอวตารในเมตaverse",
   "image": "http://www.bing.com/th?id=ONUT.FYW1inapmshrRvKhImklpg&pid=News",
@@ -612292,7 +612347,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-01",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "7f499b998c34",
@@ -612326,7 +612382,8 @@
   "enriched": true,
   "imageHash": "cfcc78b2d20b15e1",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "104f3ed8b463",
@@ -612364,7 +612421,8 @@
   "imageFrom": "https://topics.smt.docomo.ne.jp/article/sanspo/entertainment/sanspo-_entertainment_geino_YO2CZCU45RFSXMN363DXM6QMIY",
   "imageHash": "fb8b018659d4ef6c",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "7f714ee37b44",
@@ -612435,7 +612493,8 @@
   "enriched": true,
   "imageHash": "5ee708e9ede38d62",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "45d65dde2ae0",
@@ -612855,7 +612914,8 @@
   "imageFrom": "https://settsu.goguynet.jp/2026/11/17/amish-7/",
   "imageHash": "f4b2ea2aa9391fad",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "595103648917",
@@ -612972,41 +613032,6 @@
   "placeChecked": true,
   "priceTriedAt": "2026-11-27",
   "verified": true
- },
- {
-  "id": "d608072ce3a1",
-  "name": "Pameran Karya Terbaru Heri Dono di ARMA Museum",
-  "name_th": "นิทรรศการผลงานล่าสุดของเฮรี โดโน โอมุเซียม ARMA",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": "ARMA Museum",
-  "city": "Ubud",
-  "country": "ID",
-  "region": "bali",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "art",
-   "museum"
-  ],
-  "summary_th": "นิทรรศการภาพวาดและศิลปะสมัยใหม่ของ maestro เฮรี โดโน ที่ ARMA Museum อูบูด 29 พ.ย. 2569",
-  "image": "https://awsimages.detik.net.id/api/wm/2026/11/17/karya-seni-heri-dono-1794907109969_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
-  "official": null,
-  "sources": [
-   {
-    "title": "Usai Pameran di Bali, Karya Heri Dono Bakal Diboyong ke Galeri Nasional",
-    "link": "https://www.detik.com/pop/culture/d-8757173/usai-pameran-di-bali-karya-heri-dono-bakal-diboyong-ke-galeri-nasional",
-    "source": "detikcom",
-    "date": "2026-11-16",
-    "image": "http://www.bing.com/th?id=ONUT.ZKApagMYUsptAPUYlaQhkw&pid=News"
-   }
-  ],
-  "added": "2026-11-17",
-  "updated": "2026-11-17",
-  "enriched": true,
-  "imageHash": "81aa582ed5b270d2",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
  },
  {
   "id": "3b0efeef1660",
@@ -613363,7 +613388,8 @@
   "placeChecked": true,
   "imageFrom": "https://www.infobdg.com/pgri-run-fun-walk-bandung-2026-balai-kota/",
   "imageHash": "697e184bd599b5d3",
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "f033a9f41ad0",
@@ -613760,7 +613786,8 @@
   "imageFrom": "https://edu.chosun.com/site/data/html_dir/2026/08/12/2026081280074.html",
   "placeChecked": true,
   "imageHash": "d2e72da1273873a9",
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "84799caa14b5",
@@ -613801,7 +613828,8 @@
   "enriched": true,
   "imageHash": "98eb50902714a55d",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "1b539a5e2d12",
@@ -614038,7 +614066,8 @@
   "imageFrom": "https://www.wowkorea.jp/woman/read/155974.html",
   "placeChecked": true,
   "imageHash": "e28488f5c7d8ac43",
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "dea44ec6cac5",
@@ -614282,7 +614311,8 @@
   "imageFrom": "https://www.humanite.fr/culture-et-savoir/astrophysique/le-syndrome-de-la-tache-rose-de-david-elbaz-qui-est-ne-en-premier-letoile-la-galaxie-ou-le-trou-noir",
   "imageHash": "f274c61e595d1c90",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "d5c16da40fd2",
@@ -614398,7 +614428,8 @@
   "imageFrom": "https://actu.fr/ile-de-france/paris_75056/6-500-coureurs-attendus-ce-dimanche-a-paris-de-nombreuses-rues-interdites-a-la-circulation-voici-lesquelles_65103994.html",
   "imageHash": "63efde810ad20237",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "9bb32ed6012c",
@@ -614603,7 +614634,8 @@
   "imageFrom": "https://www.infobdg.com/jejak-biru-cihampelas-ciwalk-2026/",
   "imageHash": "5b6ba5d77bb241ee",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "5bfe02778baf",
@@ -614819,7 +614851,8 @@
   "imageTriedAt": "2026-11-28",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "d920748c4f2b",
@@ -614904,59 +614937,11 @@
   "verified": true
  },
  {
-  "id": "8baa6f11b128",
-  "name": "권역별 투자 IR 공동 행사",
-  "name_th": "งานนำเสนอการลงทุนสตาร์ทอัพระดับภูมิภาค",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": null,
-  "country": "KR",
-  "region": null,
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "startup",
-   "edu"
-  ],
-  "summary_th": "งานเชื่อมโยงการลงทุนสตาร์ทอัพที่จัดร่วมโดยมหาวิทยาลัยคยองซังและพันธมิตร",
-  "image": "http://www.bing.com/th?id=ONUT.le9bg7rKrcTylhS0Z2Sr7A&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "경상국립대, 대구대·부산대와 권역별 투자 IR 공동 개최…창업기업 투자 연계 강화",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43TWNLRkNfckhPM1lYWE9iYjJrMWh4ZklsOUk2bzVadzBBUTNpQjlNMW0yN2JobmhMMXg4UlVyU0dzVElUSDFEN1FuVXVjc3VOU0l5M0tYZzBwWEFJTXByY052TTBhV1Yx0gFoQVVfeXFMTjdNY0tGQ19ySE8zWVhYT2JiMmsxaHhmSWw5STZvNVp3MEFRM2lCOU0xbTI3YmhuaEwxeDhSVXJTR3NUSVRIMUQ3UW5VdWNzdU5TSXkzS1hnMHBYQUlNcHJjTnZNMGFXVjE?oc=5",
-    "source": "경남경제",
-    "date": "2026-10-27",
-    "image": null
-   },
-   {
-    "title": "중기부, 1차 모두의 창업 권역별 오디션 개최...파이널 진출자 100명 선발",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RWJSS0VrZHBISkllWFNXc1JHdDhPXzBMYUxRX1ZUclRjTi12UFF1bTlwdzZaNUF5eGw2N0xDWnlBQ2E4T1o1czR6bHpVSE1pVm9XN0VNbjEyQdIBWEFVX3lxTE5GcGticDlMMUVleEpUU0UtTjV3UkhRSExIb0M3aTVfamFCS1BEVlJPV1BoTkhsMmcwbWxaU21rQTlmbXNETXVReDNVU196aVFoMElCaV9saEY?oc=5",
-    "source": "아주경제",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-10-28",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-10-28",
-  "article": "https://www.veritas-a.com/news/articleView.html?idxno=633780",
-  "imageFrom": "https://www.veritas-a.com/news/articleView.html?idxno=633780",
-  "imageHash": "be6c12be9088580d",
-  "placeChecked": true,
-  "regionTried": true,
-  "dateTried": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
   "id": "a198280e1b31",
   "name": "Pekan Pameran Jam Tangan Swiss",
   "name_th": "สัปดาห์นิทรรศการนาฬิกาสวิส",
   "start": "2026-11-29",
-  "end": null,
+  "end": "2026-11-29",
   "venue": null,
   "city": "Jakarta",
   "country": "ID",
@@ -615011,7 +614996,8 @@
   "placeChecked": true,
   "regionTried": true,
   "imageHash": "2d0373eb370d1158",
-  "dateTried": true
+  "dateTried": true,
+  "verified": true
  },
  {
   "id": "64828f97e2d1",
@@ -615057,7 +615043,8 @@
   "dateTried": true,
   "imageFrom": "https://www.kbmaeil.com/article/20261102500547",
   "imageHash": "a1f656fe1c3a5fdb",
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "a6d05fbb5dba",
@@ -615118,7 +615105,8 @@
   "dateTried": true,
   "imageFrom": "https://www.sohu.com/a/1096251459_122060320",
   "imageHash": "120d8c551f3dc6fd",
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "546acb673a41",
@@ -615376,7 +615364,8 @@
   "imageFrom": "https://www.motogp.com/es/videos/2026/11/28/motogp-q2-grand-prix-de-valence/1268953",
   "imageHash": "dc6f96b3070eec8d",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "b4045410e954",
@@ -615530,7 +615519,8 @@
   "imageFrom": "https://www.vietnam.vn/vietnam-masters-petrolimex-cup-2026-hanh-trinh-xay-dung-giai-dau-pickleball-mang-thuong-hieu-viet",
   "imageHash": "f49a89aabac60681",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "72ce1facab25",
@@ -615645,7 +615635,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": null,
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "ef2b937e1ed3",
@@ -615807,7 +615798,8 @@
   "imageFrom": "https://www.globalnewsagency.kr/news/articleView.html?idxno=507634",
   "imageHash": "a2b2dd94f602ce98",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "a05d8da3df40",
@@ -615884,7 +615876,8 @@
   "imageFrom": "https://agrpress.it/ambiente-criticita-e-sostenibilita-mostra-e-incontro-a-roma-allo-spazio-plus-arte-puls/",
   "imageHash": "1c3f1e6fa362e94e",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "67247ec9b98b",
@@ -615964,7 +615957,8 @@
   "imageFrom": "https://www.targatocn.it/2026/11/25/leggi-notizia/argomenti/eventi/articolo/natale-al-museo-2026-a-cuneo-un-mese-di-appuntamenti-tra-laboratori-letture-e-musica.html",
   "imageHash": "9172d2b0d31b0864",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "4f4eb31e6983",
@@ -616002,14 +615996,16 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://turnnewsapp.com/ct-featured/424025.html",
   "imageFrom": "https://tw.news.yahoo.com/%E7%A7%8B%E7%94%B0%E7%B8%A3%E8%A7%80%E5%85%89%E7%89%A9%E7%94%A2%E5%B1%95%E8%8F%AF%E5%B1%B1%E7%99%BB%E5%A0%B4-%E7%94%9F%E5%89%9D%E5%A4%AA%E9%BC%93-%E9%9B%99%E4%BA%BA%E8%88%9E%E5%A6%93%E5%B1%95%E6%BC%94%E6%9D%B1%E5%8C%97%E9%AD%85%E5%8A%9B-030627556.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true,
+  "imageHash": "de8ebec97a0508ff"
  },
  {
   "id": "99a49e65d09f",
   "name": "Festival Bebay Butabuh 2026",
   "name_th": "เทศกาลเบบาย บูทาบู 2026",
   "start": "2026-11-29",
-  "end": null,
+  "end": "2026-11-29",
   "venue": null,
   "city": "Lampung",
   "country": "ID",
@@ -616048,7 +616044,8 @@
   "article": "https://lampung.nu.or.id/pemerintahan/festival-bebay-butabuh-satukan-musik-tradisi-dan-kriya-perkuat-pelestarian-budaya-SPEmc",
   "imageFrom": "https://lampung.nu.or.id/pemerintahan/festival-bebay-butabuh-satukan-musik-tradisi-dan-kriya-perkuat-pelestarian-budaya-SPEmc",
   "imageHash": "bf207a17985c606e",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "395faaa55d72",
@@ -616086,7 +616083,8 @@
   "imageFrom": "https://surabaya.tribunnews.com/surabaya-metro/1955641/info-agenda-surabaya-hari-ini-29-november-2026-festival-jepang-konser-tulus-hingga-pameran-mobil",
   "imageHash": "f552f16550190622",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "60e726ba4f5d",
@@ -616123,7 +616121,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "188f8cae0682",
@@ -616175,7 +616174,8 @@
   "article": "https://news.livedoor.com/article/detail/32929719/",
   "imageFrom": "https://news.livedoor.com/article/detail/32929719/",
   "imageHash": "6b8fa9b767d08dac",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "80ec5f186a3a",
@@ -616214,7 +616214,8 @@
   "imageFrom": "https://topics.smt.docomo.ne.jp/article/yamagata/region/yamagata-20261129115232",
   "imageHash": "f2ea4e2438fd038c",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "eaab67a732b5",
@@ -616252,7 +616253,8 @@
   "article": "https://www.riolindaonline.com/grant-hosts-hmong-new-year-celebration-wednesday/",
   "imageFrom": "https://www.riolindaonline.com/grant-hosts-hmong-new-year-celebration-wednesday/",
   "imageHash": "9b0ed61e5379513c",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "f0eef69d871e",
@@ -616291,7 +616293,8 @@
   "imageFrom": "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiex8916635.shtml",
   "imageHash": "8b32702cbd499875",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "779725b93b26",
@@ -616331,7 +616334,8 @@
   "imageFrom": "https://www.kgnews.co.kr/news/article.html?no=921565",
   "imageHash": "b066269660bb0105",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "0394be6e77a8",
@@ -616369,7 +616373,9 @@
   "article": "https://www.newsis.com/view/NISI20261017_0021492748",
   "imageFrom": "https://www.newsis.com/view/NISI20261017_0021492748",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "0bf95a0f4184dea8"
  },
  {
   "id": "eea37aa8d1c6",
@@ -616408,7 +616414,8 @@
   "imageFrom": "https://www.yna.co.kr/view/PYH20261129023900013",
   "imageHash": "b0ffcd3e51be8eca",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "73bc3ead057f",
@@ -616448,7 +616455,8 @@
   "imageFrom": "https://rri.co.id/voice-of-indonesia/culinary/2930721/kaledo-festival-showcases-donggalas-culinary-heritage-local-businesses",
   "imageHash": "cf5b2f340b306d96",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "05f0af10adad",
@@ -616467,7 +616475,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลดีไซน์สร้างสรรค์ฮานอย 2026 ดึงดูดผู้เยี่ยมชมเกือบ 500,000 คน",
-  "image": "http://www.bing.com/th?id=ONUT.Xu3YOfTA1_FGN0_w3P62bA&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.rk2wQaDdSYm_X15CBFcC1g&pid=News",
   "official": null,
   "sources": [
    {
@@ -616484,10 +616492,11 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://english.vov.vn/en/multimedia/photos/hanois-creative-spirit-comes-alive-at-2026-design-festival-post1350456.vov",
-  "imageFrom": "https://english.vov.vn/en/multimedia/photos/hanois-creative-spirit-comes-alive-at-2026-design-festival-post1350456.vov",
-  "imageHash": "5b78f9f0b1d1dadb",
+  "imageFrom": "https://english.vov.vn/en/multimedia/photos/hanoi-creative-design-festival-2026-honors-living-craft-heritage-post1350869.vov",
+  "imageHash": "80818ab5c0840c62",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "36a31a05c8c3",
@@ -616524,7 +616533,9 @@
   "article": null,
   "imageFrom": "https://uk.news.yahoo.com/pop-christmas-shop-opens-buckinghamshire-050000635.html",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "ea2242127bf2e540"
  },
  {
   "id": "60b5be7e4839",
@@ -616540,7 +616551,8 @@
   "price_th": null,
   "tags": [
    "ai",
-   "devconf"
+   "devconf",
+   "wellness"
   ],
   "summary_th": "งานประชุมวิชาการชีววิทยาโลก 2026 จัดขึ้นที่ฮ้งขิน เน้น AI สำหรับการแพทย์",
   "image": "http://www.bing.com/th?id=ONUT.YkLb_-Vhz-q8wWNDpuI8dA&pid=News",
@@ -616563,7 +616575,8 @@
   "imageFrom": "https://www.sohu.com/a/1107700600_161795",
   "imageHash": "296cfa410b48f09e",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "59f1af2e59c9",
@@ -616600,7 +616613,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "06f2954ff58f",
@@ -616616,7 +616630,8 @@
   "price_th": null,
   "tags": [
    "ai",
-   "movie"
+   "movie",
+   "devconf"
   ],
   "summary_th": "ฟอรั่ม「新视听」จัดขึ้นที่เซี่ยงไฮ้ เลือกผลิตภัณฑ์ละครสั้น AI 15 เรื่อง",
   "image": "http://www.bing.com/th?id=ONUT.1vCXE3oZ7cl0fYRLqpJ_mQ&pid=News",
@@ -616639,7 +616654,8 @@
   "imageFrom": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkakuam3790993.shtml",
   "imageHash": "6b404753ee3eabff",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "1a8622da4d95",
@@ -616676,7 +616692,9 @@
   "article": "https://www.antaranews.com/berita/5707648/30-anak-magelang-pameran-lukisan-ruang-khayal-anak-1",
   "imageFrom": "https://www.antaranews.com/berita/5707648/30-anak-magelang-pameran-lukisan-ruang-khayal-anak-1",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "abd944b454519df7"
  },
  {
   "id": "b43806e1200c",
@@ -616716,7 +616734,8 @@
   "imageFrom": "https://solo.tribunnews.com/simakmur/354588/sukoharjo-farming-art-festival-2026-plt-bupati-eko-sapto-ajak-anak-muda-lestarikan-budaya-agraris",
   "imageHash": "0dae62e0f23c15a7",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "0d888a26ab27",
@@ -616753,7 +616772,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "7480e59ca5f2",
@@ -616791,7 +616811,9 @@
   "article": "https://www.tempo.co/teroka/hikayat-gambang-kromong-akulturasi-tionghoa-dan-betawi-yang-bermula-di-tangerang-1206256",
   "imageFrom": "https://www.suara.com/lifestyle/2026/10/26/203424/menengok-jejak-perpaduan-budaya-dalam-musik-indonesia-lewat-pameran-popularia",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "5c900edea5054bdb"
  },
  {
   "id": "a8e3ea3073f1",
@@ -616830,7 +616852,8 @@
   "imageFrom": "https://makassar.tribunnews.com/komunitas/1859235/puluhan-umkm-binaan-ridoh-challenge-ramaikan-pameran-filateli-sulsel-2026",
   "imageHash": "81c68ef77fe8c4de",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "a1a9678cbb04",
@@ -616847,7 +616870,8 @@
   "tags": [
    "expo",
    "gadget",
-   "ai"
+   "ai",
+   "edu"
   ],
   "summary_th": "งานแสดงสินค้าและเทคโนโลยีที่จังหวัดภูโต เพื่อส่งเสริมวิทยาศาสตร์และนวัตกรรม",
   "image": "http://www.bing.com/th?id=ONUT.KcNj5M-hO-wia3zy4eJRUw&pid=News",
@@ -616870,7 +616894,8 @@
   "imageFrom": "https://thuonghieucongluan.com.vn/techfest-phutho-2026-thuc-day-khoa-hoc-cong-nghe-tro-thanh-dong-luc-phat-trien-kinh-te-xa-hoi-a343708.html",
   "imageHash": "2ede77b763597aea",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "5a445671ff79",
@@ -616910,7 +616935,8 @@
   "imageFrom": "https://thuonghieucongluan.com.vn/ninh-binh-san-sang-cho-chuoi-su-kien-unesco-nam-2026-a343355.html",
   "imageHash": "186fdb95139cc36b",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "b735bff7425a",
@@ -616949,201 +616975,8 @@
   "imageFrom": "https://vietnamdaily.kienthuc.net.vn/highlander-9x-chot-lich-ra-mat-tro-thanh-xe-erev-dau-tien-cua-toyota-post4296616596.html",
   "imageHash": "f8beb73c6b7192c6",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "22fbafbd597c",
-  "name": "Hyundai Neira lộ diện và nhận cọc trước ngày ra mắt",
-  "name_th": "ฮยุนได นีรา โชว์ตัวและรับจองก่อนเปิดตัว",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": null,
-  "country": "VN",
-  "region": "north",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "carlaunch"
-  ],
-  "summary_th": "ฮยุนไดเปิดเผยรถรุ่นนีรา และเริ่มรับค đặtค่ามัดจำก่อนวันเปิดตัวอย่างเป็นทางการ",
-  "image": "http://www.bing.com/th?id=ONUT.ouhNH6WvuPV99hDh8_YgdA&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "Hyundai Neira lộ diện và nhận cọc trước ngày ra mắt",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjgyX24zQkZOUnVKRGxsZEpNOHFvdVFnV3ZZcWt6V1NTazhvQlVnaG9yLXZRbjR2QXlxZnRlT0tPRkNoY3RmRFZCOE1sSkNVN0s3NW5pSTRMODRQMUtoWS1QTzIxVWl1Z25RZHBodTJiNVdLaTk2ZllicExYX3JCcTFjMFNxZmQ5OFdIeTNHRzZwekFYTm82VTRUSEo2QQ?oc=5",
-    "source": "Tin tức 24h",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://www.24h.com.vn/o-to/hyundai-neira-lo-dien-va-nhan-coc-truoc-ngay-ra-mat-c747a1814398.html",
-  "imageFrom": "https://www.24h.com.vn/o-to/hyundai-neira-lo-dien-va-nhan-coc-truoc-ngay-ra-mat-c747a1814398.html",
-  "imageHash": "3d84950c50111448",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "eed7e579dccf",
-  "name": "Viettel ra mắt cửa hàng xe điện Trung Quốc đầu tiên tại Hà Nội",
-  "name_th": "วิเทลเปิดร้านขายรถไฟฟ้าจีนแรกที่ฮานอย",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": "Hà Nội",
-  "country": "VN",
-  "region": "north",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "expo",
-   "ev",
-   "gadget"
-  ],
-  "summary_th": "วิเทลเปิดตัวร้านค้าขายรถยนต์ไฟฟ้าจีนแห่งแรกในฮานอย ขยายเครือข่ายจำหน่ายรถไฟฟ้า",
-  "image": "http://www.bing.com/th?id=ONUT.RwnfuILtAE-7zH8T5SQOBw&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "Viettel triển khai kế hoạch bán xe điện Trung Quốc, vừa ra mắt cửa hàng đầu tiên tại Hà Nội",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN1BpbEFVamVZeHgwZnJjaUM1bG4wQ2d2WHIxTmRyeDNmTWxfam1YX2FSOGNVN1NWXzFYS0F3NjBJU3FOSmE2andLeHhLNGVsWFV3dlRwaVR4VVg1ejBuQ21NTzhBYU1Ha2wzcWpoWUZwU1RBT3pGcjlhOFRkTmh3eE9id3JCWGxjNTJWU1JVT29WdGhSdnM5NUNXeXZuQjQ0dDRqU2xqMUtkdTRBWVZOZGhaTFlvcFdhY1lsS21wU2c3UVMx?oc=5",
-    "source": "nguoiquansat.vn",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://nguoiquansat.vn/viettel-trien-khai-ke-hoach-ban-xe-dien-trung-quoc-vua-ra-mat-cua-hang-dau-tien-tai-ha-noi-330676.html",
-  "imageFrom": "https://nguoiquansat.vn/viettel-trien-khai-ke-hoach-ban-xe-dien-trung-quoc-vua-ra-mat-cua-hang-dau-tien-tai-ha-noi-330676.html",
-  "imageHash": "128c19b44b1de1a6",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "247785b68b37",
-  "name": "BYD Whale vừa ra mắt tại Trung Quốc",
-  "name_th": "บีไวดี เฟลเปิดตัวที่จีน",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": null,
-  "country": "CN",
-  "region": null,
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "carlaunch",
-   "ev"
-  ],
-  "summary_th": "บีไวดี เฟล (Whale) เปิดตัวที่จีน ราคาคาดการณ์เริ่มต้น 1.16 tỷ đồng",
-  "image": "http://www.bing.com/th?id=ONUT.aZ2Mpqgik2ONQ265eYfvKg&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "BYD Whale vừa ra mắt tại Trung Quốc, giá dự kiến từ 1,16 tỷ đồng",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0Y1YkE5RjVDOVZkQ1FzRWQ2T2Y4TVl4SkFqb3VLYnFqWHh4UDdyLXNIM3EyajhoZl9LUUotUTZyelZyMmYwZUUycjZaTEFWWHRwUmxjb2psODJPcGR4MG9pWnB6YzFuQk40cjJnUEV0T0pWOW9EbFVIVW84Tkp0dW1SSTQ5VUFrMnJlLTgyU2FWSnVFUzRLc0kxZWE?oc=5",
-    "source": "Báo Thế giới và Việt Nam",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://baomoi.com/byd-whale-vua-ra-mat-tai-trung-quoc-gia-du-kien-tu-1-16-ty-dong-c56628730.epi",
-  "imageFrom": "https://baomoi.com/byd-whale-vua-ra-mat-tai-trung-quoc-gia-du-kien-tu-1-16-ty-dong-c56628730.epi",
-  "imageHash": "716636bbd49c1024",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "d17e8b6cbca5",
-  "name": "Hyundai Custin 2027 ra mắt",
-  "name_th": "ฮยุนได คัสติน 2027 เปิดตัว",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": null,
-  "country": "VN",
-  "region": "north",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "carlaunch"
-  ],
-  "summary_th": "ฮยุนได คัสติน รุ่น 2027 เปิดตัว พร้อมดีไซน์คล้ายพาลิเซดและหน้าจอ 27 นิ้ว",
-  "image": "http://www.bing.com/th?id=ONUT.EFxMM9tWyH5mp-XaCvwrxw&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "Hyundai Custin 2027 ra mắt - thiết kế đẹp như Palisade, thêm màn hình 27 inch",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3lScU1wSjRJcGlzcmpyeU5vUVpnejdfejluREliQkQ1Ql9YWkY0MHctU0FKSGxVWG1kYjNEY3NEOGFyZGY0bHdpSDVNQUVXeWYyTzhuRWZCTXI2X0hTZi1VMEJwMDdMeVJyR2loT2QzSUpqUmxtSlBhOV9UMWF3LVF3MW5rVVVuWVBRM2xkUE9ndXJfYVRMQ3h5c3FmZ2ljSFZiVTh2VzJpeFJHcVhwYjB5ZVQ5OXQwREpycA?oc=5",
-    "source": "Khoa học và Đời sống",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://kienthuc.net.vn/hyundai-custin-2027-tu-721-trieu-dong-dep-nhu-palisade-man-hinh-27-inch-post1649269.html",
-  "imageFrom": "https://kienthuc.net.vn/hyundai-custin-2027-tu-721-trieu-dong-dep-nhu-palisade-man-hinh-27-inch-post1649269.html",
-  "imageHash": "ae54d9d66a050cb9",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "6fa44b7a6134",
-  "name": "BMW R 12 S ra mắt Việt Nam từ 789 triệu",
-  "name_th": "บีมดับเบิลยู R 12 S เปิดตัวที่เวียดนัม ราคา 789 ล้าน",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": null,
-  "country": "VN",
-  "region": "north",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "bike",
-   "carlaunch"
-  ],
-  "summary_th": "บีมดับเบิลยูเปิดตัวมอเตอร์ไซค์ R 12 S ที่เวียดนัม เริ่มต้น 789 ล้าน đồng พร้อมสีใหม่สำหรับ R 1300 GS และ C 400 GT",
-  "image": "http://www.bing.com/th?id=ONUT.GffPTw4W7y4OnTMqtRWEnA&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "BMW R 12 S ra mắt Việt Nam từ 789 triệu - R 1300 GS và C 400 GT thêm màu mới",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkJTMnVUY3ZEcWxrS0JobGVJeFJWTC1FTndLNzJPTEJwVHI2eFNjMTZDdFNWUU5mdVA5RFY5MzkweDczem5wd0FLNnR0WV9sTUJSbEZlU0p6a2p2VVZrRnJxcC1sbW93VFRZUkpUbU5oMnp5ZWJEZ0FVeGlBbURZRVZ1TDMwZjUzQThadHpDcHdmSEpIOHluZ05PU3FOZw?oc=5",
-    "source": "Vietnam.vn",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://kienthuc.net.vn/bmw-r-12-s-ra-mat-viet-nam-tu-789-trieu-r-1300-gs-va-c-400-gt-them-mau-moi-post1649274.html",
-  "imageFrom": "https://kienthuc.net.vn/bmw-r-12-s-ra-mat-viet-nam-tu-789-trieu-r-1300-gs-va-c-400-gt-them-mau-moi-post1649274.html",
-  "imageHash": "f01718ebd1b53075",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "29cc4876335e",
@@ -617181,7 +617014,8 @@
   "imageFrom": "https://www.beritasatu.com/nusantara/3044615/wamendagri-ungkap-tantangan-banda-aceh-jadi-kota-parfum-indonesia",
   "imageHash": "6b9f4cfc60d463d3",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "c3da9074e299",
@@ -617220,7 +617054,8 @@
   "imageFrom": "https://minanews.net/wall-of-hope-dan-pameran-meriahkan-peringatan-hari-solidaritas-untuk-palestina-di-jakarta/",
   "imageHash": "05f57b8e5f64248d",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "58aea0115363",
@@ -617266,7 +617101,8 @@
   "imageFrom": "https://www.balipost.com/news/2026/11/29/600787/Empat-Ton-Durian-Disiapkan-untuk...html",
   "imageHash": "dc4194ad26f21db0",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "007fc2a835b7",
@@ -617305,7 +617141,8 @@
   "imageFrom": "https://rri.co.id/bandung/regional/2935967/pemkab-bandung-barat-perluas-pasar-umkm-lewat-festival-kuliner-dan-bazar",
   "imageHash": "507db74ec582bb7a",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "a510822da210",
@@ -617352,7 +617189,8 @@
   "imageFrom": "https://www.detik.com/jatim/budaya/d-8774330/tak-hanya-lestarikan-tradisi-festival-budaya-lamongan-dongkrak-umkm",
   "imageHash": "facb0d4bdee1d3b3",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "0933a83ea68e",
@@ -617368,7 +617206,8 @@
   "price_th": null,
   "tags": [
    "festival",
-   "concert"
+   "concert",
+   "local"
   ],
   "summary_th": "Trans TV Festival เปิดโดยบูปาทีอาเซ็ป พร้อมความบันเทิงหลากหลาย",
   "image": "https://awsimages.detik.net.id/api/wm/2025/02/14/anwar-bab_169.jpeg?wid=54&w=1200&v=1&t=jpeg",
@@ -617390,7 +617229,9 @@
   "article": "https://hot.detik.com/celeb/d-7779901/anwar-bab-meriahkan-trans-tv-festival-2025-di-senayan-park",
   "imageFrom": "https://hot.detik.com/celeb/d-7779901/anwar-bab-meriahkan-trans-tv-festival-2025-di-senayan-park",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "744589db74dc0ee9"
  },
  {
   "id": "07b6b3385d5b",
@@ -617428,46 +617269,8 @@
   "imageFrom": "https://www.metrobatam.com/2026/11/bukan-sekadar-hiburan-bazar-48-berkah-pasar-sejati-jadi-penggerak-umkm-tanjungpinang/",
   "imageHash": "b10f7a122589ab8c",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "b257a0d5bc2a",
-  "name": "「りくりゅうものがたり ふたりのスケート、ひとつのゆめ」刊行記念イベント",
-  "name_th": "งานเซ็นหนังสือและแฟนมีตริคุริวุ",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": "紀伊國屋書店",
-  "city": "東京",
-  "country": "JP",
-  "region": "kanto",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "book",
-   "fanmeet"
-  ],
-  "summary_th": "งานเซ็นหนังสือระลึกถึงคู่滑冰ญี่ปุ่นริคุริวุที่คิโนคุนิยะโชเท็น โตเกียว",
-  "image": "http://www.bing.com/th?id=ONUT.Des1-W_5ilYy8GbCQ3Ht5A&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "【フィギュア】「りくりゅう」の今年の漢字は「金」と「信」 2人 ...",
-    "link": "https://www.msn.com/ja-jp/news/other/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2-%E3%82%8A%E3%81%8F%E3%82%8A%E3%82%85%E3%81%86-%E3%81%AE%E4%BB%8A%E5%B9%B4%E3%81%AE%E6%BC%A2%E5%AD%97%E3%81%AF-%E9%87%91-%E3%81%A8-%E4%BF%A1-%EF%BC%92%E4%BA%BA%E3%81%AE%E7%B5%86%E3%81%A7%E6%97%A5%E6%9C%AC%E3%83%9A%E3%82%A2%E5%88%9D%E3%81%AE%E4%BA%94%E8%BC%AA%E9%87%91%E3%83%A1%E3%83%80%E3%83%AB%E7%8D%B2%E5%BE%97-%E7%B5%B5%E6%9C%AC%E7%99%BA%E5%88%8A%E8%A8%98%E5%BF%B5%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/ar-AA2irRhy",
-    "source": "スポーツ報知 on MSN",
-    "date": "2026-11-28",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://mainichi.jp/articles/20261129/spp/sp0/004/221000c",
-  "imageFrom": "https://mainichi.jp/articles/20261129/spp/sp0/004/221000c",
-  "imageHash": "30225852d933d106",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "02dbe597daca",
@@ -617505,7 +617308,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "a215a81d9ead",
@@ -617545,7 +617349,8 @@
   "imageFrom": "https://www.radarsumedang.id/2026/11/29/scf-2026-jangan-berhenti-di-panggung-fajar-aldila-dorong-kreativitas-jadi-peluang-ekonomi/",
   "imageHash": "81b0acae8b207dd6",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "60cc3134bad1",
@@ -617583,7 +617388,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://infodesanews.com/berita/turnamen-voli-bupati-cup-2026-resmi-dibuka-empat-kecamatan-jadi-pembuka",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "5eb462885335",
@@ -617623,7 +617429,8 @@
   "imageFrom": "https://gorontalo.antaranews.com/berita/438767/festival-jadi-ruang-pasar-dan-belajar-bagi-ecoprint-natura",
   "imageHash": "ec599d9cc6ee5cf7",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "154fbca93a09",
@@ -617663,7 +617470,8 @@
   "imageFrom": "https://rri.co.id/en/art-and-culture/2930415/banua-oge-festival-highlights-kaili-heritage-earthquake-resilient-architecture",
   "imageHash": "73fdb416ef79315e",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "3528aba75d12",
@@ -617709,7 +617517,8 @@
   "imageFrom": "https://www.sohu.com/a/1107869130_123753",
   "imageHash": "4c3a623a194eb71c",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "602821f95a57",
@@ -617748,7 +617557,8 @@
   "imageFrom": "https://news.qq.com/rain/a/20261126A0DOTE00",
   "imageHash": "2b25b823061a13d0",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "fa17e2b6e353",
@@ -617787,7 +617597,8 @@
   "imageFrom": "https://news.ifeng.com/c/8yOgTnCymrQ",
   "imageHash": "741afbf4a95466b5",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "ace87770d185",
@@ -617826,7 +617637,8 @@
   "imageFrom": "https://updatebali.com/festival-budaya-loloan-jaman-lame-ajak-masyarakat-menelusuri-siklus-kehidupan-dan-tradisi-masa-lalu/",
   "imageHash": "d0f4f9e0ef043e65",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "d1623b727573",
@@ -617865,7 +617677,8 @@
   "imageFrom": "https://www.cnbcindonesia.com/news/20261128224600-4-789389/smf-gali-potensi-ekonomi-budaya-desa-lewat-hargotirto-festival-2026",
   "imageHash": "b1ef857475902454",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "ec296d977536",
@@ -617902,7 +617715,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "829dcfbcb0f9",
@@ -617940,43 +617754,9 @@
   "article": "https://regional.kompas.com/read/2026/06/16/223905078/terinspirasi-buku-bung-karno-festival-mustika-rasa-hadirkan-kuliner-banten",
   "imageFrom": "https://regional.kompas.com/read/2026/06/16/223905078/terinspirasi-buku-bung-karno-festival-mustika-rasa-hadirkan-kuliner-banten",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "6d176aa5b55e",
-  "name": "Bring Your Wheels Event",
-  "name_th": "งานนำรถยนต์ส่วนตัวโชว์ที่ Orange Showground",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": "Orange Showground",
-  "city": null,
-  "country": "US",
-  "region": null,
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "motorshow"
-  ],
-  "summary_th": "งานรถยนต์นำรถส่วนตัวมาแสดงที่ Orange Showground วันอาทิตย์นี้",
-  "image": null,
-  "official": null,
-  "sources": [
-   {
-    "title": "Linda’s ladies (and kids) to shine in bring your wheels event Sunday at Orange Showground",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQXdUT296MGtfUnNKellWZkUxbG92OXlPM1plWnJBbWdzdC1YSVFrUGZVSVNtZmpscC1vT1pFREtTcnBwLW5tcW8yMUVFWjJLeFM2OFpXenpRLW9CTEktM2Frb0lIdXFLUU1XbTR0YnBBSXFLX2R0Rmwwd1ZMTXRhWWQzSjRCOFlnZVh2ZVYzU0ZOQ1l3QS1TVjlHdlZuS2YzQmFyT2t5bktPYngxYm53TFN3X0Vycmwza09IVDBHMnlIMVBkcWNTSjkzMzBRbEk?oc=5",
-    "source": "Orange City Life",
-    "date": "2026-11-28",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": null,
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "3b76d16328644ae6"
  },
  {
   "id": "7eed13a3af51",
@@ -618015,7 +617795,8 @@
   "imageFrom": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491333",
   "imageHash": "4a559f8b120cabd4",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "8d7f965679f4",
@@ -618035,7 +617816,7 @@
    "devconf"
   ],
   "summary_th": "งานประชุมและมีตอัพ AI ระดับประเทศเป้าหมาย 100 บริษัท มูลค่า 100 ล้านล้านวอน",
-  "image": "http://www.bing.com/th?id=ONUT.xnEZ_y1a825gkQWOyT1xQg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.98OwisEkjnSHYoBzmhtx3A&pid=News",
   "official": null,
   "sources": [
    {
@@ -618080,10 +617861,11 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.mk.co.kr/news/business/12221121",
-  "imageFrom": "https://www.mk.co.kr/news/business/12221121",
-  "imageHash": "7ac8b0d7d573b1a9",
+  "imageFrom": "https://www.apnews.kr/news/articleView.html?idxno=3053681",
+  "imageHash": "6b3296d1e23181f9",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "897640f70ad2",
@@ -618120,7 +617902,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.newsis.com/view/ALSX20261031_0000008043",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "840c99901c92",
@@ -618165,7 +617948,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "1d5bb2f31734",
@@ -618205,7 +617989,8 @@
   "imageFrom": "https://xposeindonesia.com/travel/discovery-ancol-mulai-festive-season-2026-hadirkan-jungle-jingle-christmas-dan-tropical-jungle-untuk-liburan-keluarga/",
   "imageHash": "2f0592154aff6cae",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "15a3bf85720f",
@@ -618245,7 +618030,8 @@
   "imageFrom": "https://vibes.8world.com/travel/a-christmas-story-by-world-christmas-market-unveils-its-full-festive-3354461",
   "imageHash": "e9dcf81551c59223",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "2256f70c2296",
@@ -618284,7 +618070,8 @@
   "imageFrom": "https://www.msn.cn/zh-cn/sports/%E9%80%9A%E7%94%A8/2026%E5%B9%B4%E7%AC%AC%E5%8D%81%E4%BA%8C%E5%B1%8A%E5%B9%BF%E5%B7%9E%E6%88%B7%E5%A4%96%E8%BF%90%E5%8A%A8%E8%8A%82%E5%98%89%E5%B9%B4%E5%8D%8E%E5%9C%A8%E8%8A%B1%E9%83%BD%E7%A7%80%E6%B9%96%E4%B8%BE%E5%8A%9E/ar-AA2irTSC",
   "imageHash": "7e6cac749844c7e8",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "99b69807b8c5",
@@ -618321,7 +618108,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.kwongwah.com.my/20260827/%e5%b3%87%e7%9c%bcstem%e5%98%89%e5%b9%b4%e5%8d%8e%e5%8f%8c%e5%8d%81%e6%97%a5%e4%b8%be%e8%a1%8c-%e6%96%99%e5%90%b8%e5%bc%9568%e6%a0%a1%e9%80%be%e5%8d%83%e5%ad%a6%e7%94%9f%e5%8f%82%e4%b8%8e%e3%80%80/",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "dacaf2d98781",
@@ -618359,7 +618147,9 @@
   "article": "https://news.fznews.com.cn/fzyw/20260930/7PS72qL31n.shtml",
   "imageFrom": "https://news.qq.com/rain/a/20261020A0CQRS00",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true,
+  "imageHash": "738bfcc9636a4a6e"
  },
  {
   "id": "bdc51aa2118e",
@@ -618398,7 +618188,8 @@
   "imageFrom": "https://news.66wz.com/system/2026/11/29/105880470.shtml",
   "imageHash": "99801f9806bf0482",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "34e621568468",
@@ -618443,7 +618234,8 @@
   "article": "https://www.bokjibang.com/news/articleView.html?idxno=282392",
   "imageFrom": "https://www.bokjibang.com/news/articleView.html?idxno=282392",
   "imageHash": "1ccf3d3a08aa1c53",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "e499ac817f0d",
@@ -618482,7 +618274,8 @@
   "imageFrom": "https://www.gukjenews.com/news/articleView.html?idxno=3765961",
   "imageHash": "b2ae850f9975ca47",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "39345d5a59de",
@@ -618521,47 +618314,8 @@
   "imageFrom": "https://www.fnnews.com/news/202611281644298017",
   "imageHash": "8dd2284c6b66a95a",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "96025ade0bc3",
-  "name": "경상북도 청년농업인 4-H 경진대회",
-  "name_th": "การแข่งขันเกษตรกรหนุ่มสาว 4-H จังหวัดเกยองซังบุก-โด",
-  "start": "2026-11-29",
-  "end": "2026-11-29",
-  "venue": null,
-  "city": null,
-  "country": "KR",
-  "region": "gyeongsang",
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "expo",
-   "ai",
-   "food"
-  ],
-  "summary_th": "จังหวัดเกยองซังบุก-โดจัดการแข่งขันเกษตรกรหนุ่มสาว 4-H แข่งขันทักษะเครื่องเกษตร AI และการทำอาหาร",
-  "image": "http://www.bing.com/th?id=ONUT.tdF-SK-Dtl8SchecqR26dg&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "경상북도, 청년농업인 4-H경진대회 개최 `농기계·AI·요리 실력 겨뤄`",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfenZKeERYQ0JjQlJfT1ROSzJsaE1sSXN2alQxUy1QcHRGLXkzNGxCYWVxYlZHNUlOTWlXMEJKY2RuVWtiTWRrRVB1NGZ4UzNidE1z?oc=5",
-    "source": "CBN뉴스",
-    "date": "2026-11-29",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://www.gukjenews.com/news/articleView.html?idxno=3766484",
-  "imageFrom": "https://www.gukjenews.com/news/articleView.html?idxno=3766484",
-  "imageHash": "bad0e15235a8cdcb",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "cb3c7a094331",
@@ -618601,7 +618355,8 @@
   "imageFrom": "https://www.gukjenews.com/news/articleView.html?idxno=3764994",
   "imageHash": "9ea935496fd51c5e",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "fcd081bb3611",
@@ -618640,7 +618395,8 @@
   "imageFrom": "https://www.ggilbo.com/news/articleView.html?idxno=1196179",
   "imageHash": "3b857cc1eaeccef2",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "83140cdcb189",
@@ -618678,46 +618434,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
- },
- {
-  "id": "edeb99ba0ac4",
-  "name": "Papá Noel instala su taller en Sant Antoni",
-  "name_th": "แซนตาคลอสเปิดห้องทำงานที่ซัน อันโตนี",
-  "start": "2026-11-29",
-  "end": "2026-12-24",
-  "venue": null,
-  "city": "Barcelona",
-  "country": "ES",
-  "region": null,
-  "online": false,
-  "price_th": null,
-  "tags": [
-   "festival",
-   "concert"
-  ],
-  "summary_th": "กิจกรรมคริสต์มาสด้วยแสงสี คอนเสิร์ต และการล่าอelves ที่ชุมชนซัน อันโตนี บาร์เซโลนา",
-  "image": "http://www.bing.com/th?id=ONUT.s99kKnVLY5ePZ9ZdD8W_wQ&pid=News",
-  "official": null,
-  "sources": [
-   {
-    "title": "Papá Noel instala su taller en Sant Antoni: luces, conciertos y una búsqueda de duendes para celebrar la Navidad",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHVydG5FOU52VTZJNDhYN1ZaR2FUX01jZmtMY2o5TWZKQWxfSFZhY3NOWFE3TldxRXJaaS1SaExGc1NKcnpmYl9wenpVQ0t1SVRJaUVfX2RKc3Y0QndHZi1jczd3cUdDREJUTlJNWXRDbFlZXzdIS25JeGJxSGxuU0M0eWtwR21xcDN6VDRVVDJRTEtVd3FFclBmbGtZZEdYZkNiUVJBcnFqcHJtVXYxMmN2WWpXblnSAbwBQVVfeXFMTUVrdVp5NVl3M21VZGFjRXJuWXJnMF8wczZHaG5xQ1FrdlU0ejUzZGd0eF8wd1dZMmdEbWlJaFBheml3X3VZQ3F4Y0g0S2Q1MmFyQWJXLWRGTVlaUlIxLURPYjFEYVJfVm5SU0t3ZmFnRDdSVkY0YTgyMnNmOFBUZm1MRHZMYjlwRmRwdWdxNWIxUlNINy1JZkR5TFAzUWEtbll1TjJBY2Q1Wml3QmtRNTJsVDdIcW10aXRhTW0?oc=5",
-    "source": "Diario de Ibiza",
-    "date": "2026-11-25",
-    "image": null
-   }
-  ],
-  "added": "2026-11-29",
-  "updated": "2026-11-29",
-  "enriched": true,
-  "imageTried": true,
-  "imageTriedAt": "2026-11-29",
-  "article": "https://www.diariodeibiza.es/ibiza/2026/11/25/papa-noel-instala-taller-sant-antoni-conciertos-navidad-136842716.html",
-  "imageFrom": "https://www.diariodeibiza.es/ibiza/2026/11/28/ibiza-sant-antoni-navidad-papa-noel-fiestas-136934646.html",
-  "imageHash": "65193abae2f16cb9",
-  "placeChecked": true,
-  "priceTriedAt": "2026-11-29"
+  "priceTriedAt": "2026-11-29",
+  "verified": true
  },
  {
   "id": "8f2f5743b8de",
@@ -618735,7 +618453,7 @@
    "concert"
   ],
   "summary_th": null,
-  "image": "https://p-u.popcdn.net/event_details/poster_squares/000/008/405/large/a24399486a3d1aeae6a1cb3aa0b65de4ed23640c.jpg?1583183466",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -618751,6 +618469,48 @@
   "verified": true,
   "enriched": true,
   "imageHash": "e5658c7016c83456",
+  "placeChecked": true,
+  "imageTried": true,
+  "imageFrom": null,
+  "imageTriedAt": "2026-11-29",
+  "article": null
+ },
+ {
+  "id": "8f2f5743b8de",
+  "name": "Rampage A.D. 2020",
+  "name_th": null,
+  "start": "2026-11-29",
+  "end": "2026-11-29",
+  "venue": "Live Arena",
+  "city": "Bangkok",
+  "country": "TH",
+  "region": null,
+  "online": false,
+  "price_th": null,
+  "tags": [
+   "concert"
+  ],
+  "summary_th": null,
+  "image": null,
+  "official": null,
+  "sources": [
+   {
+    "title": "Rampage A.D. 2020",
+    "link": "https://www.eventpop.me/e/8405",
+    "source": "Eventpop",
+    "date": "2026-11-29",
+    "image": "https://p-u.popcdn.net/event_details/poster_squares/000/008/405/large/a24399486a3d1aeae6a1cb3aa0b65de4ed23640c.jpg?1583183466"
+   }
+  ],
+  "added": "2026-11-29",
+  "updated": "2026-11-29",
+  "verified": true,
+  "enriched": true,
+  "imageHash": "e5658c7016c83456",
+  "imageTried": true,
+  "imageFrom": null,
+  "imageTriedAt": "2026-11-29",
+  "article": null,
   "placeChecked": true
  },
  {
@@ -619430,7 +619190,8 @@
   "article": "https://godisageek.com/2026/11/pokemon-30th-anniversary-countdown-november/",
   "imageFrom": "https://www.nintendojo.com/news/mysterious-pokemon-countdown-underway",
   "imageHash": "2668a30b48116047",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "e1b7e80b967b",
@@ -619475,7 +619236,8 @@
   "article": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4091024",
   "imageFrom": "https://www.pressian.com/pages/articles/2026111613542870505",
   "imageHash": "17e77a4894d20da1",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "ccdc26fac264",
@@ -619562,7 +619324,8 @@
   "imageFrom": "https://it.blastingnews.com/cultura-spettacoli/2026/11/noir-in-festival-2026-milano-celebra-huppert-e-manotti-unedizione-al-femminile-004208181.html",
   "imageHash": "36dcad47f3361c07",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "b58f6d97466d",
@@ -619602,7 +619365,8 @@
   "imageFrom": "https://hi.people.com.cn/n2/2026/1118/c231190-41754606.html",
   "imageHash": "2f26b85e0c2446b1",
   "placeChecked": true,
-  "priceTriedAt": "2026-11-28"
+  "priceTriedAt": "2026-11-28",
+  "verified": true
  },
  {
   "id": "e116249c8642",
@@ -619722,7 +619486,8 @@
   "updated": "2026-11-23",
   "enriched": true,
   "imageHash": "c56d60a0e93def02",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "d429928316a6",
@@ -619851,7 +619616,8 @@
   "article": "https://www.oricon.co.jp/news/2494995/full/",
   "imageFrom": "https://www.oricon.co.jp/news/2494995/full/",
   "imageHash": "a4aeb8f3659f4322",
-  "placeChecked": true
+  "placeChecked": true,
+  "verified": true
  },
  {
   "id": "d2d242ea1c11",
@@ -634558,7 +634324,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.thehindu.com/books/airborne-dangers-why-breath-should-not-be-taken-for-granted/article69709268.ece",
   "imageFrom": "https://www.thehindu.com/books/airborne-dangers-why-breath-should-not-be-taken-for-granted/article69709268.ece",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "b633b7f89c4a820e"
  },
  {
   "id": "e7f0771e13e6",
@@ -638775,7 +638542,7 @@
    "festival"
   ],
   "summary_th": "แบรนด์ E.l.f. เปิด Hote.l.f. พอปอัปร่วมกับ Palm Tree Club & Hotel สำหรับ Art Basel Miami",
-  "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -638793,7 +638560,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.morningstar.com/news/pr-newswire/20261106ny90940/the-palm-tree-club-hotel-miami-is-turning-into-hotelf",
   "imageFrom": "https://www.morningstar.com/news/pr-newswire/20261106ny90940/the-palm-tree-club-hotel-miami-is-turning-into-hotelf",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "317e98278e07",
@@ -643390,7 +643158,7 @@
    }
   ],
   "added": "2026-11-18",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -645502,7 +645270,7 @@
    "art"
   ],
   "summary_th": "นิทรรศการศิลปะสมัยใหม่ 'เอสคอมโบรอส เดอ ยูฟอเรีย' เปิดตัว 5 ธันวาคม 2569 ที่บาเลนเซีย เด อัลคันตารา",
-  "image": "http://www.bing.com/th?id=ONUT.X7qD_BEwnoPUaOlGyKrYWQ&pid=News",
+  "image": "https://estaticos-cdn.prensaiberica.es/clip/ea27419c-560b-4788-9b72-5ebf74b51cf0_16-9-discover-aspect-ratio_default_0_x580y257.jpg",
   "official": null,
   "sources": [
    {
@@ -645516,12 +645284,12 @@
   "added": "2026-11-25",
   "updated": "2026-11-25",
   "enriched": true,
-  "imageHash": "9e75115eb64e0b9a",
+  "imageHash": null,
   "imageRechecked": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-25",
+  "imageTriedAt": "2026-11-29",
   "article": "https://www.hoy.es/prov-caceres/escombros-euforia-muestra-arte-contemporaneo-critico-valencia-20261124081648-nt.html",
-  "imageFrom": "https://www.hoy.es/prov-caceres/escombros-euforia-muestra-arte-contemporaneo-critico-valencia-20261124081648-nt.html",
+  "imageFrom": "https://www.elperiodicoextremadura.com/caceres/2026/11/23/arte-contemporaneo-adentra-mundo-rural-136682760.html",
   "placeChecked": true
  },
  {
@@ -645553,7 +645321,7 @@
    }
   ],
   "added": "2026-11-25",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -647046,7 +646814,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลอาหารทาเมลย์ประจำปีที่อินดิโอ รัฐแคลิฟอร์เนีย 5-6 ธ.ค. 2569",
-  "image": "https://s.yimg.com/lo/mysterio/api/24619ff4b57600d2e65d2cc0d878e440ae2c461112defa2e55a78165b7a15222/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-desert-sun%2Fbbd249e4463227f63147766b64d0feab",
+  "image": "http://www.bing.com/th?id=ONUT.2T6A5MZRJPsU8xUP1YA1Xg&pid=News",
   "official": null,
   "sources": [
    {
@@ -647063,8 +646831,9 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://local.aarp.org/event/international-tamale-festival-2024-12-07-1-indio-ca.html",
-  "imageFrom": "https://www.yahoo.com/lifestyle/annual-indio-international-tamale-festival-203617718.html",
-  "placeChecked": true
+  "imageFrom": "https://hoodline.com/2026/11/indio-tamale-festival-turns-34-brings-lucha-libre-and-free-admission-dec-5-6/",
+  "placeChecked": true,
+  "imageHash": "0e7411e159ba8efa"
  },
  {
   "id": "c251becb517b",
@@ -650135,7 +649904,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.manilatimes.net/2026/10/28/tmt-newswire/watsons-unilab-offer-free-race-kits-for-share-the-alaga-run/2454762",
   "imageFrom": "https://www.manilatimes.net/2026/10/28/tmt-newswire/watsons-unilab-offer-free-race-kits-for-share-the-alaga-run/2454762",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "8d67d2a0421bb392"
  },
  {
   "id": "cd65fe33868c",
@@ -662260,7 +662030,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://tg24.sky.it/lifestyle/approfondimenti/santa-lucia-13-dicembre",
   "imageFrom": "https://tg24.sky.it/lifestyle/approfondimenti/santa-lucia-13-dicembre",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "040d28a3d2e04a93"
  },
  {
   "id": "d8a88b63e49d",
@@ -697663,7 +697434,7 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://en.koreaportal.com/articles/54991/20261118/exo-kase-silent-city-tour-2027-dates-tickets-presale.htm",
   "placeChecked": true,
-  "imageHash": null,
+  "imageHash": "66f7d67dcb5afe70",
   "imageRechecked": true,
   "imageFrom": "https://en.koreaportal.com/articles/54991/20261118/exo-kase-silent-city-tour-2027-dates-tickets-presale.htm"
  },
@@ -698444,7 +698215,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.ledauphine.com/culture-loisirs/2025/01/11/l-office-de-tourisme-sisteron-buech-participe-au-5e-salon-de-l-escalade-a-paris",
   "imageFrom": "https://www.ledauphine.com/societe/2025/01/13/les-touristes-grimpeurs-une-clientele-a-capitaliser",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "38ac5a4b6fdc54f0"
  },
  {
   "id": "2f8016708f11",
@@ -698517,7 +698289,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.tempo.co/teroka/diajak-rossa-nyanyikan-ulang-lagu-nada-nada-cinta-ariel-noah-langsung-yes-26038",
   "imageFrom": "https://celebrity.okezone.com/read/2024/08/17/205/3050721/ariel-noah-dan-rossa-ciptakan-suasana-santai-dan-romantis-di-lagu-nada-nada-cinta-bidik-berbagai-generasi",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "1b58473abd10ddb6"
  },
  {
   "id": "7b36e16b3706",
@@ -725326,7 +725099,7 @@
    "idol"
   ],
   "summary_th": "คอนเสิร์ต RBW Family Concert 2027 จัดขึ้นวันที่ 13 ก.พ. 2570 ที่林口體育館 ตั๋ว 2,980–6,280 元",
-  "image": "https://s.yimg.com/lo/mysterio/api/889d3e8f14fce4c324512738108caf5c7d2bd6d2dc649a5e7105df2b0144324c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Frbw-family-concert-in-taipei-2-13_4506.jpg",
+  "image": "http://www.bing.com/th?id=ONUT.Ni5wvjsqpjVYo9Yf4e6vDw&pid=News",
   "official": null,
   "sources": [
    {
@@ -725340,11 +725113,11 @@
   "added": "2026-11-26",
   "updated": "2026-11-26",
   "enriched": true,
-  "imageHash": "4f497a5caa1c5274",
+  "imageHash": "233a33992f3f7fa1",
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://star.ettoday.net/news/3276972",
-  "imageFrom": "https://tw.news.yahoo.com/rbw-family-concert-2027%E9%A6%96%E5%BA%A6%E4%BE%86%E5%8F%B0%EF%BC%81mamamoo%E3%80%81oh-my-girl%E7%AD%897%E7%B5%84%E5%8D%A1%E5%8F%B8%E6%99%82%E9%96%93%E5%9C%B0%E9%BB%9E%E3%80%81%E7%A5%A8%E5%83%B9%E3%80%81%E5%94%AE%E7%A5%A8%E8%B3%87%E8%A8%8A%E4%B8%80%E6%AC%A1%E7%9C%8B-024355008.html",
+  "imageFrom": "https://star.ettoday.net/news/3276972",
   "placeChecked": true
  },
  {
@@ -748514,7 +748287,7 @@
    "concert"
   ],
   "summary_th": "เอสโอ-เอสโอ จัดคอนเสิร์ตเดี่ยว 2027 ที่ โตโยซุ พิต กรุงโตเกียว วันที่ 1 พฤษภาคม 2027",
-  "image": "https://prcdn.freetls.fastly.net/release_image/88787/19/88787-19-dc8dd87830cb44fe753773c32e075428-1620x2025.png",
+  "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FKJDC7EBEXBN47EB5LIULEQR6IA?auth=4ee7c4ccd692ccb08ff296c437c3da6b0cd95e56ffbbe3ab19d012a6a20a99dd&quality=50&smart=true&width=1200&height=675",
   "official": null,
   "sources": [
    {
@@ -748552,7 +748325,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.sankei.com/pressrelease/prtimes/3PBPGAURLBIOLHYYWZVRD6UY74/",
-  "imageFrom": "https://www.jiji.com/jc/article?k=000000019.000088787&g=prt",
+  "imageFrom": "https://www.sankei.com/pressrelease/prtimes/3PBPGAURLBIOLHYYWZVRD6UY74/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -752470,7 +752243,7 @@
    "fanmeet"
   ],
   "summary_th": "อีเวนต์พิเศษฉลองครบ 10 ปี Danshi Puripara จัดวันที่ 29 พ.ค. 2027",
-  "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/10/09/20261009dog00m200053000a/001.jpg",
+  "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbq_s2PTOySvbKK27XqmRbIDsBmp1w2Mb1lEebozY3KppPeTAnosryqJ4-SdFDBB6OP5x7O4wMK2ovGfN9p2v8nI5ZTshquYBuehFSQrfTEH2dRfsGiSDrsDK6Njnrvd6Q==",
   "official": null,
   "sources": [
    {
@@ -752505,7 +752278,7 @@
   "priceTriedAt": "2026-10-27",
   "placeChecked": true,
   "verified": true,
-  "imageFrom": "https://mantan-web.jp/article/20261009dog00m200053000a.html",
+  "imageFrom": "https://news.yahoo.co.jp/articles/46bc794cefd61cab12e9faf7a7046ee2e02c5016/images/000",
   "imageHash": null
  },
  {
@@ -759321,7 +759094,7 @@
    "concert"
   ],
   "summary_th": "เอสโอ-เอสโอ จัดคอนเสิร์ตเดี่ยว 2027 ที่ โกลิลล่า ฮอลล์ โอซาก้า วันที่ 26 มิถุนายน 2027",
-  "image": "https://prcdn.freetls.fastly.net/release_image/88787/19/88787-19-dc8dd87830cb44fe753773c32e075428-1620x2025.png",
+  "image": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FKJDC7EBEXBN47EB5LIULEQR6IA?auth=4ee7c4ccd692ccb08ff296c437c3da6b0cd95e56ffbbe3ab19d012a6a20a99dd&quality=50&smart=true&width=1200&height=675",
   "official": null,
   "sources": [
    {
@@ -759338,7 +759111,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.sankei.com/pressrelease/prtimes/3PBPGAURLBIOLHYYWZVRD6UY74/",
-  "imageFrom": "https://www.jiji.com/jc/article?k=000000019.000088787&g=prt",
+  "imageFrom": "https://www.sankei.com/pressrelease/prtimes/3PBPGAURLBIOLHYYWZVRD6UY74/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -776459,7 +776232,7 @@
    "fanmeet"
   ],
   "summary_th": "อีเวนต์ฉลองครบ 10 ปีของ Pripara ภาคผู้ชาย มีเพลงใหม่จาก WITH เปิดตัว",
-  "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/10/09/20261009dog00m200053000a/001.jpg",
+  "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbq_s2PTOySvbKK27XqmRbIDsBmp1w2Mb1lEebozY3KppPeTAnosryqJ4-SdFDBB6OP5x7O4wMK2ovGfN9p2v8nI5ZTshquYBuehFSQrfTEH2dRfsGiSDrsDK6Njnrvd6Q==",
   "official": null,
   "sources": [
    {
@@ -776480,7 +776253,7 @@
   "imageHash": null,
   "imageTriedAt": "2026-11-29",
   "article": "https://natalie.mu/comic/news/693078",
-  "imageFrom": "https://mantan-web.jp/article/20261009dog00m200053000a.html",
+  "imageFrom": "https://news.yahoo.co.jp/articles/46bc794cefd61cab12e9faf7a7046ee2e02c5016/images/000",
   "about_th": "งานนี้เป็นการเฉลิมฉลองครบรอบ 10 ปีของ 'ดานปุริ' (男プリ) จากอนิเมะ PriPara จัดขึ้นเพื่อแฟนคลับที่ชื่นชอบตัวละครชาย จะมีการเผยเพลงใหม่ของกลุ่ม WITH ผ่านภาพยนตร์พิเศษ และกิจกรรมอื่นๆ ที่เกี่ยวข้องกับซีรีส์",
   "highlights_th": [
    "เผยเพลงใหม่ของ WITH ผ่านภาพยนตร์พิเศษ",
@@ -818560,8 +818333,8 @@
    "festival"
   ],
   "summary_th": "The Mage - คนเก็บผี เปิดตัวรอบปฐมทัศน์โลกที่เทศกาล Bucheon Fantastic Film Festival เกาหลีใต้ เมื่อเดือนที่ผ่านมา",
-  "image": "https://storage-wp.naewna.com/2026/09/IMG_3108.jpeg",
-  "imageFrom": "https://www.naewna.com/n/breaking/59382/",
+  "image": "https://media.komchadluek.net/uploads/images/md/2026/09/JJP1tUkeFGkccLDomzbR.webp",
+  "imageFrom": "https://www.komchadluek.net/entertainment/movies/623089",
   "imageHash": null,
   "official": null,
   "sources": [
@@ -837150,7 +836923,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ตทัวร์ Stars Align ของ Freya Skye ที่เมืองคาร์ดิฟฟ์",
-  "image": "https://www.music-news.com/images/news/Freya-Sky.jpg",
+  "image": "https://images.bangpremier.com/articleimage/2026_11_11__bssimg_1794416270cropped2403x1562.jpg",
   "official": null,
   "sources": [
    {
@@ -837168,7 +836941,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.music-news.com/news/Tickets/187254/Freya-Skye-reveals-massive-Stars-Align-global-tour-expansion-buy-tickets",
-  "imageFrom": "https://www.music-news.com/news/Tickets/187254/Freya-Skye-reveals-massive-Stars-Align-global-tour-expansion-buy-tickets",
+  "imageFrom": "https://www.contactmusic.com/story/467/3643230/freya-skye-wraps-stars-align-tour-and-reveals-her-debut-album-is-almost-finished-",
   "placeChecked": true,
   "imageHash": null,
   "regionTried": true
@@ -843543,7 +843316,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ต Freya Skye ที่ O2 Academy Brixton ลอนดอน",
-  "image": "https://images.bangpremier.com/articleimage/2026_10_15__bssimg_1792077670cropped1830x1189.jpg",
+  "image": "https://images.bangpremier.com/articleimage/2026_11_11__bssimg_1794416270cropped2403x1562.jpg",
   "official": null,
   "sources": [
    {
@@ -843563,7 +843336,7 @@
   "article": "https://www.contactmusic.com/story/467/3627487/listen-christmas-has-come-early-for-freya-skye-britain-s-breakout-pop-star-of-2026",
   "placeChecked": true,
   "regionTried": true,
-  "imageFrom": "https://www.contactmusic.com/story/467/3627487/listen-christmas-has-come-early-for-freya-skye-britain-s-breakout-pop-star-of-2026",
+  "imageFrom": "https://www.contactmusic.com/story/467/3643230/freya-skye-wraps-stars-align-tour-and-reveals-her-debut-album-is-almost-finished-",
   "imageHash": null
  },
  {
@@ -859160,7 +858933,7 @@
    "concert"
   ],
   "summary_th": "Zeds Dead เพิ่มรอบออตตาวาในทัวร์อเมริกาเหนือ 2026",
-  "image": "https://s.yimg.com/lo/mysterio/api/59ff4f22c1f66df5ab4ccd059ce4becd7076553ffebfac75bdf5d1f1d76de6ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fd97fb5ad42b81215e089040d70efb9db.jpg",
+  "image": "https://assets.exclaim.ca/image/upload/v1772649436/zeds_dead_2025_live_nation_1548c83181.jpg",
   "official": null,
   "sources": [
    {
@@ -859177,7 +858950,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://exclaim.ca/music/article/zeds-dead-map-out-2026-north-american-tour",
-  "imageFrom": "https://ca.news.yahoo.com/zeds-dead-busy-2026-plans-112324957.html",
+  "imageFrom": "https://exclaim.ca/concertcentral/article/zeds-dead-map-out-2026-north-american-tour",
   "placeChecked": true,
   "dateTried": true,
   "imageHash": "4af0a3ed5df5c870"
@@ -863179,7 +862952,7 @@
    "lights"
   ],
   "summary_th": "ประเพณีออกพรรษาและแขวนโคมถวายพุทธบูชาที่เจ้าพ่อกู่ช้าง จ.ลำพูน",
-  "image": "https://77kaodedai.b-cdn.net/2026/01/07/news-20260107-132640-001-MRSUTTIPONGSETTARANGSRI.webp",
+  "image": "https://s359.thaicdn.net/r/1200/630/pagebuilder/25bea592-3c58-4186-a54f-00075a9e0153.jpg",
   "official": null,
   "sources": [
    {
@@ -863197,7 +862970,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://travel.kapook.com/view304179.html",
-  "imageFrom": "https://77kaoded.news/07/01/2026/travel/mr-suttipongsettarangsri/59433/",
+  "imageFrom": "https://travel.kapook.com/view304179.html",
   "placeChecked": true,
   "imageHash": null,
   "hidden": true,
@@ -863297,7 +863070,7 @@
    "concert"
   ],
   "summary_th": "เดอะ แจ็คสันส์ แสดงสดที่ O2 Apollo เมืองแมนเชสเตอร์",
-  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
   "official": null,
   "sources": [
    {
@@ -863315,7 +863088,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
+  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
   "placeChecked": true,
   "imageHash": null
  },
@@ -863719,7 +863492,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ตโซลและฟังก์ของ The Jacksons ที่เมืองวูล์ฟแฮมป์ตัน",
-  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
   "official": null,
   "sources": [
    {
@@ -863736,7 +863509,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
+  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
   "placeSuspect": false,
   "dateTried": true,
   "imageHash": null,
@@ -877904,7 +877677,7 @@
    "concert"
   ],
   "summary_th": "โบโนโบ เปิดขายบิลคอนเสิร์ตที่ พีเอ็นอี ฟอรั่ม แวนคูเวอร์",
-  "image": "https://s.yimg.com/lo/mysterio/api/6f383b98160a98cacc74be744b9019ff1da2a4f0a3ff0a69f2e460529ae61041/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_vancouver_sun_articles_512%2F652b608b237a39d40cbe305b66ce2ef9",
+  "image": "https://exclaim.ca/exclaim.webp",
   "official": null,
   "sources": [
    {
@@ -877921,7 +877694,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://exclaim.ca/concertcentral/venues/vancouver/pne-forum",
-  "imageFrom": "https://ca.news.yahoo.com/pne-2025-summer-night-concerts-180015532.html",
+  "imageFrom": "https://exclaim.ca/concertcentral/venues/vancouver/pne-forum",
   "placeChecked": true,
   "imageHash": "fe8b851e9cb8b89a",
   "dateTried": true
@@ -887673,7 +887446,7 @@
    "concert"
   ],
   "summary_th": "เฮเวน 17 เปิดขายบิลเล็ตล่วงหน้าสำหรับทัวร์คอนเสิร์ตเพลงฮิตพร้อมออร์เคสตราในฤดูใบไม้ร่วง 2027 ที่สหราชอาณาจักร",
-  "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/Photos-Heaven-17-to-Tour-UK-with-Orchestra-in-November-2027-1794230491.jpg?format=jpeg&quality=80&width=1200",
+  "image": "https://www.atvtoday.co.uk/wp-content/uploads/2026/11/00-DN-T1-23.webp",
   "official": null,
   "sources": [
    {
@@ -887688,10 +887461,10 @@
   "updated": "2026-11-12",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-25",
+  "imageTriedAt": "2026-11-29",
   "article": "https://www.classicpopmag.com/events/heaven-17-announce-the-greatest-hits-live-with-orchestra-tour/",
-  "imageFrom": "https://www.broadwayworld.com/bwwmusic/article/Photos-Heaven-17-to-Tour-UK-with-Orchestra-in-November-2027-Including-Edinburgh-Sheffield-and-London-20261109",
-  "imageHash": "c9bc3cdec0c90be0",
+  "imageFrom": "https://www.atvtoday.co.uk/320857-music-news/",
+  "imageHash": null,
   "placeChecked": true,
   "dateTried": true
  },
@@ -889358,7 +889131,7 @@
    "concert"
   ],
   "summary_th": "วง Fall Out Boy ประกาศทัวร์โลก Twilight of the Punks ปี 2027 มีข่าวล่อเลี้ยงการแสดงที่กลาสโก้",
-  "image": "https://www.melodicmag.com/wp-content/uploads/2026/11/fall-out-boy-aces-single-artwork.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/ea830fbe07abdf0ed665cc17e732ab921efa3797143e9d30b1a6bcf7ed3e4e32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F18a5a02331f3936159144e6e2dc455cd.jpg",
   "official": null,
   "sources": [
    {
@@ -889382,7 +889155,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
-  "imageFrom": "https://www.melodicmag.com/news/fall-out-boy-announce-2027-twilight-of-the-punks-world-tour-with-the-offspring-good-charlotte-and-the-story-so-far/",
+  "imageFrom": "https://www.yahoo.com/entertainment/music/concerts/articles/fall-boy-announces-2027-twilight-133538040.html",
   "imageHash": null,
   "placeChecked": true,
   "dateTried": true
@@ -889906,7 +889679,7 @@
    "concert"
   ],
   "summary_th": "Fall Out Boy เปิดขายบัตรทัวร์ Twilight Of The Punks ขา UK และยุโรป",
-  "image": "https://www.melodicmag.com/wp-content/uploads/2026/11/fall-out-boy-aces-single-artwork.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/ea830fbe07abdf0ed665cc17e732ab921efa3797143e9d30b1a6bcf7ed3e4e32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F18a5a02331f3936159144e6e2dc455cd.jpg",
   "official": null,
   "sources": [
    {
@@ -889930,7 +889703,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.iconvsicon.com/2026/11/09/fall-out-boy-2027-north-american-tour/",
-  "imageFrom": "https://www.melodicmag.com/news/fall-out-boy-announce-2027-twilight-of-the-punks-world-tour-with-the-offspring-good-charlotte-and-the-story-so-far/",
+  "imageFrom": "https://www.yahoo.com/entertainment/music/concerts/articles/fall-boy-announces-2027-twilight-133538040.html",
   "imageHash": null,
   "placeChecked": true,
   "dateTried": true
@@ -894242,7 +894015,7 @@
    "festival"
   ],
   "summary_th": "College Football Playoff จัดคอนเสิร์ตดนตรีอิเล็กทรอนิกส์ฟรีที่ลาสเวกัส",
-  "image": "https://ewscripps.brightspotcdn.com/dims4/default/d43b916/2147483647/strip/true/crop/3900x2048+0+68/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fb2%2Fc3%2F12924941407685f36570ca9e3162%2Fdigital-las-vegas-welcome-sign-2027.jpg",
+  "image": "https://media.lasvegassun.com/media/img/photos/2026/05/19/Jamal_Eid_for_EDC_Las_Vegas1_3seoWhC_t1200.jpg?a58a258a4dac404905303588401680fdf3ee23e4",
   "official": null,
   "sources": [
    {
@@ -894259,7 +894032,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://lasvegassun.com/news/2026/nov/14/college-football-playoff-names-top-electronic-musi/",
-  "imageFrom": "https://www.ktnv.com/sports/las-vegas-gears-up-to-host-college-football-playoff-what-to-know-about-events-traffic-plans",
+  "imageFrom": "https://lasvegassun.com/news/2026/nov/14/college-football-playoff-names-top-electronic-musi/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -894444,7 +894217,7 @@
    "festival"
   ],
   "summary_th": "College Football Playoff จัดคอนเสิร์ตฟรีที่ Las Vegas ด้วยนักดนตรีดนตรีอิเล็กทรอนิกส์ชั้นนำ",
-  "image": "https://ewscripps.brightspotcdn.com/dims4/default/d43b916/2147483647/strip/true/crop/3900x2048+0+68/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fb2%2Fc3%2F12924941407685f36570ca9e3162%2Fdigital-las-vegas-welcome-sign-2027.jpg",
+  "image": "https://media.lasvegassun.com/media/img/photos/2026/05/19/Jamal_Eid_for_EDC_Las_Vegas1_3seoWhC_t1200.jpg?a58a258a4dac404905303588401680fdf3ee23e4",
   "official": null,
   "sources": [
    {
@@ -894461,7 +894234,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://lasvegassun.com/news/2026/nov/14/college-football-playoff-names-top-electronic-musi/",
-  "imageFrom": "https://www.ktnv.com/sports/las-vegas-gears-up-to-host-college-football-playoff-what-to-know-about-events-traffic-plans",
+  "imageFrom": "https://lasvegassun.com/news/2026/nov/14/college-football-playoff-names-top-electronic-musi/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -899762,7 +899535,7 @@
    "concert"
   ],
   "summary_th": "ฟู ไฟท์เฟอร์สประกาศทัวร์สเตเดียมยุโรป-อังกฤษ 2027 รวมเวมเบลลี่ แมร์ริฟิลด์ และดาร์ลิงตัน",
-  "image": "https://images.production.immediate.co.uk/volatile/sites/3/2025/11/foo-fighters-2026-tour-6da92bc.jpg?resize=1200%2C630",
+  "image": "http://www.bing.com/th?id=ONUT.vfK8AEnmrfWZjs0GCRmvFA&pid=News",
   "official": null,
   "sources": [
    {
@@ -899863,8 +899636,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.radiox.co.uk/artists/foo-fighters/2027-take-cover-uk-ire-stadium-tour-dates-tickets/",
-  "imageFrom": "https://www.radiotimes.com/going-out/tickets/foo-fighters-2027-uk/",
-  "imageHash": null,
+  "imageFrom": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/foo-fighters-announce-take-cover-34916452",
+  "imageHash": "ce00bc729633723c",
   "placeChecked": true
  },
  {
@@ -904378,7 +904151,7 @@
    "concert"
   ],
   "summary_th": "ทัวร์สเตเดียมของฟู ไฟท์เออร์ส ในปี 2027 มีโชว์ที่เวมเบลีย์ สองคืน",
-  "image": "https://images.production.immediate.co.uk/volatile/sites/3/2025/11/foo-fighters-2026-tour-6da92bc.jpg?resize=1200%2C630",
+  "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Foo-Fighters-Tour-2026-Far-Out-Magazine.jpg",
   "official": null,
   "sources": [
    {
@@ -904402,7 +904175,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.radiox.co.uk/artists/foo-fighters/2027-take-cover-uk-ire-stadium-tour-dates-tickets/",
-  "imageFrom": "https://www.radiotimes.com/going-out/tickets/foo-fighters-2027-uk/",
+  "imageFrom": "https://faroutmagazine.co.uk/foo-fighters-2027-uk-european-stadium-tour-including-wembley/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -905449,7 +905222,7 @@
    "concert"
   ],
   "summary_th": "Heaven 17 ประกาศทัวร์เพลงฮิตพร้อมออร์เคสตราใน UK",
-  "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/Photos-Heaven-17-to-Tour-UK-with-Orchestra-in-November-2027-1794230491.jpg?format=jpeg&quality=80&width=1200",
+  "image": "https://www.atvtoday.co.uk/wp-content/uploads/2026/11/00-DN-T1-23.webp",
   "official": null,
   "sources": [
    {
@@ -905466,7 +905239,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.classicpopmag.com/events/heaven-17-announce-the-greatest-hits-live-with-orchestra-tour/",
-  "imageFrom": "https://www.broadwayworld.com/bwwmusic/article/Photos-Heaven-17-to-Tour-UK-with-Orchestra-in-November-2027-Including-Edinburgh-Sheffield-and-London-20261109",
+  "imageFrom": "https://www.atvtoday.co.uk/320857-music-news/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -913270,7 +913043,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลอาหารและเครื่องดื่มฮาร์โรเกตยืนยันจัดขึ้นที่ริปเลย์คาสเซิลในปี 2027",
-  "image": "https://www.darlingtonandstocktontimes.co.uk/resources/images/21730190.jpg?type=og-image",
+  "image": "https://s.yimg.com/lo/mysterio/api/fe1f97ca91a7224cc038b3d77ab57205cf61907de8763ea82e5065fedad551ad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_northern_echo_uk_642%2Fb51eee67218b05cd8bc7c0839282383e.jpg",
   "official": null,
   "sources": [
    {
@@ -913287,7 +913060,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.darlingtonandstocktontimes.co.uk/news/26736935.harrogate-food-drink-festival-return-four-stages/",
-  "imageFrom": "https://www.darlingtonandstocktontimes.co.uk/news/26736935.harrogate-food-drink-festival-return-four-stages/",
+  "imageFrom": "https://uk.news.yahoo.com/north-yorkshire-food-drink-festival-050000406.html",
   "placeChecked": true,
   "imageHash": null
  },
@@ -916590,7 +916363,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลอาหารและเครื่องดื่มประจำปีกลับมาอีกครั้งพร้อมเวที 4 แห่งและค้าขาย 100 ราย",
-  "image": "https://www.darlingtonandstocktontimes.co.uk/resources/images/21730190.jpg?type=og-image",
+  "image": "https://s.yimg.com/lo/mysterio/api/fe1f97ca91a7224cc038b3d77ab57205cf61907de8763ea82e5065fedad551ad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_northern_echo_uk_642%2Fb51eee67218b05cd8bc7c0839282383e.jpg",
   "official": null,
   "sources": [
    {
@@ -916614,7 +916387,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.darlingtonandstocktontimes.co.uk/news/26736935.harrogate-food-drink-festival-return-four-stages/",
-  "imageFrom": "https://www.darlingtonandstocktontimes.co.uk/news/26736935.harrogate-food-drink-festival-return-four-stages/",
+  "imageFrom": "https://uk.news.yahoo.com/north-yorkshire-food-drink-festival-050000406.html",
   "placeChecked": true,
   "imageHash": null
  },
@@ -922396,7 +922169,7 @@
    "idol"
   ],
   "summary_th": "IU จัดคอนเสิร์ต 2 คืนที่สนามกีฬาไคตัค ฮ่องกง ในเดือนเมษายน 2570",
-  "image": "https://cdn.data.ibtimes.sg/en/full/93257/iu.jpg?w=1200&h=630?q=60",
+  "image": "https://0.soompi.io/wp-content/uploads/2026/11/23004619/IU.jpeg",
   "official": null,
   "sources": [
    {
@@ -922420,7 +922193,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
-  "imageFrom": "https://www.ibtimes.sg/iu-announces-2027-world-tour-check-dates-cities-singer-makes-tokyo-dome-history-details-inside-96579",
+  "imageFrom": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -922762,7 +922535,7 @@
    "idol"
   ],
   "summary_th": "IU จัดคอนเสิร์ต 2 คืนที่สเตเดียมไคทัค ฮ่องกง เดือนเมษายน 2027",
-  "image": "https://cdn.data.ibtimes.sg/en/full/93257/iu.jpg?w=1200&h=630?q=60",
+  "image": "https://0.soompi.io/wp-content/uploads/2026/11/23004619/IU.jpeg",
   "official": null,
   "sources": [
    {
@@ -922800,7 +922573,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
-  "imageFrom": "https://www.ibtimes.sg/iu-announces-2027-world-tour-check-dates-cities-singer-makes-tokyo-dome-history-details-inside-96579",
+  "imageFrom": "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -926151,7 +925924,7 @@
    "concert"
   ],
   "summary_th": "วง Quicksand ประกาศทัวร์หัวขโมยยุโรปและ UK ในฤดูใบไม้ผลิ 2027",
-  "image": "https://nextmosh.com/wp-content/uploads/2026/07/Quicksand_2026.jpg",
+  "image": "https://www.ticketnews.com/wp-content/uploads/2026/11/Quicksand-2027.webp",
   "official": null,
   "sources": [
    {
@@ -926168,7 +925941,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://nextmosh.com/quicksand-announce-2027-uk-and-european-tour/",
-  "imageFrom": "https://nextmosh.com/quicksand-announce-2027-uk-and-european-tour/",
+  "imageFrom": "https://www.ticketnews.com/2026/11/quicksand-2027-european-tour-dates/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -926387,7 +926160,7 @@
    "concert"
   ],
   "summary_th": "Quicksand ประกาศทัวร์ยุโรปและ UK ช่วงฤดูใบไม้ผลิ 2027",
-  "image": "https://nextmosh.com/wp-content/uploads/2026/07/Quicksand_2026.jpg",
+  "image": "https://assets.blabbermouth.net/media/QuicksandApril2026_638.jpg",
   "official": null,
   "sources": [
    {
@@ -926404,7 +926177,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://nextmosh.com/quicksand-announce-2027-uk-and-european-tour/",
-  "imageFrom": "https://nextmosh.com/quicksand-announce-2027-uk-and-european-tour/",
+  "imageFrom": "https://blabbermouth.net/news/quicksand-announces-spring-2027-european-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -926912,7 +926685,7 @@
    "idol"
   ],
   "summary_th": "IU จะกลับมาจัดคอนเสิร์ต 2 คืนที่ฟิลิปปินส์ในเดือนมกราคม 2027",
-  "image": "https://images.assettype.com/tribune/2026-11-23/jolw24cf/ARTCARDS-NIGHT-SHIFT-6.png?w=1200&auto=format&q=70&rect=0%2C0%2C1366%2C768&h=675&fit=crop",
+  "image": "https://philnews.ph/wp-content/uploads/2026/11/iu-2027-world-tour-concert-bulacan.jpg",
   "official": null,
   "sources": [
    {
@@ -926929,7 +926702,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://manilastandard.net/showbiz/music-concerts/314821912/iu-to-return-to-ph-for-two-night-concert-in-january-2027.html",
-  "imageFrom": "https://tribune.net.ph/2026/11/23/iu-returns-to-phl-with-two-night-stadium-concert",
+  "imageFrom": "https://philnews.ph/2026/11/23/iu-2-day-concert-bulacan-philippine-sports-stadium-2027/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -927143,7 +926916,7 @@
    "idol"
   ],
   "summary_th": "IU จัดคอนเสิร์ตสเตเดียม 2 คืนในประเทศฟิลิปปินส์ มกราคม 2027",
-  "image": "https://images.assettype.com/tribune/2026-11-23/jolw24cf/ARTCARDS-NIGHT-SHIFT-6.png?w=1200&auto=format&q=70&rect=0%2C0%2C1366%2C768&h=675&fit=crop",
+  "image": "https://philnews.ph/wp-content/uploads/2026/11/iu-2027-world-tour-concert-bulacan.jpg",
   "official": null,
   "sources": [
    {
@@ -927167,7 +926940,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://manilastandard.net/showbiz/music-concerts/314821912/iu-to-return-to-ph-for-two-night-concert-in-january-2027.html",
-  "imageFrom": "https://tribune.net.ph/2026/11/23/iu-returns-to-phl-with-two-night-stadium-concert",
+  "imageFrom": "https://philnews.ph/2026/11/23/iu-2-day-concert-bulacan-philippine-sports-stadium-2027/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -927417,7 +927190,7 @@
    "concert"
   ],
   "summary_th": "ควิกแซนด์ประกาศทัวร์ยุโรปและสหราชอาณาจักรปี 2027 ภายใต้ชื่อ Bring On the Psychics",
-  "image": "https://nextmosh.com/wp-content/uploads/2026/07/Quicksand_2026.jpg",
+  "image": "https://assets.blabbermouth.net/media/QuicksandApril2026_638.jpg",
   "official": null,
   "sources": [
    {
@@ -927441,7 +927214,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://nextmosh.com/quicksand-announce-2027-uk-and-european-tour/",
-  "imageFrom": "https://nextmosh.com/quicksand-announce-2027-uk-and-european-tour/",
+  "imageFrom": "https://blabbermouth.net/news/quicksand-announces-spring-2027-european-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -930040,7 +929813,7 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.hospitalitymagazine.com.au/australias-longest-running-regional-food-festival-to-return-with-10-day-program/",
   "imageFrom": "https://www.abc.net.au/news/2016-01-29/raising-glass-25-years-foodie-festival-orange/7125240",
-  "imageHash": null,
+  "imageHash": "358a6cdfecf6f98c",
   "placeChecked": true
  },
  {
@@ -932090,7 +931863,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ตของ Steve Lacy ที่ The O2 ลอนดอน ในทัวร์ยุโรป 2027",
-  "image": "https://cdn.rttnews.com/articleimages/ustopstories/2026/november/stevelacy-27112026-lt.jpg",
+  "image": "http://www.bing.com/th?id=ONUT.Qtar0RsXIyF-qgkY_q4kkA&pid=News",
   "official": null,
   "sources": [
    {
@@ -932107,8 +931880,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.famemagazine.co.uk/steve-lacy-announces-2027-headline-show-at-the-o2-in-london/",
-  "imageFrom": "https://www.rttnews.com/3718732/steve-lacy-announces-spring-2027-show-at-london-s-o2-arena.aspx",
-  "imageHash": "9e4b8673f054361c",
+  "imageFrom": "https://www.ad-hoc-news.de/unterhaltung/musik/steve-lacy-kuendigt-london-konzert-am-24-november-an/70567061",
+  "imageHash": "511714ad3365a7ce",
   "placeChecked": true
  },
  {
@@ -933803,7 +933576,7 @@
    "kids"
   ],
   "summary_th": "งานแสดงสินค้าและเทศกาลวันที่ RivCo ให้เด็กเข้าชมฟรี",
-  "image": "https://mynewsla.com/wp-content/uploads/2026/11/shutterstock_1955396593-scaled.jpg",
+  "image": "https://kesq.b-cdn.net/2022/06/Screen-Shot-2022-06-13-at-11.23.01-AM.png",
   "official": null,
   "sources": [
    {
@@ -933820,7 +933593,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.sacbee.com/news/california/article318242550.html",
-  "imageFrom": "https://mynewsla.com/riverside/2026/11/24/riverside-county-fair-date-festival-offers-free-admission-to-children/",
+  "imageFrom": "https://kesq.com/news/2026/11/24/riverside-county-fair-date-festival-offers-free-admission-to-children/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -937768,7 +937541,7 @@
    "concert"
   ],
   "summary_th": "สตีฟ เลซี่ จัดคอนเสิร์ตที่ The O2 ลอนดอน",
-  "image": "https://cdn.rttnews.com/articleimages/ustopstories/2026/november/stevelacy-27112026-lt.jpg",
+  "image": "http://www.bing.com/th?id=ONUT.Qtar0RsXIyF-qgkY_q4kkA&pid=News",
   "official": null,
   "sources": [
    {
@@ -937785,8 +937558,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.famemagazine.co.uk/steve-lacy-announces-2027-headline-show-at-the-o2-in-london/",
-  "imageFrom": "https://www.rttnews.com/3718732/steve-lacy-announces-spring-2027-show-at-london-s-o2-arena.aspx",
-  "imageHash": null,
+  "imageFrom": "https://www.ad-hoc-news.de/unterhaltung/musik/steve-lacy-kuendigt-london-konzert-am-24-november-an/70567061",
+  "imageHash": "511714ad3365a7ce",
   "placeChecked": true
  },
  {
@@ -938963,7 +938736,7 @@
    "comedy"
   ],
   "summary_th": "ริกกี เกอร์เวย์ เพิ่ม 4 วันแสดงในทัวร์ 'Legend Tour' ขายบัตรอยู่แล้ว",
-  "image": "https://www.oxfordmail.co.uk/resources/images/21629880.jpg?type=og-image&xType=0&yType=62",
+  "image": "https://cdn.comedy.co.uk/images/library/people/900x450/r/ricky_gervais_legend.jpg",
   "official": null,
   "sources": [
    {
@@ -938980,7 +938753,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.comedy.co.uk/live/news/8771/ricky-gervais-legend-tickets/",
-  "imageFrom": "https://www.oxfordmail.co.uk/news/26669743.ricky-gervais-announces-2027-uk-tour-show-oxford/",
+  "imageFrom": "https://www.comedy.co.uk/live/news/8771/ricky-gervais-legend-tickets/",
   "placeChecked": true,
   "imageHash": null
  },
@@ -939025,7 +938798,7 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.kerrang.com/within-temptation-announce-through-fire-and-ashes-arena-tour-for-uk-europe-and-latin-america",
   "imageFrom": "https://ramzine.co.uk/news/within-temptation-announce-through-fire-ashes-2027-world-tour/",
-  "imageHash": null,
+  "imageHash": "c92a88fc11145c21",
   "placeChecked": true
  },
  {
@@ -939044,7 +938817,7 @@
    "concert"
   ],
   "summary_th": "เอโค แอนด์ เดอะ บั๊นนีเมน และ แฮปปี้ มอนเดย์ส ประกาศร่วมทัวร์ UK ฤดูใบไม้ผลิ 2027",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Echo-and-The-Bunnymen-Happy-Mondays-Ian-McCulloch-Shaun-Ryder-2026-Far-Out-Magazine.jpg",
   "official": null,
   "sources": [
    {
@@ -939075,7 +938848,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://faroutmagazine.co.uk/happy-mondays-announce-co-headline-tour-with-echo-and-the-bunnymen/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -939133,7 +938906,7 @@
    "comedy"
   ],
   "summary_th": "ริกกี เบอร์เกอว์ เพิ่ม 4 วันแสดงในทัวร์ 'Legend Tour' ขายบัตรแล้ว",
-  "image": "https://www.oxfordmail.co.uk/resources/images/21629880.jpg?type=og-image&xType=0&yType=62",
+  "image": "http://www.bing.com/th?id=ONUT.vF2Qg0_JoPyT51BNbikFBA&pid=News",
   "official": null,
   "sources": [
    {
@@ -939150,9 +938923,9 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.chortle.co.uk/news/2026/06/19/60810/ricky_gervais_announces_2026-27_tour_legend?share=pinterest&nb=1",
-  "imageFrom": "https://www.oxfordmail.co.uk/news/26669743.ricky-gervais-announces-2027-uk-tour-show-oxford/",
+  "imageFrom": "https://www.dailymail.com/news/article-16330489/Ricky-Gervais-net-worth-netflix-live-tour.html",
   "placeChecked": true,
-  "imageHash": null
+  "imageHash": "53945e99d74f91f4"
  },
  {
   "id": "f5b698380124",
@@ -939207,7 +938980,7 @@
    "concert"
   ],
   "summary_th": "เฮอร์มาโนส กุติเอเรซ ประกาศทัวร์อเมริกาเหนือ 2027 มีโชว์ที่ทอรอนโตและมอนทรีออล",
-  "image": "https://assets.exclaim.ca/image/upload/v1783617236/hermanos_gutierrez_2026_jackie_lee_young_d9f048f78d.jpg",
+  "image": "https://assets.exclaim.ca/image/upload/v1762531235/image_standard_890x593_b7105baf53.jpg",
   "official": null,
   "sources": [
    {
@@ -939224,7 +938997,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.ticketnews.com/2026/11/hermanos-gutierrez-announce-may-2027-north-american-tour/",
-  "imageFrom": "https://exclaim.ca/music/article/hermanos-gutierrez-enlist-y-la-bamba-for-north-american-tour",
+  "imageFrom": "https://exclaim.ca/music/article/jack-johnson-books-north-american-tour-shares-hold-on-to-the-light-with-hermanos-gutierrez",
   "placeChecked": true,
   "imageHash": null
  },
@@ -939244,7 +939017,7 @@
    "concert"
   ],
   "summary_th": "เฮอร์มาโนส กุติเอเรซ ประกาศทัวร์อเมริกาเหนือ 2027 มีโชว์ที่ทอรอนโตและมอนทรีออล",
-  "image": "https://assets.exclaim.ca/image/upload/v1783617236/hermanos_gutierrez_2026_jackie_lee_young_d9f048f78d.jpg",
+  "image": "https://www.ticketnews.com/wp-content/uploads/2026/11/Hermanos-Gutierrez.webp",
   "official": null,
   "sources": [
    {
@@ -939261,7 +939034,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.ticketnews.com/2026/11/hermanos-gutierrez-announce-may-2027-north-american-tour/",
-  "imageFrom": "https://exclaim.ca/music/article/hermanos-gutierrez-enlist-y-la-bamba-for-north-american-tour",
+  "imageFrom": "https://www.ticketnews.com/2026/11/hermanos-gutierrez-announce-may-2027-north-american-tour/",
   "placeChecked": true,
   "imageHash": null
  },
@@ -939740,7 +939513,7 @@
    "concert"
   ],
   "summary_th": "วง Echo & The Bunnymen และ Happy Mondays ประกาศทัวร์ร่วมกันปี 2027 ทั่วสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Echo-and-The-Bunnymen-Happy-Mondays-Ian-McCulloch-Shaun-Ryder-2026-Far-Out-Magazine.jpg",
   "official": null,
   "sources": [
    {
@@ -939757,7 +939530,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://faroutmagazine.co.uk/happy-mondays-announce-co-headline-tour-with-echo-and-the-bunnymen/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -939851,7 +939624,7 @@
    "concert"
   ],
   "summary_th": "Steps ประกาศทัวร์อารีนาครบรอบ 30 ปีพร้อมศิลปินร่วมทาง B*Witched, A1 และ Vengaboys ในปี 2027",
-  "image": "https://i2-prod.manchestereveningnews.co.uk/article34916743.ece/ALTERNATES/s1200d/1_STEPS-BLUE-CHIFFON-2.jpg",
+  "image": "https://images.bangpremier.com/articleimage/2026_11_16__bssimg_1794822289cropped4961x3224.jpg",
   "official": null,
   "sources": [
    {
@@ -939868,7 +939641,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/steps-announce-30th-anniversary-2027-34916638",
-  "imageFrom": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/steps-announce-30th-anniversary-2027-34916638",
+  "imageFrom": "https://www.contactmusic.com/story/469/3645320/steps-announce-biggest-ever-arena-tour-and-amazon-documentary-for-30th-anniversary",
   "imageHash": null,
   "placeChecked": true
  },
@@ -939888,7 +939661,7 @@
    "concert"
   ],
   "summary_th": "Fall Out Boy ประกาศทัวร์ Twilight of the Punks สำหรับปี 2027",
-  "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/uu54gz1resvkulttlgie.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/ea830fbe07abdf0ed665cc17e732ab921efa3797143e9d30b1a6bcf7ed3e4e32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F18a5a02331f3936159144e6e2dc455cd.jpg",
   "official": null,
   "sources": [
    {
@@ -939905,7 +939678,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
-  "imageFrom": "https://www.mlb.com/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+  "imageFrom": "https://www.yahoo.com/entertainment/music/concerts/articles/fall-boy-announces-2027-twilight-133538040.html",
   "placeChecked": true,
   "imageHash": null
  },
@@ -941268,7 +941041,7 @@
    "comedy"
   ],
   "summary_th": "ริกกี เบิร์ส เพิ่ม 4 วันแสดงทัวร์ Legend ที่ลอนดอน",
-  "image": "https://www.oxfordmail.co.uk/resources/images/21629880.jpg?type=og-image&xType=0&yType=62",
+  "image": "http://www.bing.com/th?id=ONUT.vF2Qg0_JoPyT51BNbikFBA&pid=News",
   "official": null,
   "sources": [
    {
@@ -941285,9 +941058,9 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.chortle.co.uk/news/2026/06/19/60810/ricky_gervais_announces_2026-27_tour_legend?share=pinterest&nb=1",
-  "imageFrom": "https://www.oxfordmail.co.uk/news/26669743.ricky-gervais-announces-2027-uk-tour-show-oxford/",
+  "imageFrom": "https://www.dailymail.com/news/article-16330489/Ricky-Gervais-net-worth-netflix-live-tour.html",
   "placeChecked": true,
-  "imageHash": null
+  "imageHash": "53945e99d74f91f4"
  },
  {
   "id": "b182cf823f77",
@@ -943047,7 +942820,8 @@
   "imageFrom": "https://siamrath.co.th/entertainment/338441",
   "imageHash": "8c6b4e9baf0a5cd1",
   "placeChecked": true,
-  "verified": true
+  "verified": true,
+  "dateTried": true
  },
  {
   "id": "13ce0a025fe3",
@@ -943665,7 +943439,7 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.oricon.co.jp/pressrelease/3108019/",
   "imageFrom": "https://www.oricon.co.jp/pressrelease/3108019/",
-  "imageHash": null,
+  "imageHash": "31cf0423ff461460",
   "placeChecked": true
  },
  {
@@ -943702,7 +943476,7 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.oricon.co.jp/pressrelease/3108019/",
   "imageFrom": "https://news.dellows.jp/1403605/",
-  "imageHash": null,
+  "imageHash": "371cbf2328935a9a",
   "placeChecked": true
  },
  {
@@ -943795,7 +943569,7 @@
    "festival"
   ],
   "summary_th": "ครีมฟิลด์ส ประกาศนักแสดงใหม่สำหรับเทศกาลครบรอบ 30 ปี",
-  "image": "https://s.yimg.com/lo/mysterio/api/bbc181a44f4b671fc7dd9c48e5925ac6bc247b022e483839e087098f99566d58/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwarrington_guardian_128%2Fa0eed821b93f562fad05975d0b358f4a.jpg_up.jpg",
+  "image": "https://www.edmtunes.com/wp-content/uploads/2026/11/David-Guetta-Ushuaia-Ibiza-01-2.jpg",
   "official": null,
   "sources": [
    {
@@ -943812,7 +943586,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.edmtunes.com/2026/11/27/david-guetta-will-headline-creamfields-2027-with-monolith-show/",
-  "imageFrom": "https://uk.news.yahoo.com/david-guetta-headline-creamfields-festival-124422918.html",
+  "imageFrom": "https://www.edmtunes.com/2026/11/27/david-guetta-will-headline-creamfields-2027-with-monolith-show/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -943867,7 +943641,7 @@
    "concert"
   ],
   "summary_th": "แฮปปี้ มันเดย์ส์ และ อีโค แอนด์ เดอะ บันนี่เมน ประกาศทัวร์ร่วมกันทั่ว UK ในปี 2027",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Echo-and-The-Bunnymen-Happy-Mondays-Ian-McCulloch-Shaun-Ryder-2026-Far-Out-Magazine.jpg",
   "official": null,
   "sources": [
    {
@@ -943919,7 +943693,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://faroutmagazine.co.uk/happy-mondays-announce-co-headline-tour-with-echo-and-the-bunnymen/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -944361,7 +944135,7 @@
    "concert"
   ],
   "summary_th": "Creamfields เฉลิมฉลองครบรอบ 30 ปี พร้อมประกาศศิลปินใหม่",
-  "image": "https://s.yimg.com/lo/mysterio/api/bbc181a44f4b671fc7dd9c48e5925ac6bc247b022e483839e087098f99566d58/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwarrington_guardian_128%2Fa0eed821b93f562fad05975d0b358f4a.jpg_up.jpg",
+  "image": "https://www.edmtunes.com/wp-content/uploads/2026/11/David-Guetta-Ushuaia-Ibiza-01-2.jpg",
   "official": null,
   "sources": [
    {
@@ -944378,7 +944152,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.edmtunes.com/2026/11/27/david-guetta-will-headline-creamfields-2027-with-monolith-show/",
-  "imageFrom": "https://uk.news.yahoo.com/david-guetta-headline-creamfields-festival-124422918.html",
+  "imageFrom": "https://www.edmtunes.com/2026/11/27/david-guetta-will-headline-creamfields-2027-with-monolith-show/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -945311,7 +945085,7 @@
    "concert"
   ],
   "summary_th": "อีโค แอนด์ เดอะ บันนีเมนร่วมกับแฮปปี้ มันเดย์ส์ ประกาศทัวร์ 6 วันที่สหราชอาณาจักรในปี 2027",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Echo-and-The-Bunnymen-Happy-Mondays-Ian-McCulloch-Shaun-Ryder-2026-Far-Out-Magazine.jpg",
   "official": null,
   "sources": [
    {
@@ -945342,7 +945116,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://faroutmagazine.co.uk/happy-mondays-announce-co-headline-tour-with-echo-and-the-bunnymen/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -945748,7 +945522,7 @@
    "concert"
   ],
   "summary_th": "เอโค แอนด์ เดอะ บันนี่เมน ร่วมกับ แฮปปี้ มันเดย์ส์ ประกาศทัวร์ร่วมกันทั่วสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://cdn1.faroutmagazine.co.uk/uploads/1/2026/11/Echo-and-The-Bunnymen-Happy-Mondays-Ian-McCulloch-Shaun-Ryder-2026-Far-Out-Magazine.jpg",
   "official": null,
   "sources": [
    {
@@ -945765,7 +945539,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://faroutmagazine.co.uk/happy-mondays-announce-co-headline-tour-with-echo-and-the-bunnymen/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -947353,7 +947127,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลอาหารและดนตรีขนาดใหญ่ที่ซอมเมอร์เซท ปี 2027",
-  "image": "https://s.yimg.com/lo/mysterio/api/7213dcd2aabea4c57f5dda8317a914d3737c60eaf4b700aac82b89507a671bc9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsomerset_county_gazette_560%2Fac6bf189cdbf2b35ed5f3091b625991d.jpg_up.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/a0b4c5062707f9455fa0b6ce7d5dfb9e72b8bfb52365995ffca2b4fa9c0ec6b0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_live_571%2F13b233e368f42b3f7b2e3ca1692e438b.jpg",
   "official": null,
   "sources": [
    {
@@ -947370,9 +947144,9 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://www.standard.co.uk/culture/music/lewis-capaldi-lorde-kneecap-avon-and-somerset-police-punk-b1249655.html",
-  "imageFrom": "https://uk.news.yahoo.com/iconic-90s-group-headline-huge-160000614.html",
+  "imageFrom": "https://uk.news.yahoo.com/bold-music-festival-launch-somerset-040000648.html",
   "placeChecked": true,
-  "imageHash": "1a96f8f1b68c2038"
+  "imageHash": null
  },
  {
   "id": "ffff869fedec",
@@ -947617,7 +947391,7 @@
    "concert"
   ],
   "summary_th": "บัค-ทิก ฮิกูชิ ยูตากะ จัดคอนเสิร์ตเฉลิมฉลองวันเกิด 60 ปี",
-  "image": "http://www.bing.com/th?id=ONUT.XjbAM4YFNythUfhkRIepqg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.JVMOCStiZIJvjJXuZjvxxg&pid=News",
   "official": null,
   "sources": [
    {
@@ -947632,10 +947406,10 @@
   "updated": "2026-11-28",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-28",
+  "imageTriedAt": "2026-11-29",
   "article": "https://spice.eplus.jp/articles/350778",
-  "imageFrom": "https://spice.eplus.jp/articles/350778",
-  "imageHash": "1ff20eb540e19444",
+  "imageFrom": "https://realsound.jp/2026/11/post-2598165.html",
+  "imageHash": "77828b1dea5c5a71",
   "placeChecked": true
  },
  {
@@ -947890,7 +947664,7 @@
    "concert"
   ],
   "summary_th": "บัค-ทิกจัดคอนเสิร์ตระลึกถึงวันเกิดครบรอบ 60 ปี ของเบสซิสต์ฮิคุชิ ที่โฮลศิลปะตากาซากิ",
-  "image": "http://www.bing.com/th?id=ONUT.XjbAM4YFNythUfhkRIepqg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.nvCFGSHZQheYnFBMaVXnOg&pid=News",
   "official": null,
   "sources": [
    {
@@ -947907,8 +947681,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-11-29",
   "article": "https://spice.eplus.jp/articles/350778",
-  "imageFrom": "https://spice.eplus.jp/articles/350778",
-  "imageHash": "1ff20eb540e19444",
+  "imageFrom": "https://natalie.mu/music/news/700137",
+  "imageHash": "c16900368d73a0ae",
   "placeChecked": true
  },
  {
@@ -948019,7 +947793,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://baogialai.com.vn/21-anh-trai-em-xinh-da-toi-my-vu-tru-say-hi-vao-guong-tong-duyet-concert-post606197.html",
   "imageFrom": "https://baogialai.com.vn/21-anh-trai-em-xinh-da-toi-my-vu-tru-say-hi-vao-guong-tong-duyet-concert-post606197.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "46e9bae4ccb967cc"
  },
  {
   "id": "c756db67f315",
@@ -948348,7 +948123,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.vanguardngr.com/2026/04/30-innovation-teams-emerge-in-nigerian-engineering-olympiad-regional-qualifiers/",
   "imageFrom": "https://www.vanguardngr.com/2026/04/30-innovation-teams-emerge-in-nigerian-engineering-olympiad-regional-qualifiers/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "c7a0a6aadeb4f5f5"
  },
  {
   "id": "2bfcb1983499",
@@ -948429,7 +948205,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://en.tempo.co/read/2118065/dmasiv-announces-asia-home-run-tour-across-5-countries",
   "imageFrom": "https://www.antaranews.com/berita/5702169/personel-dmasiv-latihan-intensif-menjelang-tur-asia-home-run",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "a74d81eb63e2bae8"
  },
  {
   "id": "6fd7f2afbb59",
@@ -948769,7 +948546,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.excite.co.jp/news/article/Prtimes_2026-09-08-10590-50/",
   "imageFrom": "https://prtimes.jp/main/html/rd/p/000000052.000010590.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "56802448b946b904"
  },
  {
   "id": "28b1d436cb32",
@@ -948844,7 +948622,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.sankei.com/pressrelease/prtimes/N7TC7C5QR5IHRBXRWF6WBVV6QM/",
   "imageFrom": "https://www.sankei.com/pressrelease/prtimes/N7TC7C5QR5IHRBXRWF6WBVV6QM/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "e75423c04c8ee20b"
  },
  {
   "id": "2b5878cb4ec8",
@@ -948918,7 +948697,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.blogdumoderateur.com/meta-agent-business-ia-clients-whatsapp-messenger-instagram/",
   "imageFrom": "https://www.blogdumoderateur.com/meta-agent-business-ia-clients-whatsapp-messenger-instagram/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "8a4039b8bfc073e7"
  },
  {
   "id": "5c27ae4d1f73",
@@ -949468,7 +949248,7 @@
    "food"
   ],
   "summary_th": "เทศกาลอาหารและดนตรีขนาดใหญ่ที่ซอเมอร์เซตจะมีกลุ่มดนตรีดังยุค 90s เป็นหัวโปรในปี 2027",
-  "image": "https://s.yimg.com/lo/mysterio/api/7213dcd2aabea4c57f5dda8317a914d3737c60eaf4b700aac82b89507a671bc9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsomerset_county_gazette_560%2Fac6bf189cdbf2b35ed5f3091b625991d.jpg_up.jpg",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -949486,7 +949266,8 @@
   "imageTriedAt": "2026-11-29",
   "article": null,
   "imageFrom": "https://uk.news.yahoo.com/iconic-90s-group-headline-huge-160000614.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "397f3e40b6a3",
@@ -949599,7 +949380,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.topsante.com/actualites/un-marche-semi-nocturne-vient-douvrir-dans-cette-ville-vous-pouvez-y-faire-vos-courses-jusqua-20h30-972624",
   "imageFrom": "https://www.topsante.com/actualites/un-marche-semi-nocturne-vient-douvrir-dans-cette-ville-vous-pouvez-y-faire-vos-courses-jusqua-20h30-972624",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "af711c854cc63a43"
  },
  {
   "id": "640192e8d55c",
@@ -949747,7 +949529,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.estrepublicain.fr/culture-loisirs/2026/10/26/des-expositions-a-voir-encore-un-ou-quelques-jours",
   "imageFrom": "https://www.estrepublicain.fr/culture-loisirs/2026/10/26/des-expositions-a-voir-encore-un-ou-quelques-jours",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "cae44111f4b17b3b"
  },
  {
   "id": "34c38db424fd",
@@ -949784,7 +949567,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.goal.com/fr/news/coup-de-theatre-liverpool-rouvre-la-porte-a-un-retour-d-arnold/blt306438faa176eaff",
   "imageFrom": "https://www.goal.com/fr/news/coup-de-theatre-liverpool-rouvre-la-porte-a-un-retour-d-arnold/blt306438faa176eaff",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "e3d44bf07ef131e8"
  },
  {
   "id": "7c3d42355a0a",
@@ -950115,7 +949899,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://bleedingcool.com/games/magic-the-gathering-unveils-new-felix-the-cat-secret-lair-set/",
   "imageFrom": "https://bleedingcool.com/games/magic-the-gathering-unveils-new-felix-the-cat-secret-lair-set/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "8a261700509e96e9"
  },
  {
   "id": "61fa628d0eca",
@@ -950228,7 +950013,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://news.detik.com/berita/d-8173910/fadli-zon-apresiasi-pameran-dinamika-dalam-diam-2-maestro-seni-rupa",
   "imageFrom": "https://news.detik.com/berita/d-8173910/fadli-zon-apresiasi-pameran-dinamika-dalam-diam-2-maestro-seni-rupa",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "081761423e4e4360"
  },
  {
   "id": "6a9fbe4e5ccb",
@@ -950303,7 +950089,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.eldiariomontanes.es/culturas/festival-invierno-torrelavega-celebrara-anos-concha-espina-20261127123316-nt.html",
   "imageFrom": "https://www.eldiariomontanes.es/culturas/festival-invierno-torrelavega-celebrara-anos-concha-espina-20261127123316-nt.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "d7028eef32ca7f8a"
  },
  {
   "id": "bf5ee7db4511",
@@ -950410,7 +950197,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.fnnews.com/news/202611251202099771",
   "imageFrom": "https://www.fnnews.com/news/202611251202099771",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "36a7466c0ba4a96f"
  },
  {
   "id": "b0a99549a87a",
@@ -950448,7 +950236,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://vovworld.vn/id-ID/vietnam-negeri-dan-rakyatnya/kota-quang-ninh-memperbarui-produk-pariwisata-untuk-musim-gugur-dan-dingin-2481157.vov5",
   "imageFrom": "https://vovworld.vn/id-ID/vietnam-negeri-dan-rakyatnya/kota-quang-ninh-memperbarui-produk-pariwisata-untuk-musim-gugur-dan-dingin-2481157.vov5",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "f17694c3d19986f3"
  },
  {
   "id": "3af6d4b5c477",
@@ -950485,7 +950274,8 @@
   "imageTriedAt": "2026-11-29",
   "article": "https://www.thestar.com.my/lifestyle/culture/2026/06/06/iamm-weaves-palestinian-heritage-and-culture-into-upcoming-tatreez-exhibition",
   "imageFrom": "https://www.thestar.com.my/lifestyle/culture/2026/06/06/iamm-weaves-palestinian-heritage-and-culture-into-upcoming-tatreez-exhibition",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "c491aa1c64731ea4"
  },
  {
   "id": "d013e208bc53",
