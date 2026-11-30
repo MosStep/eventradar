@@ -1,16 +1,16 @@
 {
- "finishedAt": "2026-11-29T19:27:22.586Z",
+ "finishedAt": "2026-11-30T02:09:26.099Z",
  "runner": "github",
- "total": 17805,
- "upcoming": 8625,
+ "total": 17792,
+ "upcoming": 8180,
  "added": 0,
- "pending": 15970,
- "withDate": 50,
- "withImage": 86,
- "withPrice": 13,
+ "pending": 14840,
+ "withDate": 47,
+ "withImage": 87,
+ "withPrice": 12,
  "ai": {
-  "calls": 280,
-  "failed": 268,
+  "calls": 275,
+  "failed": 264,
   "quota": [
    "txc_345f"
   ],
@@ -26,24 +26,24 @@
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 40,
+    "calls": 39,
     "failed": 28
    },
    "aiu": {
-    "calls": 240,
-    "failed": 240
+    "calls": 236,
+    "failed": 236
    }
   },
   "down": false,
-  "budget": false
+  "budget": true
  },
  "streak": {
   "rate": 0,
-  "failed": 1,
-  "billing": 4
+  "failed": 2,
+  "billing": 5
  },
  "problems": [
   "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe",
-  "เรียก AI ล้มเหลว 268/280 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "เรียก AI ล้มเหลว 264/275 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
