@@ -1,33 +1,37 @@
 {
- "finishedAt": "2026-11-30T15:46:33.124Z",
+ "finishedAt": "2026-12-01T07:26:33.846Z",
  "runner": "github",
- "total": 17991,
- "upcoming": 8357,
- "added": 19,
- "pending": 15898,
- "withDate": 48,
- "withImage": 86,
+ "total": 18346,
+ "upcoming": 8439,
+ "added": 53,
+ "pending": 14218,
+ "withDate": 47,
+ "withImage": 85,
  "withPrice": 12,
  "ai": {
-  "calls": 732,
-  "failed": 627,
-  "quota": [],
-  "billing": false,
-  "billingBy": [],
-  "billingText": "",
+  "calls": 228,
+  "failed": 50,
+  "quota": [
+   "txc_345f"
+  ],
+  "billing": true,
+  "billingBy": [
+   "tenixe"
+  ],
+  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait f",
   "errorSample": {
-   "tenixe": "",
-   "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
+   "tenixe": "520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!",
+   "aiu": "403: {\"error\":{\"message\":\"This API key has no active plan. Purchase a plan to continue.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"subscription_inacti"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 105,
-    "failed": 0
+    "calls": 216,
+    "failed": 38
    },
    "aiu": {
-    "calls": 627,
-    "failed": 627
+    "calls": 12,
+    "failed": 12
    }
   },
   "down": false,
@@ -35,10 +39,10 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 3,
-  "billing": 0
+  "failed": 0,
+  "billing": 1
  },
  "problems": [
-  "เรียก AI ล้มเหลว 627/732 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe"
  ]
 }
