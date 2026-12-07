@@ -1,16 +1,16 @@
 {
- "finishedAt": "2026-12-06T19:31:36.564Z",
+ "finishedAt": "2026-12-07T01:58:58.857Z",
  "runner": "github",
- "total": 20230,
- "upcoming": 9319,
- "added": 12,
- "pending": 16279,
- "withDate": 48,
+ "total": 20232,
+ "upcoming": 8869,
+ "added": 0,
+ "pending": 14856,
+ "withDate": 46,
  "withImage": 87,
  "withPrice": 12,
  "ai": {
-  "calls": 519,
-  "failed": 470,
+  "calls": 254,
+  "failed": 246,
   "quota": [
    "txc_345f"
   ],
@@ -20,18 +20,18 @@
   ],
   "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait f",
   "errorSample": {
-   "tenixe": "terminated",
+   "tenixe": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit ",
    "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 75,
-    "failed": 26
+    "calls": 36,
+    "failed": 28
    },
    "aiu": {
-    "calls": 444,
-    "failed": 444
+    "calls": 218,
+    "failed": 218
    }
   },
   "down": false,
@@ -39,11 +39,11 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 8,
-  "billing": 1
+  "failed": 9,
+  "billing": 2
  },
  "problems": [
   "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe",
-  "เรียก AI ล้มเหลว 470/519 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "เรียก AI ล้มเหลว 246/254 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
