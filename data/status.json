@@ -1,33 +1,40 @@
 {
- "finishedAt": "2026-12-10T20:22:45.941Z",
+ "finishedAt": "2026-12-22T21:13:39.923Z",
  "runner": "github",
- "total": 21675,
- "upcoming": 9843,
- "added": 7,
- "pending": 18340,
- "withDate": 47,
- "withImage": 86,
- "withPrice": 12,
+ "total": 21921,
+ "upcoming": 8952,
+ "added": 0,
+ "pending": 3893,
+ "withDate": 42,
+ "withImage": 90,
+ "withPrice": 13,
  "ai": {
-  "calls": 832,
-  "failed": 714,
-  "quota": [],
-  "billing": false,
-  "billingBy": [],
-  "billingText": "",
+  "calls": 205,
+  "failed": 205,
+  "quota": [
+   "txc_345f",
+   "txc_bd70",
+   "txc_a9b5",
+   "txc_9fec"
+  ],
+  "billing": true,
+  "billingBy": [
+   "tenixe"
+  ],
+  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait f",
   "errorSample": {
-   "tenixe": "",
+   "tenixe": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit ",
    "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 118,
-    "failed": 0
+    "calls": 31,
+    "failed": 31
    },
    "aiu": {
-    "calls": 714,
-    "failed": 714
+    "calls": 174,
+    "failed": 174
    }
   },
   "down": false,
@@ -35,10 +42,11 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 16,
-  "billing": 0
+  "failed": 17,
+  "billing": 1
  },
  "problems": [
-  "เรียก AI ล้มเหลว 714/832 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe",
+  "เรียก AI ล้มเหลว 205/205 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
