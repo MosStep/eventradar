@@ -1,16 +1,16 @@
 {
- "finishedAt": "2026-12-23T02:53:35.132Z",
+ "finishedAt": "2026-12-23T12:03:51.616Z",
  "runner": "github",
- "total": 21922,
- "upcoming": 8938,
- "added": 0,
- "pending": 4986,
- "withDate": 42,
+ "total": 22102,
+ "upcoming": 9102,
+ "added": 24,
+ "pending": 6042,
+ "withDate": 43,
  "withImage": 89,
  "withPrice": 13,
  "ai": {
-  "calls": 302,
-  "failed": 302,
+  "calls": 667,
+  "failed": 588,
   "quota": [
    "txc_345f",
    "txc_bd70",
@@ -21,32 +21,32 @@
   "billingBy": [
    "tenixe"
   ],
-  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait f",
+  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait for ",
   "errorSample": {
-   "tenixe": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0.02 left until it resets. Turn on Use Credit ",
+   "tenixe": "empty completion (finish=stop)",
    "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 44,
-    "failed": 44
+    "calls": 109,
+    "failed": 30
    },
    "aiu": {
-    "calls": 258,
-    "failed": 258
+    "calls": 558,
+    "failed": 558
    }
   },
   "down": false,
-  "budget": false
+  "budget": true
  },
  "streak": {
   "rate": 0,
-  "failed": 18,
-  "billing": 2
+  "failed": 19,
+  "billing": 3
  },
  "problems": [
   "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe",
-  "เรียก AI ล้มเหลว 302/302 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "เรียก AI ล้มเหลว 588/667 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
