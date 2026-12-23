@@ -1,40 +1,36 @@
 {
- "finishedAt": "2026-12-23T12:03:51.616Z",
+ "finishedAt": "2026-12-23T20:41:40.012Z",
  "runner": "github",
- "total": 22102,
- "upcoming": 9102,
- "added": 24,
- "pending": 6042,
+ "total": 22104,
+ "upcoming": 9104,
+ "added": 0,
+ "pending": 7474,
  "withDate": 43,
  "withImage": 89,
  "withPrice": 13,
  "ai": {
-  "calls": 667,
-  "failed": 588,
+  "calls": 1093,
+  "failed": 1093,
   "quota": [
    "txc_345f",
-   "txc_bd70",
-   "txc_a9b5",
-   "txc_9fec"
+   "txc_bd70"
   ],
-  "billing": true,
-  "billingBy": [
-   "tenixe"
-  ],
-  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait for ",
+  "billing": false,
+  "billingBy": [],
+  "billingText": "",
   "errorSample": {
-   "tenixe": "empty completion (finish=stop)",
+   "tenixe": "402: {\"error\":{\"message\":\"Quota exceeded. Enable overusage or upgrade your plan to continue.\",\"type\":\"insufficient_quota\",\"code\":\"insufficient_quota\",\"param\":nu",
    "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 109,
-    "failed": 30
+    "calls": 19,
+    "failed": 19
    },
    "aiu": {
-    "calls": 558,
-    "failed": 558
+    "calls": 1074,
+    "failed": 1074
    }
   },
   "down": false,
@@ -42,11 +38,10 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 19,
-  "billing": 3
+  "failed": 20,
+  "billing": 0
  },
  "problems": [
-  "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe",
-  "เรียก AI ล้มเหลว 588/667 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "เรียก AI ล้มเหลว 1093/1093 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
