@@ -1,10 +1,10 @@
 {
- "finishedAt": "2026-12-23T20:41:40.012Z",
+ "finishedAt": "2026-12-24T03:07:05.674Z",
  "runner": "github",
  "total": 22104,
- "upcoming": 9104,
+ "upcoming": 9065,
  "added": 0,
- "pending": 7474,
+ "pending": 8280,
  "withDate": 43,
  "withImage": 89,
  "withPrice": 13,
@@ -25,12 +25,12 @@
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 19,
-    "failed": 19
+    "calls": 17,
+    "failed": 17
    },
    "aiu": {
-    "calls": 1074,
-    "failed": 1074
+    "calls": 1076,
+    "failed": 1076
    }
   },
   "down": false,
@@ -38,7 +38,7 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 20,
+  "failed": 21,
   "billing": 0
  },
  "problems": [
