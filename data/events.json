@@ -7879,7 +7879,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -81006,7 +81006,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": "http://www.bing.com/th?id=ONUT.X0aSoSPTEjaPvuS2y5B8iA&pid=News",
+  "image": null,
   "official": "https://www.eventpop.me/e/162785",
   "sources": [
    {
@@ -81024,7 +81024,7 @@
   "enriched": true,
   "imageHash": "a62c8b7a22abfbec",
   "imageTried": true,
-  "imageFrom": "https://thethaiger.com/th/news/1643131/",
+  "imageFrom": null,
   "imageTriedAt": "2026-12-27",
   "article": "https://thethaiger.com/th/news/1643131/",
   "placeChecked": true,
@@ -494943,7 +494943,7 @@
    }
   ],
   "added": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -572470,7 +572470,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -595713,7 +595713,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -689233,7 +689233,7 @@
    }
   ],
   "added": "2026-11-30",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -744975,7 +744975,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -748076,6 +748076,76 @@
   "article": "https://www.lanocion.es/velezmalaga/20261210/velezmalaga-inaugura-manyana-dos-exposiciones-sobr-c9384.html",
   "imageFrom": "https://www.lanocion.es/velezmalaga/20261210/velezmalaga-inaugura-manyana-dos-exposiciones-sobr-c9384.html",
   "imageHash": "cfe6530c803befdf",
+  "placeChecked": true
+ },
+ {
+  "id": "86743a5e4c88",
+  "name": "成都·放肆一点也可以一阿豆豆西南首展",
+  "name_th": null,
+  "start": "2026-12-11",
+  "end": "2027-01-10",
+  "venue": "COSMO成都",
+  "city": "成都市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥40",
+  "tags": [
+   "art"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/04jRDQTt1796110486_1796110486444.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008448",
+  "sources": [
+   {
+    "title": "成都·放肆一点也可以一阿豆豆西南首展",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008448",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202612/04jRDQTt1796110486_1796110486444.png"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "42456ca0ca0280f8",
+  "placeChecked": true
+ },
+ {
+  "id": "ac3fc9a6d32e",
+  "name": "上海·元笔记《游世方舟》RPG真人探索游戏",
+  "name_th": null,
+  "start": "2026-12-11",
+  "end": "2027-02-27",
+  "venue": "又又中心",
+  "city": "上海市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥88",
+  "tags": [
+   "game"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/WsS54iR11796970040_1796970040177.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008841",
+  "sources": [
+   {
+    "title": "上海·元笔记《游世方舟》RPG真人探索游戏",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008841",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202612/WsS54iR11796970040_1796970040177.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "9f19fd80c9cb8521",
   "placeChecked": true
  },
  {
@@ -758451,7 +758521,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -767704,7 +767774,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -768354,7 +768424,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -768676,7 +768746,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": "http://www.bing.com/th?id=ONUT.bnKfPCihRmiTKLQ7hnSfWQ&pid=News",
+  "image": null,
   "official": "https://www.eventpop.me/e/184618",
   "sources": [
    {
@@ -768701,7 +768771,7 @@
   "enriched": true,
   "imageHash": "15e31b62a0911ed1",
   "imageTried": true,
-  "imageFrom": "https://policywatch.thaipbs.or.th/article/education-18",
+  "imageFrom": null,
   "imageTriedAt": "2026-12-27",
   "article": "https://policywatch.thaipbs.or.th/article/education-18",
   "placeChecked": true,
@@ -774927,7 +774997,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -780585,7 +780655,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -781295,7 +781365,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -783738,7 +783808,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -786326,7 +786396,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -786467,7 +786537,7 @@
    "concert"
   ],
   "summary_th": null,
-  "image": "http://www.bing.com/th?id=ONUT.d9Rh9mCve_48eYzdOtGi9Q&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.jIe7LgtDO4I_uaAqCx5Nxw&pid=News",
   "official": "https://www.eventpop.me/e/186596",
   "sources": [
    {
@@ -786483,9 +786553,9 @@
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
-  "imageHash": "d81c03f3886c4f5f",
+  "imageHash": "fb5f59ba54ee9b95",
   "imageTried": true,
-  "imageFrom": "https://www.dailynews.co.th/news/6468264/",
+  "imageFrom": "https://bangkok-today.com/ais-siam-x-pmcu-%E0%B8%89%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%84%E0%B8%B2%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C-%E0%B9%80%E0%B8%99%E0%B8%A3%E0%B8%A1%E0%B8%B4/",
   "imageTriedAt": "2026-12-27",
   "article": "https://www.posttoday.com/pr-news/pr-news/753621",
   "placeChecked": true,
@@ -791150,7 +791220,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -798062,7 +798132,7 @@
    "lights"
   ],
   "summary_th": "มหกรรมนับถอยหลังสู่ปี 2570 ที่ไอคอนสยาม 27-31 ธ.ค. 2569",
-  "image": "http://www.bing.com/th?id=ONUT.rM8ZmIVYdI_StXcoPjRoqw&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.Xxekc8ehEpM4pSRXpyXeXA&pid=News",
   "official": "https://www.eventpop.me/e/186459",
   "sources": [
    {
@@ -798086,8 +798156,8 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.posttoday.com/lifestyle/752089",
-  "imageFrom": "https://th.headtopics.com/news/65109971221051175474-91062906",
-  "imageHash": "ab2f84d42d36c3e5",
+  "imageFrom": "https://th.headtopics.com/news/65109971221051171855-91077084",
+  "imageHash": "d834723412b994bd",
   "placeChecked": true,
   "verified": true,
   "priceTriedAt": "2026-12-23",
@@ -802971,7 +803041,7 @@
    "esports"
   ],
   "summary_th": null,
-  "image": "https://i2.hdslb.com/bfs/openplatform/202612/K8mro5n91797822420_1797822420334.jpg",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/teta4e6c1797821941_1797821941743.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1009139",
   "sources": [
    {
@@ -802994,10 +803064,17 @@
     "source": "bilibili会员购",
     "date": "2026-12-25",
     "image": "https://i2.hdslb.com/bfs/openplatform/202612/K8mro5n91797822420_1797822420334.jpg"
+   },
+   {
+    "title": "杭州·2027年王者荣耀KPL春季赛常规赛杭州LGD.NBW主场",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009143",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/teta4e6c1797821941_1797821941743.jpg"
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -803039,11 +803116,46 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
   "imageHash": "ad67030a2edd3f16",
+  "placeChecked": true
+ },
+ {
+  "id": "81b7b2a98507",
+  "name": "佛山·音乐剧明星新年音乐会",
+  "name_th": null,
+  "start": "2026-12-30",
+  "end": "2026-12-30",
+  "venue": "佛山大剧院",
+  "city": "佛山市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥180",
+  "tags": [
+   "stage"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/cEDnEmLG1795077778_1795077778261.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008037",
+  "sources": [
+   {
+    "title": "佛山·音乐剧明星新年音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008037",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202611/cEDnEmLG1795077778_1795077778261.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "e2009403423390b0",
   "placeChecked": true
  },
  {
@@ -804917,7 +805029,7 @@
    }
   ],
   "added": "2026-11-10",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -808167,7 +808279,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": null,
+  "image": "https://mmx.prnewswire.com/media/MS2052270/20261210214835EST_image_1.jpg?id=OA3126951&p=facebook",
   "official": "https://www.eventpop.me/e/177770",
   "sources": [
    {
@@ -808185,7 +808297,7 @@
   "enriched": true,
   "imageHash": "48a2c4d06e4ec1e5",
   "imageTried": true,
-  "imageFrom": null,
+  "imageFrom": "https://www.prnewswire.com/apac/news-releases/lumina-constellation-a-season-written-in-the-stars-302964107.html",
   "imageTriedAt": "2026-12-27",
   "article": "https://www.hirunews.lk/goldfmnews/504270/cinnamon-life-brings-back-dancing-through-the-decades-for-new-years-eve",
   "placeChecked": true,
@@ -809237,7 +809349,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809272,7 +809384,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809308,7 +809420,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809344,7 +809456,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809379,7 +809491,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809415,7 +809527,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809438,7 +809550,7 @@
    "anime"
   ],
   "summary_th": null,
-  "image": "https://i2.hdslb.com/bfs/openplatform/202611/NeqfwzbM1795682520_1795682520961.png",
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/3Q1sKPQ91796192467_1796192467219.png",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008416",
   "sources": [
    {
@@ -809457,7 +809569,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809492,7 +809604,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809527,7 +809639,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809562,7 +809674,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -810194,7 +810306,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -810264,7 +810376,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -810304,6 +810416,224 @@
   "verified": true,
   "enriched": true,
   "imageHash": "62a8eb7ba4704250",
+  "placeChecked": true
+ },
+ {
+  "id": "df7aa8c342c3",
+  "name": "常州·《LA LA LAND 爱乐之城》奥斯卡电影永恒经典金曲音乐会",
+  "name_th": null,
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "venue": "常州市工人文化宫剧场",
+  "city": "常州市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥75",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/x3fCLi5U1796178262_1796178262598.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008282",
+  "sources": [
+   {
+    "title": "常州·《LA LA LAND 爱乐之城》奥斯卡电影永恒经典金曲音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008282",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202611/g56kZUD41795598246_1795598246322.jpg"
+   },
+   {
+    "title": "杭州·《LALALAND爱乐之城》特别版经典电影名曲音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008473",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/x3fCLi5U1796178262_1796178262598.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "89469902688b3293",
+  "placeChecked": true
+ },
+ {
+  "id": "f9661d70a9be",
+  "name": "北京·俄罗斯鞑靼国家模范剧院芭蕾舞剧《天鹅湖》交响乐团现场伴奏版",
+  "name_th": null,
+  "start": "2026-12-31",
+  "end": "2027-01-03",
+  "venue": "天桥剧场",
+  "city": "北京市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥180",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/PD3kuzVe1795408173_1795408173323.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008086",
+  "sources": [
+   {
+    "title": "北京·俄罗斯鞑靼国家模范剧院芭蕾舞剧《天鹅湖》交响乐团现场伴奏版",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008086",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202611/PD3kuzVe1795408173_1795408173323.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "3be62f64cf23a964",
+  "placeChecked": true
+ },
+ {
+  "id": "fa727635e9a6",
+  "name": "重庆·【跨年马拉松】奇妙的烛光乐境·第二季 《天空之城》宫崎骏×久石让——跨年马拉松烛光音乐会",
+  "name_th": null,
+  "start": "2026-12-31",
+  "end": "2027-01-01",
+  "venue": "重庆国泰艺术中心",
+  "city": "重庆市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥105",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/PlxJ0jxO1795512066_1795512066360.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008294",
+  "sources": [
+   {
+    "title": "重庆·【跨年马拉松】奇妙的烛光乐境·第二季 《天空之城》宫崎骏×久石让——跨年马拉松烛光音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008294",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202611/PlxJ0jxO1795512066_1795512066360.png"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "6b839b35bc6621b2",
+  "placeChecked": true
+ },
+ {
+  "id": "32a2923d3e23",
+  "name": "【免费活动】镇江·八佰伴动漫国风汉服动漫嘉年华",
+  "name_th": null,
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "venue": "八佰伴(中山东路店)",
+  "city": "镇江市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥20",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/OZd6qCPd1796628035_1796628035465.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008646",
+  "sources": [
+   {
+    "title": "【免费活动】镇江·八佰伴动漫国风汉服动漫嘉年华",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008646",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/OZd6qCPd1796628035_1796628035465.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "57bb77e378c0c6d6",
+  "placeChecked": true
+ },
+ {
+  "id": "ad7b27c1a580",
+  "name": "【免费活动】黄冈·第四届居然之家动漫同人嘉年华&跨年夜专场（黄冈漫展）",
+  "name_th": null,
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "venue": "居然之家(黄冈家居生活MALL)",
+  "city": "黄冈市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥27",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/XefURClj1796779097_1796779097866.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008931",
+  "sources": [
+   {
+    "title": "【免费活动】黄冈·第四届居然之家动漫同人嘉年华&跨年夜专场（黄冈漫展）",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008931",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/XefURClj1796779097_1796779097866.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "a3bc8c11319ba685",
+  "placeChecked": true
+ },
+ {
+  "id": "637ac9994668",
+  "name": "漳州·跨年游园会",
+  "name_th": null,
+  "start": "2026-12-31",
+  "end": "2027-01-02",
+  "venue": "闽粤第一城",
+  "city": "漳州市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥48",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/wxNfzV2v1796643816_1796643816931.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009007",
+  "sources": [
+   {
+    "title": "漳州·跨年游园会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009007",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/wxNfzV2v1796643816_1796643816931.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "fc4bd668f804e84a",
   "placeChecked": true
  },
  {
@@ -814432,7 +814762,7 @@
    }
   ],
   "added": "2026-11-11",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -815633,7 +815963,7 @@
    }
   ],
   "added": "2026-11-17",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -815669,7 +815999,7 @@
    }
   ],
   "added": "2026-11-17",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -816439,7 +816769,7 @@
    }
   ],
   "added": "2026-11-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -816475,7 +816805,7 @@
    }
   ],
   "added": "2026-11-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -817986,7 +818316,7 @@
    }
   ],
   "added": "2026-11-24",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -819700,7 +820030,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -820234,7 +820564,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -820270,7 +820600,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -821610,7 +821940,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "enriched": true,
   "imageTried": true,
   "imageTriedAt": "2026-12-04",
@@ -822021,7 +822351,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822149,7 +822479,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822185,7 +822515,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822258,7 +822588,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822294,7 +822624,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822329,7 +822659,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822661,7 +822991,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824549,7 +824879,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824584,7 +824914,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824620,7 +824950,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824655,7 +824985,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824691,7 +825021,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824727,7 +825057,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824763,7 +825093,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824799,7 +825129,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824835,7 +825165,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824871,7 +825201,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824907,7 +825237,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824943,7 +825273,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824979,7 +825309,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825015,7 +825345,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825051,7 +825381,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825087,7 +825417,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825130,7 +825460,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825166,7 +825496,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825202,7 +825532,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825238,7 +825568,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825274,7 +825604,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825310,7 +825640,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825346,7 +825676,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825382,7 +825712,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825418,7 +825748,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825454,7 +825784,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825489,7 +825819,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825525,7 +825855,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825561,7 +825891,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825597,7 +825927,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825633,7 +825963,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825669,7 +825999,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825705,7 +826035,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825741,7 +826071,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825777,7 +826107,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825813,7 +826143,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825849,7 +826179,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825885,7 +826215,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825920,7 +826250,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825956,7 +826286,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825991,7 +826321,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826027,7 +826357,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826063,7 +826393,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826098,7 +826428,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826134,7 +826464,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826169,7 +826499,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826205,7 +826535,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826241,7 +826571,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826276,7 +826606,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826311,7 +826641,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826347,7 +826677,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826646,7 +826976,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826717,7 +827047,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826752,7 +827082,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -826787,11 +827117,82 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
   "imageHash": "92d05041e1673a17",
+  "placeChecked": true
+ },
+ {
+  "id": "76f0134d0c2c",
+  "name": "【免费活动】高淳·暮春五月•予你倾心国乙only同人",
+  "name_th": null,
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "venue": "八佰伴(高淳店)",
+  "city": "南京市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥20",
+  "tags": [
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/dpdA2tSK1797475518_1797475518335.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009061",
+  "sources": [
+   {
+    "title": "【免费活动】高淳·暮春五月•予你倾心国乙only同人",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009061",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202612/dpdA2tSK1797475518_1797475518335.png"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "3539ed188c15f115",
+  "placeChecked": true
+ },
+ {
+  "id": "cc219e85612d",
+  "name": "绵阳·非主流摇摆夜",
+  "name_th": null,
+  "start": "2027-01-01",
+  "end": "2027-01-01",
+  "venue": "绵阳迷宫艺术空间",
+  "city": "绵阳市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥10",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/hymN2w3V1796370500_1796370500311.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008582",
+  "sources": [
+   {
+    "title": "绵阳·非主流摇摆夜",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008582",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/hymN2w3V1796370500_1796370500311.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "7bbf970588ad10ed",
   "placeChecked": true
  },
  {
@@ -827907,7 +828308,7 @@
    }
   ],
   "added": "2026-11-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -827943,7 +828344,7 @@
    }
   ],
   "added": "2026-11-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -827979,7 +828380,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828066,7 +828467,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828141,7 +828542,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828176,7 +828577,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828212,7 +828613,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828336,7 +828737,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828371,7 +828772,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828406,7 +828807,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828442,7 +828843,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828477,7 +828878,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "enriched": true,
   "imageHash": null,
   "imageTried": true,
@@ -828550,7 +828951,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828728,7 +829129,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828764,7 +829165,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828836,7 +829237,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828871,7 +829272,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828907,7 +829308,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828931,7 +829332,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i2.hdslb.com/bfs/openplatform/202611/d2TXieAf1795660374_1795660374462.jpg",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/yDdjMO8E1797409379_1797409379776.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008435",
   "sources": [
    {
@@ -828940,10 +829341,17 @@
     "source": "bilibili会员购",
     "date": "2026-12-22",
     "image": "https://i2.hdslb.com/bfs/openplatform/202611/d2TXieAf1795660374_1795660374462.jpg"
+   },
+   {
+    "title": "荆门·幻炽次元动漫游戏嘉年华",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009027",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202612/yDdjMO8E1797409379_1797409379776.jpg"
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828978,7 +829386,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829002,7 +829410,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i0.hdslb.com/bfs/openplatform/202611/GqTfYEL11794279206_1794279206377.jpg",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202611/4QvVDBNj1794287188_1794287188282.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008105",
   "sources": [
    {
@@ -829021,7 +829429,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829057,7 +829465,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829093,7 +829501,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829129,7 +829537,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829165,7 +829573,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829201,7 +829609,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829236,7 +829644,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829272,7 +829680,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829308,7 +829716,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829344,7 +829752,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829380,7 +829788,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829415,7 +829823,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829451,7 +829859,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829487,7 +829895,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829523,7 +829931,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829546,7 +829954,7 @@
    "anime"
   ],
   "summary_th": null,
-  "image": "https://i2.hdslb.com/bfs/openplatform/202611/hfCVlXti1795751636_1795751636090.jpg",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/vXKAQLum1795750604_1795750604095.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008349",
   "sources": [
    {
@@ -829572,7 +829980,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829608,7 +830016,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829705,7 +830113,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829740,7 +830148,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829776,7 +830184,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829846,7 +830254,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -829886,6 +830294,218 @@
   "verified": true,
   "enriched": true,
   "imageHash": "781d9b94a84e9121",
+  "placeChecked": true
+ },
+ {
+  "id": "43c451fd3527",
+  "name": "贵阳·聂曦映专场见面会",
+  "name_th": null,
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "venue": "贵阳国际会议展览中心",
+  "city": "贵阳市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥100",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/7lcjtpfb1797082811_1797082811710.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008870",
+  "sources": [
+   {
+    "title": "贵阳·聂曦映专场见面会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008870",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202612/7lcjtpfb1797082811_1797082811710.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "558fbc82c6d56cfe",
+  "placeChecked": true
+ },
+ {
+  "id": "5617ef229ff3",
+  "name": "【免费活动】邳州·宏大欢乐买国漫嘉年华",
+  "name_th": null,
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "venue": "欢乐买生活广场(邳州宏大店)",
+  "city": "徐州市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥20",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/CGkR8EUu1797500709_1797500709120.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009106",
+  "sources": [
+   {
+    "title": "【免费活动】邳州·宏大欢乐买国漫嘉年华",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009106",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/CGkR8EUu1797500709_1797500709120.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "3b8235cd531194f6",
+  "placeChecked": true
+ },
+ {
+  "id": "2c76174e8fc7",
+  "name": "贵阳·音扣好宿舍专场见面会",
+  "name_th": null,
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "venue": "贵阳国际会议展览中心",
+  "city": "贵阳市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥238",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/WmrdcChr1797083308_1797083308333.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008872",
+  "sources": [
+   {
+    "title": "贵阳·音扣好宿舍专场见面会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008872",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/WmrdcChr1797083308_1797083308333.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "253ee70c8ab2a922",
+  "placeChecked": true
+ },
+ {
+  "id": "087b8f11e098",
+  "name": "【免费活动】肇庆·鼎湖万达首届动漫节",
+  "name_th": null,
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "venue": "肇庆鼎湖万达广场",
+  "city": "肇庆市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥30",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/YfUYC6PY1796952951_1796952951669.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008817",
+  "sources": [
+   {
+    "title": "【免费活动】肇庆·鼎湖万达首届动漫节",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008817",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202612/YfUYC6PY1796952951_1796952951669.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "b02fb0fd1f493f09",
+  "placeChecked": true
+ },
+ {
+  "id": "02d716d4f4ec",
+  "name": "深圳·【元旦·1月2日】2027·新年国风音乐会",
+  "name_th": null,
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "venue": "华夏艺术中心大剧场",
+  "city": "深圳市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥40",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/6rsxUDbe1794995575_1794995575317.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008006",
+  "sources": [
+   {
+    "title": "深圳·【元旦·1月2日】2027·新年国风音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008006",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202611/6rsxUDbe1794995575_1794995575317.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "8486a6bc8650cd8c",
+  "placeChecked": true
+ },
+ {
+  "id": "c9c2ed7d9d6f",
+  "name": "【免费活动】镇江·今宵动漫游戏展67.0",
+  "name_th": null,
+  "start": "2027-01-02",
+  "end": "2027-01-02",
+  "venue": "镇江京口吾悦广场",
+  "city": "镇江市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥20",
+  "tags": [
+   "game"
+  ],
+  "summary_th": null,
+  "image": "https://i2.hdslb.com/bfs/openplatform/202611/VaxTFUIV1795767291_1795767291249.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008356",
+  "sources": [
+   {
+    "title": "【免费活动】镇江·今宵动漫游戏展67.0",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008356",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202611/VaxTFUIV1795767291_1795767291249.png"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "d92e3bb1948842fb",
   "placeChecked": true
  },
  {
@@ -830330,7 +830950,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830366,7 +830986,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830402,7 +831022,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830437,7 +831057,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830473,7 +831093,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830508,7 +831128,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830544,7 +831164,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -831148,7 +831768,7 @@
    "anime"
   ],
   "summary_th": null,
-  "image": "https://i0.hdslb.com/bfs/openplatform/202612/Isfkc2Ya1797921553_1797921553090.png",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/HylfyOXg1797920607_1797920607247.png",
   "official": "https://show.bilibili.com/platform/detail.html?id=1009212",
   "sources": [
    {
@@ -831188,7 +831808,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -831728,6 +832348,41 @@
   "verified": true,
   "enriched": true,
   "imageHash": "cd7ffa181f8703a0",
+  "placeChecked": true
+ },
+ {
+  "id": "55e4d157a344",
+  "name": "长春·西班牙弗拉明戈经典舞剧《歌剧魅影》",
+  "name_th": null,
+  "start": "2027-01-07",
+  "end": "2027-01-07",
+  "venue": "长春国际会展中心大饭店",
+  "city": "长春市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥168",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/v22eihmr1796779260_1796779260505.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008755",
+  "sources": [
+   {
+    "title": "长春·西班牙弗拉明戈经典舞剧《歌剧魅影》",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008755",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/v22eihmr1796779260_1796779260505.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "a14e806072077329",
   "placeChecked": true
  },
  {
@@ -832471,7 +833126,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -832698,6 +833353,83 @@
   "verified": true,
   "enriched": true,
   "imageHash": "62105b3e01b69d98",
+  "placeChecked": true
+ },
+ {
+  "id": "ac6257457025",
+  "name": "北京·2027爱乐汇新年烛光音乐会",
+  "name_th": null,
+  "start": "2027-01-08",
+  "end": "2027-01-31",
+  "venue": "三里屯·爱乐汇艺术空间·城市演奏厅",
+  "city": "北京市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥209",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/BsoJi1r61796894079_1796894079086.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008816",
+  "sources": [
+   {
+    "title": "北京·2027爱乐汇新年烛光音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008816",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/BsoJi1r61796894079_1796894079086.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "0240e935cf7b9707",
+  "placeChecked": true
+ },
+ {
+  "id": "533544993c02",
+  "name": "上海·早鸟7折《好运来》籁之音歌行合唱团流行经典歌曲新年合唱音乐会",
+  "name_th": null,
+  "start": "2027-01-08",
+  "end": "2027-01-08",
+  "venue": "上海东方艺术中心",
+  "city": "上海市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥100",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/krT7lbVc1794473385_1794473385940.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1007857",
+  "sources": [
+   {
+    "title": "上海·早鸟7折《好运来》籁之音歌行合唱团流行经典歌曲新年合唱音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1007857",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202611/C1NmaCh21794472087_1794472087527.jpg"
+   },
+   {
+    "title": "上海·早鸟7折《后来·遇见》籁之音歌行合唱团经典流行歌曲合唱音乐会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1007856",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202611/krT7lbVc1794473385_1794473385940.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": null,
   "placeChecked": true
  },
  {
@@ -834264,7 +834996,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -834299,7 +835031,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -834334,7 +835066,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -834369,7 +835101,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -834451,7 +835183,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -834486,7 +835218,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -835019,7 +835751,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -835342,7 +836074,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -835453,6 +836185,112 @@
   "verified": true,
   "enriched": true,
   "imageHash": "4374e7a85f42efa4",
+  "placeChecked": true
+ },
+ {
+  "id": "0b9b80328fb6",
+  "name": "深圳·第二届BIG游戏展",
+  "name_th": null,
+  "start": "2027-01-09",
+  "end": "2027-01-10",
+  "venue": "南山文体中心",
+  "city": "深圳市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥78",
+  "tags": [
+   "game"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/JNmHPaPE1796645066_1796645066834.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009080",
+  "sources": [
+   {
+    "title": "深圳·第二届BIG游戏展",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009080",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202612/JNmHPaPE1796645066_1796645066834.png"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "c7280678dd0598b8",
+  "placeChecked": true
+ },
+ {
+  "id": "f8c7879cd7b1",
+  "name": "武汉·次元蛋二游签售会",
+  "name_th": null,
+  "start": "2027-01-09",
+  "end": "2027-01-10",
+  "venue": "Happy站台C馆",
+  "city": "武汉市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥88",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/r5U615pL1797500121_1797500121155.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009063",
+  "sources": [
+   {
+    "title": "武汉·次元蛋二游签售会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009063",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/r5U615pL1797500121_1797500121155.png"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": null,
+  "placeChecked": true
+ },
+ {
+  "id": "0da54681ac6b",
+  "name": "重庆·老登同人only",
+  "name_th": null,
+  "start": "2027-01-09",
+  "end": "2027-01-09",
+  "venue": "重庆市2077赛博城市",
+  "city": "重庆市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥68",
+  "tags": [
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/qeZ8NwpH1796097959_1796097959320.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1008531",
+  "sources": [
+   {
+    "title": "重庆·老登同人only",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1008531",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/qeZ8NwpH1796097959_1796097959320.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "b9c8e7ccb7e8c513",
   "placeChecked": true
  },
  {
@@ -836350,7 +837188,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -836499,7 +837337,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -836653,6 +837491,41 @@
   "imageFrom": null,
   "imageTriedAt": "2026-12-27",
   "article": null,
+  "placeChecked": true
+ },
+ {
+  "id": "a011b88b8a77",
+  "name": "深圳·同根之音，歧路而鸣 Ave Mujica xMygo，Only Live（鸡狗对邦专场演出）",
+  "name_th": null,
+  "start": "2027-01-10",
+  "end": "2027-01-10",
+  "venue": "深圳MAO Livehouse（海上世界店）",
+  "city": "深圳市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥99",
+  "tags": [
+   "concert"
+  ],
+  "summary_th": null,
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/xZFySFcM1798023383_1798023383210.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009293",
+  "sources": [
+   {
+    "title": "深圳·同根之音，歧路而鸣 Ave Mujica xMygo，Only Live（鸡狗对邦专场演出）",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009293",
+    "source": "bilibili会员购",
+    "date": "2026-12-27",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202612/xZFySFcM1798023383_1798023383210.jpg"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "699516dc875b921d",
   "placeChecked": true
  },
  {
@@ -841781,7 +842654,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -841972,7 +842845,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842306,7 +843179,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842342,7 +843215,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842556,7 +843429,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842591,7 +843464,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842633,7 +843506,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842668,7 +843541,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842703,7 +843576,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842808,7 +843681,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842843,7 +843716,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843242,7 +844115,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843667,7 +844540,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843702,7 +844575,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843776,7 +844649,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843811,7 +844684,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -846218,6 +847091,41 @@
   "placeChecked": true
  },
  {
+  "id": "2e8f54d91927",
+  "name": "Docker for Developers in Practice from Source Code to CI/CD",
+  "name_th": null,
+  "start": "2027-01-21",
+  "end": "2027-01-22",
+  "venue": "IMC Institute",
+  "city": "Bangkok",
+  "country": "TH",
+  "region": null,
+  "online": false,
+  "price_th": null,
+  "tags": [
+   "expo"
+  ],
+  "summary_th": null,
+  "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/659/large/b4ebb2027386d25de266c59b1f8751dab01dcdd8.jpg?1796790357",
+  "official": "https://www.eventpop.me/e/185659",
+  "sources": [
+   {
+    "title": "Docker for Developers in Practice from Source Code to CI/CD",
+    "link": "https://www.eventpop.me/e/185659",
+    "source": "Eventpop",
+    "date": "2026-12-27",
+    "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/659/large/b4ebb2027386d25de266c59b1f8751dab01dcdd8.jpg?1796790357"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "413ba969bdbef4dd",
+  "placeChecked": true
+ },
+ {
   "id": "a65ad861e5bd",
   "name": "NieR : Orchestra Concert 2026  [YoRHa]",
   "name_th": "นีเออร์ : ออร์เคสตร้าคอนเสิร์ต 2026 [โยร์ฮา]",
@@ -847304,6 +848212,41 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": null,
+  "placeChecked": true
+ },
+ {
+  "id": "b31d18145a34",
+  "name": "AI Governance & Security for Agents",
+  "name_th": null,
+  "start": "2027-01-22",
+  "end": "2027-01-22",
+  "venue": "IMC Institute",
+  "city": "Bangkok",
+  "country": "TH",
+  "region": null,
+  "online": false,
+  "price_th": null,
+  "tags": [
+   "expo"
+  ],
+  "summary_th": null,
+  "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/692/large/507392f1df38c26cb27bd2c8e9320947f5f28f63.jpg?1796790448",
+  "official": "https://www.eventpop.me/e/185692",
+  "sources": [
+   {
+    "title": "AI Governance & Security for Agents",
+    "link": "https://www.eventpop.me/e/185692",
+    "source": "Eventpop",
+    "date": "2026-12-27",
+    "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/692/large/507392f1df38c26cb27bd2c8e9320947f5f28f63.jpg?1796790448"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "26cee12b277285dd",
   "placeChecked": true
  },
  {
@@ -848542,7 +849485,7 @@
    }
   ],
   "added": "2026-11-13",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "enriched": true,
   "imageHash": "d5295ebc9d87db8e",
   "placeChecked": true,
@@ -848685,7 +849628,7 @@
    }
   ],
   "added": "2026-11-19",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848834,7 +849777,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848869,7 +849812,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848988,7 +849931,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849126,7 +850069,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849225,7 +850168,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849299,7 +850242,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849334,7 +850277,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849519,7 +850462,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849554,7 +850497,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849589,7 +850532,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849624,7 +850567,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849660,7 +850603,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849696,7 +850639,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849732,7 +850675,7 @@
    }
   ],
   "added": "2026-12-23",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849767,11 +850710,47 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
   "imageHash": "f8061ae430d9a7c4",
+  "placeChecked": true
+ },
+ {
+  "id": "b28408ed93e9",
+  "name": "THE NEGOTIATOR: EXECUTIVE CHARISMA & HIGH-STAKES DEAL CLOSING 1st Class",
+  "name_th": null,
+  "start": "2027-01-23",
+  "end": "2027-01-23",
+  "venue": "Novotel Bangkok Sukhumvit 20",
+  "city": "Bangkok",
+  "country": "TH",
+  "region": null,
+  "online": false,
+  "price_th": null,
+  "tags": [
+   "workshop",
+   "expo"
+  ],
+  "summary_th": null,
+  "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/327/large/5d9fb65c2c93967b852073fd020306c57f3b749e.jpeg?1796444907",
+  "official": "https://www.eventpop.me/e/185327",
+  "sources": [
+   {
+    "title": "THE NEGOTIATOR: EXECUTIVE CHARISMA & HIGH-STAKES DEAL CLOSING 1st Class",
+    "link": "https://www.eventpop.me/e/185327",
+    "source": "Eventpop",
+    "date": "2026-12-27",
+    "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/327/large/5d9fb65c2c93967b852073fd020306c57f3b749e.jpeg?1796444907"
+   }
+  ],
+  "added": "2026-12-27",
+  "updated": "2026-12-27",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "3978d3246b9b316d",
   "placeChecked": true
  },
  {
@@ -850215,7 +851194,7 @@
    }
   ],
   "added": "2026-11-17",
-  "updated": "2026-12-09",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850366,7 +851345,7 @@
    }
   ],
   "added": "2026-11-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850402,7 +851381,7 @@
    }
   ],
   "added": "2026-11-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850438,7 +851417,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850481,7 +851460,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850632,7 +851611,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850667,7 +851646,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850744,7 +851723,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850779,7 +851758,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850815,7 +851794,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850851,7 +851830,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850922,7 +851901,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851551,7 +852530,7 @@
    }
   ],
   "added": "2026-11-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -853364,7 +854343,7 @@
    }
   ],
   "added": "2026-11-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -853555,7 +854534,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i0.hdslb.com/bfs/openplatform/202611/8iFGvef61795298780_1795298780654.jpg",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/LkgEWlGP1798300228_1798300228550.png",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008170",
   "sources": [
    {
@@ -853567,7 +854546,7 @@
    }
   ],
   "added": "2026-11-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -853641,7 +854620,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855110,7 +856089,7 @@
    }
   ],
   "added": "2026-11-16",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855146,7 +856125,7 @@
    }
   ],
   "added": "2026-11-17",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855210,7 +856189,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202611/7egQVOAL1795415870_1795415870121.png",
+  "image": "https://i2.hdslb.com/bfs/openplatform/202611/VEaEb0251794838026_1794838026705.png",
   "official": "https://show.bilibili.com/platform/detail.html?id=1007948",
   "sources": [
    {
@@ -855229,7 +856208,7 @@
    }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855265,7 +856244,7 @@
    }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855300,7 +856279,7 @@
    }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855740,7 +856719,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855811,7 +856790,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855897,7 +856876,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855932,7 +856911,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855967,7 +856946,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856003,7 +856982,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856098,7 +857077,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856159,7 +857138,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202611/lzRnPVFc1796038451_1796038451378.jpg",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/8IQohVYi1796253574_1796253574728.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008694",
   "sources": [
    {
@@ -856192,7 +857171,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856228,7 +857207,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856349,7 +857328,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856384,7 +857363,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856419,7 +857398,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856455,7 +857434,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856490,7 +857469,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856525,7 +857504,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856561,7 +857540,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856596,7 +857575,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856632,7 +857611,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856668,7 +857647,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856778,7 +857757,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857565,7 +858544,7 @@
    }
   ],
   "added": "2026-11-19",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857601,7 +858580,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857779,7 +858758,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857815,7 +858794,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857851,7 +858830,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -859829,7 +860808,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860174,7 +861153,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860491,7 +861470,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860759,7 +861738,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860868,7 +861847,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860904,7 +861883,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860940,7 +861919,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -860976,7 +861955,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -861232,7 +862211,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -861268,7 +862247,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -864263,7 +865242,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -864443,7 +865422,7 @@
    }
   ],
   "added": "2026-11-19",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -864479,7 +865458,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865043,7 +866022,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i2.hdslb.com/bfs/openplatform/202611/RSyLcEEW1794991918_1794991918849.jpg",
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/mYF630oP1798174385_1798174385963.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008032",
   "sources": [
    {
@@ -865055,7 +866034,7 @@
    }
   ],
   "added": "2026-11-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865091,7 +866070,7 @@
    }
   ],
   "added": "2026-11-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865207,7 +866186,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865511,7 +866490,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865546,7 +866525,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865582,7 +866561,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865618,7 +866597,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865654,7 +866633,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865690,7 +866669,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865726,7 +866705,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865762,7 +866741,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865834,7 +866813,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866357,7 +867336,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866505,7 +867484,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866578,7 +867557,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866614,7 +867593,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866649,7 +867628,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866684,7 +867663,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866720,7 +867699,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867321,7 +868300,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867357,7 +868336,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867393,7 +868372,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867517,7 +868496,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867606,7 +868585,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867642,7 +868621,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867678,7 +868657,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867714,7 +868693,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867750,7 +868729,7 @@
    }
   ],
   "added": "2026-12-26",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868654,7 +869633,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868879,7 +869858,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868952,7 +869931,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868988,7 +869967,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869024,7 +870003,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869059,7 +870038,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869095,7 +870074,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869131,7 +870110,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869166,7 +870145,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869202,7 +870181,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869238,7 +870217,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869274,7 +870253,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869349,7 +870328,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869824,7 +870803,7 @@
    }
   ],
   "added": "2026-11-12",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -869968,7 +870947,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870233,7 +871212,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -871803,7 +872782,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -872770,7 +873749,7 @@
    }
   ],
   "added": "2026-11-18",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873213,7 +874192,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873248,7 +874227,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873283,7 +874262,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873318,7 +874297,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873354,7 +874333,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-25",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873692,7 +874671,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -876102,7 +877081,7 @@
    }
   ],
   "added": "2026-11-24",
-  "updated": "2026-12-24",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -876337,7 +877316,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -876409,7 +877388,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -876625,7 +877604,7 @@
    }
   ],
   "added": "2026-12-23",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -892524,7 +893503,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -894777,7 +895756,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": "https://static.bangkokpost.com/media/content/20260418/c2_3239149_260420114333.jpg",
+  "image": null,
   "official": "https://www.eventpop.me/e/183282",
   "sources": [
    {
@@ -894795,7 +895774,7 @@
   "enriched": true,
   "imageHash": null,
   "imageTried": true,
-  "imageFrom": "https://www.bangkokpost.com/life/social-and-lifestyle/3239149/the-morning-after-bangkoks-biggest-songkran-yet",
+  "imageFrom": null,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.bangkokpost.com/life/social-and-lifestyle/3239149/the-morning-after-bangkoks-biggest-songkran-yet",
   "placeChecked": true,
@@ -906509,7 +907488,7 @@
    "fanmeet"
   ],
   "summary_th": "อีเวนต์พิเศษฉลองครบ 10 ปี Danshi Puripara จัดวันที่ 29 พ.ค. 2027",
-  "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbq_s2PTOySvbKK27XqmRbIDsBmp1w2Mb1lEebozY3KppPeTAnosryqJ4-SdFDBB6OP5x7O4wMK2ovGfN9p2v8nI5ZTshquYBuehFSQrfTEH2dRfsGiSDrsDK6Njnrvd6Q==",
+  "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/10/09/20261009dog00m200053000a/001.jpg",
   "official": null,
   "sources": [
    {
@@ -906544,7 +907523,7 @@
   "priceTriedAt": "2026-10-27",
   "placeChecked": true,
   "verified": true,
-  "imageFrom": "https://news.yahoo.co.jp/articles/46bc794cefd61cab12e9faf7a7046ee2e02c5016/images/000",
+  "imageFrom": "https://mantan-web.jp/article/20261009dog00m200053000a.html",
   "imageHash": null
  },
  {
@@ -940640,7 +941619,7 @@
    "fanmeet"
   ],
   "summary_th": "อีเวนต์ฉลองครบ 10 ปีของ Pripara ภาคผู้ชาย มีเพลงใหม่จาก WITH เปิดตัว",
-  "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbq_s2PTOySvbKK27XqmRbIDsBmp1w2Mb1lEebozY3KppPeTAnosryqJ4-SdFDBB6OP5x7O4wMK2ovGfN9p2v8nI5ZTshquYBuehFSQrfTEH2dRfsGiSDrsDK6Njnrvd6Q==",
+  "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/10/09/20261009dog00m200053000a/001.jpg",
   "official": null,
   "sources": [
    {
@@ -940661,7 +941640,7 @@
   "imageHash": null,
   "imageTriedAt": "2026-12-27",
   "article": "https://natalie.mu/comic/news/693078",
-  "imageFrom": "https://news.yahoo.co.jp/articles/46bc794cefd61cab12e9faf7a7046ee2e02c5016/images/000",
+  "imageFrom": "https://mantan-web.jp/article/20261009dog00m200053000a.html",
   "about_th": "งานนี้เป็นการเฉลิมฉลองครบรอบ 10 ปีของ 'ดานปุริ' (男プリ) จากอนิเมะ PriPara จัดขึ้นเพื่อแฟนคลับที่ชื่นชอบตัวละครชาย จะมีการเผยเพลงใหม่ของกลุ่ม WITH ผ่านภาพยนตร์พิเศษ และกิจกรรมอื่นๆ ที่เกี่ยวข้องกับซีรีส์",
   "highlights_th": [
    "เผยเพลงใหม่ของ WITH ผ่านภาพยนตร์พิเศษ",
@@ -1006342,7 +1007321,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ต Freya Skye ที่ O2 Academy Brixton ลอนดอน",
-  "image": "https://images.bangpremier.com/articleimage/2026_10_15__bssimg_1792077670cropped1830x1189.jpg",
+  "image": "https://images.bangpremier.com/articleimage/2026_11_11__bssimg_1794416270cropped2403x1562.jpg",
   "official": null,
   "sources": [
    {
@@ -1006362,7 +1007341,7 @@
   "article": "https://www.contactmusic.com/story/467/3627487/listen-christmas-has-come-early-for-freya-skye-britain-s-breakout-pop-star-of-2026",
   "placeChecked": true,
   "regionTried": true,
-  "imageFrom": "https://www.contactmusic.com/story/467/3627487/listen-christmas-has-come-early-for-freya-skye-britain-s-breakout-pop-star-of-2026",
+  "imageFrom": "https://www.contactmusic.com/story/467/3643230/freya-skye-wraps-stars-align-tour-and-reveals-her-debut-album-is-almost-finished-",
   "imageHash": null
  },
  {
@@ -1025148,7 +1026127,7 @@
    "lights"
   ],
   "summary_th": "ประเพณีออกพรรษาและแขวนโคมถวายพุทธบูชาที่เจ้าพ่อกู่ช้าง จ.ลำพูน",
-  "image": "https://77kaodedai.b-cdn.net/2026/01/07/news-20260107-132640-001-MRSUTTIPONGSETTARANGSRI.webp",
+  "image": "https://s359.thaicdn.net/r/1200/630/pagebuilder/25bea592-3c58-4186-a54f-00075a9e0153.jpg",
   "official": null,
   "sources": [
    {
@@ -1025166,7 +1026145,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://travel.kapook.com/view304179.html",
-  "imageFrom": "https://77kaoded.news/07/01/2026/travel/mr-suttipongsettarangsri/59433/",
+  "imageFrom": "https://travel.kapook.com/view304179.html",
   "placeChecked": true,
   "imageHash": null,
   "hidden": true,
@@ -1025266,7 +1026245,7 @@
    "concert"
   ],
   "summary_th": "เดอะ แจ็คสันส์ แสดงสดที่ O2 Apollo เมืองแมนเชสเตอร์",
-  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
   "official": null,
   "sources": [
    {
@@ -1025284,7 +1026263,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
+  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
   "placeChecked": true,
   "imageHash": null
  },
@@ -1028200,7 +1029179,7 @@
    "concert"
   ],
   "summary_th": "เดอะแจ็คสันส์จะแสดงคอนเสิร์ตที่วูล์ฟแฮมป์ตัน",
-  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
   "official": null,
   "sources": [
    {
@@ -1028217,7 +1029196,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
+  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
   "placeChecked": true,
   "imageHash": null,
   "dateTried": true
@@ -1051850,7 +1052829,7 @@
    "concert"
   ],
   "summary_th": "ฟอล์เอาท์บอยประกาศทัวร์โลก 2027 พร้อมโชว์ที่ลอนดอนสเตเดียม",
-  "image": "https://media.timeout.com/images/106465886/image.jpg",
+  "image": "https://www.nme.com/wp-content/uploads/2026/11/fall-out-boy@2000x1270.jpg",
   "official": null,
   "sources": [
    {
@@ -1051874,7 +1052853,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.timeout.com/uk/news/fall-out-boy-uk-tour-2027-dates-presale-prices-111026",
-  "imageFrom": "https://www.timeout.com/uk/news/fall-out-boy-uk-tour-2027-dates-presale-prices-111026",
+  "imageFrom": "https://www.nme.com/news/music/fall-out-boy-return-with-intense-single-aces-and-announce-2027-uk-european-and-north-american-twilight-of-the-punks-tour-3975527",
   "imageHash": null,
   "placeChecked": true,
   "dateTried": true
@@ -1072656,7 +1073635,7 @@
   "article": "https://www.darlingtonandstocktontimes.co.uk/news/26736935.harrogate-food-drink-festival-return-four-stages/",
   "imageFrom": "https://www.thenorthernecho.co.uk/news/26479965.harrogate-food-drink-festival-returns-weekend/",
   "placeChecked": true,
-  "imageHash": null
+  "imageHash": "5ec26be053923a0b"
  },
  {
   "id": "ac25d980e778",
@@ -1095432,7 +1096411,7 @@
    "concert"
   ],
   "summary_th": "จังเกิลประกาศชุดโชว์ฤดูร้อน 2027 ในสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/jungle@2000x1270.jpg",
+  "image": "https://i2-prod.manchestereveningnews.co.uk/article34973949.ece/ALTERNATES/s1200d/1_Jungle-PR-300b3209_Jungle_44A2048_landscape.jpg",
   "official": null,
   "sources": [
    {
@@ -1095449,7 +1096428,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
-  "imageFrom": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
+  "imageFrom": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/jungle-announce-massive-manchester-2027-34973627",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1097143,7 +1098122,7 @@
    "comedy"
   ],
   "summary_th": "ริกกี เบอร์เกอว์ เพิ่ม 4 วันแสดงในทัวร์ 'Legend Tour' ขายบัตรแล้ว",
-  "image": "https://www.oxfordmail.co.uk/resources/images/21629880.jpg?type=og-image&xType=0&yType=62",
+  "image": "https://www.yorkpress.co.uk/resources/images/21085647.jpg?type=og-image",
   "official": null,
   "sources": [
    {
@@ -1097160,7 +1098139,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.chortle.co.uk/news/2026/06/19/60810/ricky_gervais_announces_2026-27_tour_legend?share=pinterest&nb=1",
-  "imageFrom": "https://www.oxfordmail.co.uk/news/26669743.ricky-gervais-announces-2027-uk-tour-show-oxford/?afd_azwaf_tok=eyJraWQiOiIyRTI2QzM5NkVBRTdENEZGNzAyRkFFN0M0MTBCQjBBNDRDRjg3NjgzMzM2NjEwNDk0MURFNUVBODFFODU5R",
+  "imageFrom": "https://www.yorkpress.co.uk/news/26695396.ricky-gervais-brings-legend-tour-york-leeds/",
   "placeChecked": true,
   "imageHash": null
  },
@@ -1097712,7 +1098691,7 @@
    "concert"
   ],
   "summary_th": "วง Echo & The Bunnymen และ Happy Mondays ประกาศทัวร์ร่วมกันปี 2027 ทั่วสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://i2-prod.liverpoolecho.co.uk/article34974403.ece/ALTERNATES/s1200d/0_The-MS-Bank-ArenaKings-DockLiverpoolPic-Andrew-Teebay.jpg",
   "official": null,
   "sources": [
    {
@@ -1097729,7 +1098708,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://www.liverpoolecho.co.uk/whats-on/music-nightlife-news/two-music-legends-announce-joint-34974140",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1101556,7 +1102535,7 @@
    "concert"
   ],
   "summary_th": "แฮปปี้ มันเดย์ส์ และ อีโค แอนด์ เดอะ บันนี่เมน ประกาศทัวร์ร่วมกันทั่ว UK ในปี 2027",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://www.music-news.com/images/news/EchoandtheBunnymen5.jpg",
   "official": null,
   "sources": [
    {
@@ -1101608,7 +1102587,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://www.music-news.com/news/Underground/192523/Echo-The-Bunnymen-and-Happy-Mondays-announce-joint-UK-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1102892,7 +1103871,7 @@
    "concert"
   ],
   "summary_th": "อีโค แอนด์ เดอะ บันนีเมนร่วมกับแฮปปี้ มันเดย์ส์ ประกาศทัวร์ 6 วันที่สหราชอาณาจักรในปี 2027",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://i2-prod.liverpoolecho.co.uk/article34974403.ece/ALTERNATES/s1200d/0_The-MS-Bank-ArenaKings-DockLiverpoolPic-Andrew-Teebay.jpg",
   "official": null,
   "sources": [
    {
@@ -1102923,7 +1103902,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://www.liverpoolecho.co.uk/whats-on/music-nightlife-news/two-music-legends-announce-joint-34974140",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1125224,7 +1126203,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลโอเปราเบิร์กเชียร์ประกาศฤดูกาลซัมเมอร์ 2027",
-  "image": "https://www.broadwayworld.com/bworld1523/assets/img/bww-social-default.jpg",
+  "image": "https://cloudimages2.broadwayworld.com/columnpiccloud/Berkshire-Opera-Festival-to-Stage-ROSSINI-S-CINDERELLA-and-POSTCARD-FROM-MOROCCO-in-2027-Season-1796148615.jpg?format=jpeg&quality=80&width=1200",
   "official": null,
   "sources": [
    {
@@ -1125241,7 +1126220,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://nysmusic.com/2026/12/04/berkshire-opera-festival-announces-summer-2027-season/",
-  "imageFrom": "https://www.broadwayworld.com/boston/regional/Postcard-from-Morocco",
+  "imageFrom": "https://www.broadwayworld.com/boston/article/Rossinis-CINDERELLA-and-POSTCARD-FROM-MOROCCO-Set-for-Berkshire-Opera-Festival-2027-20261201",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1125869,7 +1126848,7 @@
    "movie"
   ],
   "summary_th": "ลาลาลैंड อิน คอนเสิร์ต ทัวร์ 2570 จะมีการแสดงที่มานิลา",
-  "image": "https://s.yimg.com/lo/mysterio/api/fa71bc9dc18a54ab92704168714fc95d7d73b39ac8f738b36691827d8a802b6b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F6d885b4470f777bf81886262b69f2894",
+  "image": "https://images.gmanews.tv/webpics/2016/12/LaLaLand_2016_12_09_17_29_14.jpg",
   "official": null,
   "sources": [
    {
@@ -1125921,7 +1126900,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1011761/la-la-land-in-concert-to-bring-musical-experience-to-manila-in-2027/story/?just_in",
-  "imageFrom": "https://www.yahoo.com/entertainment/movies/articles/la-la-land-concert-taking-223959113.html",
+  "imageFrom": "https://www.gmanetwork.com/news/lifestyle/hobbiesandactivities/1011761/la-la-land-in-concert-to-bring-musical-experience-to-manila-in-2027/story/",
   "imageHash": "1c5dace6c14b4781",
   "placeChecked": true
  },
@@ -1138824,7 +1139803,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลดนตรีฟรี แจมบาลู 2027 จะจัดคอนเสิร์ตฟรีมากกว่า 60 ศิลปินทั่ว 12 สถานที่ในดัลลัส-ฟอร์ทเวิร์ธ",
-  "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
+  "image": "https://www.dallasobserver.com/wp-content/uploads/sites/3/2026/12/Cure_For_Paranoia_ACLFest_credit_RachelParker_004.jpg",
   "official": "https://jambaloo.live/music-prize-2026/?utm_source=TicketNews&utm_medium=content",
   "sources": [
    {
@@ -1138843,7 +1139822,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-27",
   "article": "https://www.dallasobserver.com/music/jambaloo-festival-unveils-its-2027-lineup-and-its-stacked-40741497/",
-  "imageFrom": "https://www.morningstar.com/news/pr-newswire/20260923da54644/jambaloo-announces-2027-free-week-festival-music-prize-dates"
+  "imageFrom": "https://www.dallasobserver.com/music/jambaloo-festival-unveils-its-2027-lineup-and-its-stacked-40741497/"
  },
  {
   "id": "1cc33d4d49d7",
