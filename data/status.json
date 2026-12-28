@@ -1,16 +1,16 @@
 {
- "finishedAt": "2026-12-28T02:54:07.811Z",
+ "finishedAt": "2026-12-28T13:28:40.533Z",
  "runner": "github",
- "total": 22180,
- "upcoming": 8726,
+ "total": 22185,
+ "upcoming": 8731,
  "added": 0,
- "pending": 20179,
+ "pending": 22088,
  "withDate": 41,
  "withImage": 89,
  "withPrice": 12,
  "ai": {
-  "calls": 1098,
-  "failed": 1098,
+  "calls": 1103,
+  "failed": 1103,
   "quota": [
    "txc_345f",
    "txc_bd70"
@@ -25,12 +25,12 @@
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 18,
-    "failed": 18
+    "calls": 17,
+    "failed": 17
    },
    "aiu": {
-    "calls": 1080,
-    "failed": 1080
+    "calls": 1086,
+    "failed": 1086
    }
   },
   "down": false,
@@ -38,10 +38,10 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 34,
+  "failed": 35,
   "billing": 0
  },
  "problems": [
-  "เรียก AI ล้มเหลว 1098/1098 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "เรียก AI ล้มเหลว 1103/1103 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
