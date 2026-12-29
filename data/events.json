@@ -521515,7 +521515,7 @@
    "festival"
   ],
   "summary_th": "งานแสดงสินค้าและเทศกาลอาหารในพีดมอนต์ อิตาลี วันที่ 21-22 พ.ย. 2569",
-  "image": null,
+  "image": "https://s.yimg.com/lo/mysterio/api/6ed53cbbe5689b7d01cf7d7034f1fcacc22ee8b5f66e9c62eaa7fa008be08026/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgreenville-news%2F1aa958d519b8aa621435d80ce75b89e9",
   "official": null,
   "sources": [
    {
@@ -521530,10 +521530,10 @@
   "updated": "2026-11-21",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-25",
+  "imageTriedAt": "2026-12-28",
   "article": "https://www.greenvilleonline.com/story/news/local/2025/10/10/fall-for-greenville-piedmont-interstate-fair-and-more-fall-festivals/86587138007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z114131p000750c000750e000500v114131d114528&gca-ft=158&gca-ds=sophi",
   "placeChecked": true,
-  "imageFrom": null
+  "imageFrom": "https://www.yahoo.com/news/articles/fall-greenville-piedmont-interstate-fair-114132452.html"
  },
  {
   "id": "e37fd2e9fc39",
@@ -572470,7 +572470,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -689233,7 +689233,7 @@
    }
   ],
   "added": "2026-11-30",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -744975,7 +744975,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -766078,7 +766078,7 @@
    "art"
   ],
   "summary_th": null,
-  "image": "https://static.amarintv.com/media/PJVlR0ljpOBEr8h71jow81osGPGJrtCY6eaSNj65GWUotN5y34sFkbdo2ri8kfxcAl.jpg",
+  "image": "https://img.pptvhd36.com/thumbor/2022/09/13/news-5c75b4b2b6.jpg",
   "official": "https://www.eventpop.me/e/186628",
   "sources": [
    {
@@ -766096,7 +766096,7 @@
   "enriched": true,
   "imageHash": null,
   "imageTried": true,
-  "imageFrom": "https://www.amarintv.com/news/politic/517543",
+  "imageFrom": "https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/180517",
   "imageTriedAt": "2026-12-28",
   "article": "https://www.khaosod.co.th/entertainment/news_8206536",
   "placeChecked": true,
@@ -767774,7 +767774,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -768424,7 +768424,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -768746,7 +768746,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": "https://medias.thansettakij.com/uploads/images/md/2026/12/4qlPJxTfyGFB9eSvzD6h.webp",
+  "image": "http://www.bing.com/th?id=ONUT.bnKfPCihRmiTKLQ7hnSfWQ&pid=News",
   "official": "https://www.eventpop.me/e/184618",
   "sources": [
    {
@@ -768769,9 +768769,9 @@
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
-  "imageHash": "ceb36e0be3045eea",
+  "imageHash": "15e31b62a0911ed1",
   "imageTried": true,
-  "imageFrom": "https://www.thansettakij.com/general-news/675789",
+  "imageFrom": "https://policywatch.thaipbs.or.th/article/education-18",
   "imageTriedAt": "2026-12-28",
   "article": "https://policywatch.thaipbs.or.th/article/education-18",
   "placeChecked": true,
@@ -774997,7 +774997,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -780114,7 +780114,7 @@
    "concert"
   ],
   "summary_th": null,
-  "image": "https://media.nationthailand.com/uploads/images/md/2026/12/AKcTbgZwf22ZwQlBRVcc.webp",
+  "image": "https://static.bangkokpost.com/media/content/20261205/c1_3367044_700.jpeg",
   "official": "https://www.eventpop.me/e/186461",
   "sources": [
    {
@@ -780132,7 +780132,7 @@
   "enriched": true,
   "imageHash": "6333f111b430655a",
   "imageTried": true,
-  "imageFrom": "https://www.nationthailand.com/pr-news/pr-news/40074396",
+  "imageFrom": "https://www.bangkokpost.com/thailand/pr/3367044/the-mall-lifestore-unveils-happiness-headquarters-for-new-year-2027",
   "imageTriedAt": "2026-12-28",
   "article": "https://www.bangkokpost.com/thailand/pr/3367044/the-mall-lifestore-unveils-happiness-headquarters-for-new-year-2027",
   "placeChecked": true,
@@ -791220,7 +791220,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -803041,7 +803041,7 @@
    "esports"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202612/teta4e6c1797821941_1797821941743.jpg",
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/x3FREQJO1797821761_1797821761295.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1009139",
   "sources": [
    {
@@ -803074,7 +803074,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -803116,7 +803116,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -805029,7 +805029,7 @@
    }
   ],
   "added": "2026-11-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -808279,7 +808279,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/11/1345557.jpg",
+  "image": "https://mmx.prnewswire.com/media/MS2052270/20261210214835EST_image_1.jpg?id=OA3126951&p=facebook",
   "official": "https://www.eventpop.me/e/177770",
   "sources": [
    {
@@ -808297,7 +808297,7 @@
   "enriched": true,
   "imageHash": "48a2c4d06e4ec1e5",
   "imageTried": true,
-  "imageFrom": "https://www.manilatimes.net/2026/12/11/tmt-newswire/pr-newswire/lumina-constellation-a-season-written-in-the-stars/2488293",
+  "imageFrom": "https://www.prnewswire.com/apac/news-releases/lumina-constellation-a-season-written-in-the-stars-302964107.html",
   "imageTriedAt": "2026-12-28",
   "article": "https://www.hirunews.lk/goldfmnews/504270/cinnamon-life-brings-back-dancing-through-the-decades-for-new-years-eve",
   "placeChecked": true,
@@ -809384,7 +809384,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809420,7 +809420,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809456,7 +809456,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -809697,7 +809697,7 @@
    "concert"
   ],
   "summary_th": null,
-  "image": "http://www.bing.com/th?id=ONUT.hX-de8vEpLg7UdPgvainzg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT._8mMs3CtpXgwAr3ZqL1fqA&pid=News",
   "official": "https://www.eventpop.me/e/186599",
   "sources": [
    {
@@ -809714,11 +809714,11 @@
   "verified": true,
   "enriched": true,
   "imageTried": true,
-  "imageFrom": "https://thethaiger.com/th/news/1649158/",
+  "imageFrom": "https://www.posttoday.com/lifestyle/753863",
   "imageTriedAt": "2026-12-28",
   "article": "https://droidsans.com/countdown-to-2027-event-location-bangkok-thailand/",
   "placeChecked": true,
-  "imageHash": "d3dd257395972db7",
+  "imageHash": "1669d1d55f368f08",
   "priceTriedAt": "2026-12-23"
  },
  {
@@ -820564,7 +820564,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -820600,7 +820600,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822351,7 +822351,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -822659,7 +822659,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824950,7 +824950,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -824985,7 +824985,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825021,7 +825021,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825057,7 +825057,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825129,7 +825129,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825165,7 +825165,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825201,7 +825201,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825237,7 +825237,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825273,7 +825273,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825309,7 +825309,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825345,7 +825345,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825381,7 +825381,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825417,7 +825417,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825496,7 +825496,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825532,7 +825532,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -825676,7 +825676,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828502,7 +828502,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828577,7 +828577,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828612,7 +828612,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828648,7 +828648,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828842,7 +828842,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -828913,7 +828913,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "enriched": true,
   "imageHash": null,
   "imageTried": true,
@@ -829152,7 +829152,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202612/wjDlIYv11797088138_1797088138806.jpg",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/hOxFROrq1798249507_1798249507366.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008384",
   "sources": [
    {
@@ -829164,7 +829164,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830148,7 +830148,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -831021,7 +831021,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -831057,7 +831057,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -833161,7 +833161,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -833465,6 +833465,41 @@
   "verified": true,
   "enriched": true,
   "imageHash": "0eb2d437d0ff0967",
+  "placeChecked": true
+ },
+ {
+  "id": "426657921276",
+  "name": "六盘水·舞蹈剧场《勇敢的心》",
+  "name_th": null,
+  "start": "2027-01-08",
+  "end": "2027-01-08",
+  "venue": "六盘水市凉都大剧院",
+  "city": "六盘水市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥144",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/lU0dLxhm1798090130_1798090130825.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009351",
+  "sources": [
+   {
+    "title": "六盘水·舞蹈剧场《勇敢的心》",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009351",
+    "source": "bilibili会员购",
+    "date": "2026-12-28",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/lU0dLxhm1798090130_1798090130825.jpg"
+   }
+  ],
+  "added": "2026-12-28",
+  "updated": "2026-12-28",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "56eb4dfbd2a684bd",
   "placeChecked": true
  },
  {
@@ -835031,7 +835066,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -835066,7 +835101,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -835101,7 +835136,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -835218,7 +835253,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -836250,7 +836285,7 @@
    }
   ],
   "added": "2026-12-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -839985,7 +840020,7 @@
    "festival"
   ],
   "summary_th": null,
-  "image": "http://www.bing.com/th?id=ONUT.OpP--qOxLignb_baLkP2ng&pid=News",
+  "image": null,
   "official": "https://www.eventpop.me/e/186192",
   "sources": [
    {
@@ -840003,7 +840038,7 @@
   "enriched": true,
   "imageHash": "17abd9b9226e5c98",
   "imageTried": true,
-  "imageFrom": "https://www.khaosod.co.th/pr-news/news_10513373",
+  "imageFrom": null,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.bangkokpost.com/life/travel/3109896/halfmoon-festival-brings-superstar-djs-to-koh-phangan",
   "placeChecked": true,
@@ -842689,7 +842724,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -842880,7 +842915,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843214,7 +843249,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -843522,7 +843557,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202612/dENTz5FH1796626127_1796626127455.jpg",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/WWlyDIaO1796896255_1796896255553.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008651",
   "sources": [
    {
@@ -843611,7 +843646,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -844575,7 +844610,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -844610,7 +844645,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -844684,7 +844719,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -844719,7 +844754,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849530,7 +849565,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i0.hdslb.com/bfs/openplatform/202612/YEPKuXH71797233787_1797233787027.png",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/uEcMKNhh1796981054_1796981054348.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1009163",
   "sources": [
    {
@@ -849848,7 +849883,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850002,7 +850037,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850239,7 +850274,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850313,7 +850348,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850533,7 +850568,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850603,7 +850638,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850674,7 +850709,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850710,7 +850745,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -850781,7 +850816,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851488,7 +851523,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851512,7 +851547,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i0.hdslb.com/bfs/openplatform/202612/fcMoZCGp1796711330_1796711330934.jpg",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202611/Xn4XKpKZ1795760512_1795760512409.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008340",
   "sources": [
    {
@@ -851531,7 +851566,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851717,7 +851752,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851775,7 +851810,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i2.hdslb.com/bfs/openplatform/202612/BY4WIdXK1797257289_1797257289609.png",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/ZbinlXZD1798163911_1798163911265.png",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008975",
   "sources": [
    {
@@ -851794,7 +851829,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851829,7 +851864,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851865,7 +851900,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851901,7 +851936,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -851972,7 +852007,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856790,7 +856825,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856947,7 +856982,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857017,7 +857052,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857148,7 +857183,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857242,7 +857277,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857278,7 +857313,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857399,7 +857434,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857434,7 +857469,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857575,7 +857610,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857611,7 +857646,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857646,7 +857681,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857682,7 +857717,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857718,7 +857753,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857828,7 +857863,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -858761,7 +858796,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -858939,7 +858974,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -858975,7 +859010,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -859011,7 +859046,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -861025,7 +861060,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -861370,7 +861405,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -861687,7 +861722,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -861955,7 +861990,7 @@
    }
   ],
   "added": "2026-12-01",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -862064,7 +862099,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -862100,7 +862135,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -862136,7 +862171,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -862172,7 +862207,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -862428,7 +862463,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -862464,7 +862499,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865459,7 +865494,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865675,7 +865710,7 @@
    }
   ],
   "added": "2026-11-27",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866403,7 +866438,7 @@
    }
   ],
   "added": "2026-11-28",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866707,7 +866742,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866742,7 +866777,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866778,7 +866813,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866814,7 +866849,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866850,7 +866885,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866922,7 +866957,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -866958,7 +866993,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867774,7 +867809,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867810,7 +867845,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867845,7 +867880,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867880,7 +867915,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867916,7 +867951,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868713,7 +868748,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868783,7 +868818,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202612/CbXP15He1797405727_1797405727010.png",
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/yr1Lf5qf1796802395_1796802395259.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008780",
   "sources": [
    {
@@ -868838,7 +868873,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868874,7 +868909,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868910,7 +868945,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868946,7 +868981,7 @@
    }
   ],
   "added": "2026-12-26",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870075,7 +870110,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870148,7 +870183,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870184,7 +870219,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870220,7 +870255,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870291,7 +870326,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870327,7 +870362,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870362,7 +870397,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870398,7 +870433,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870434,7 +870469,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870470,7 +870505,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -870545,7 +870580,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -871020,7 +871055,7 @@
    }
   ],
   "added": "2026-11-12",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -871164,7 +871199,7 @@
    }
   ],
   "added": "2026-11-26",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -871429,7 +871464,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -872999,7 +873034,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874409,7 +874444,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874514,7 +874549,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874550,7 +874585,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874888,7 +874923,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877821,7 +877856,7 @@
    }
   ],
   "added": "2026-12-23",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -907705,7 +907740,7 @@
    "fanmeet"
   ],
   "summary_th": "อีเวนต์พิเศษฉลองครบ 10 ปี Danshi Puripara จัดวันที่ 29 พ.ค. 2027",
-  "image": "https://storage.mantan-web.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/10/09/20261009dog00m200053000a/001.jpg",
+  "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbq_s2PTOySvbKK27XqmRbIDsBmp1w2Mb1lEebozY3KppPeTAnosryqJ4-SdFDBB6OP5x7O4wMK2ovGfN9p2v8nI5ZTshquYBuehFSQrfTEH2dRfsGiSDrsDK6Njnrvd6Q==",
   "official": null,
   "sources": [
    {
@@ -907740,7 +907775,7 @@
   "priceTriedAt": "2026-10-27",
   "placeChecked": true,
   "verified": true,
-  "imageFrom": "https://mantan-web.jp/article/20261009dog00m200053000a.html",
+  "imageFrom": "https://news.yahoo.co.jp/articles/46bc794cefd61cab12e9faf7a7046ee2e02c5016/images/000",
   "imageHash": null
  },
  {
@@ -920434,7 +920469,7 @@
    "concert"
   ],
   "summary_th": "SHIVA จะแสดงคอนเสิร์ตที่สนามซาน ซีโร่ มิлан ในเดือนกรกฎาคม 2027",
-  "image": "https://recensiamomusica.com/wp-content/uploads/2026/12/Shiva.jpeg",
+  "image": "https://tg24.sky.it/assets/images/4d04bb2a1bef6991dacd191760283dd3afc3a172/skytg24/it/spettacolo/musica/2026/12/09/shiva-concerto-milano-san-siro/18-shiva-ipa.jpg?im=Resize,width=1218",
   "official": null,
   "sources": [
    {
@@ -920458,7 +920493,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.allmusicitalia.it/tour/shiva-san-siro-2027-concerto.html",
-  "imageFrom": "https://recensiamomusica.com/shiva-annuncia-il-debutto-a-san-siro-primo-passo-verso-sanremo/",
+  "imageFrom": "https://tg24.sky.it/spettacolo/musica/2026/12/09/shiva-concerto-milano-san-siro",
   "imageHash": null,
   "placeChecked": true
  },
@@ -941836,7 +941871,7 @@
    "fanmeet"
   ],
   "summary_th": "อีเวนต์ฉลองครบ 10 ปีของ Pripara ภาคผู้ชาย มีเพลงใหม่จาก WITH เปิดตัว",
-  "image": "https://s.eximg.jp/exnews/feed/Lisani/2a/Lisani_0000319880/Lisani_0000319880_1.png",
+  "image": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFhNrRI0RUQxg5aFkrX0xDg1_T0wXrbEJjtNGtrf1o9y3xudcUclfbXjZqAvGT8NJnbq_s2PTOySvbKK27XqmRbIDsBmp1w2Mb1lEebozY3KppPeTAnosryqJ4-SdFDBB6OP5x7O4wMK2ovGfN9p2v8nI5ZTshquYBuehFSQrfTEH2dRfsGiSDrsDK6Njnrvd6Q==",
   "official": null,
   "sources": [
    {
@@ -941857,7 +941892,7 @@
   "imageHash": null,
   "imageTriedAt": "2026-12-28",
   "article": "https://natalie.mu/comic/news/693078",
-  "imageFrom": "https://www.excite.co.jp/news/article/Lisani_0000319880/",
+  "imageFrom": "https://news.yahoo.co.jp/articles/46bc794cefd61cab12e9faf7a7046ee2e02c5016/images/000",
   "about_th": "งานนี้เป็นการเฉลิมฉลองครบรอบ 10 ปีของ 'ดานปุริ' (男プリ) จากอนิเมะ PriPara จัดขึ้นเพื่อแฟนคลับที่ชื่นชอบตัวละครชาย จะมีการเผยเพลงใหม่ของกลุ่ม WITH ผ่านภาพยนตร์พิเศษ และกิจกรรมอื่นๆ ที่เกี่ยวข้องกับซีรีส์",
   "highlights_th": [
    "เผยเพลงใหม่ของ WITH ผ่านภาพยนตร์พิเศษ",
@@ -1007538,7 +1007573,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ต Freya Skye ที่ O2 Academy Brixton ลอนดอน",
-  "image": "https://images.bangpremier.com/articleimage/2026_11_11__bssimg_1794416270cropped2403x1562.jpg",
+  "image": "https://images.bangpremier.com/articleimage/2026_10_15__bssimg_1792077670cropped1830x1189.jpg",
   "official": null,
   "sources": [
    {
@@ -1007558,7 +1007593,7 @@
   "article": "https://www.contactmusic.com/story/467/3627487/listen-christmas-has-come-early-for-freya-skye-britain-s-breakout-pop-star-of-2026",
   "placeChecked": true,
   "regionTried": true,
-  "imageFrom": "https://www.contactmusic.com/story/467/3643230/freya-skye-wraps-stars-align-tour-and-reveals-her-debut-album-is-almost-finished-",
+  "imageFrom": "https://www.contactmusic.com/story/467/3627487/listen-christmas-has-come-early-for-freya-skye-britain-s-breakout-pop-star-of-2026",
   "imageHash": null
  },
  {
@@ -1026344,7 +1026379,7 @@
    "lights"
   ],
   "summary_th": "ประเพณีออกพรรษาและแขวนโคมถวายพุทธบูชาที่เจ้าพ่อกู่ช้าง จ.ลำพูน",
-  "image": "https://s359.thaicdn.net/r/1200/630/pagebuilder/25bea592-3c58-4186-a54f-00075a9e0153.jpg",
+  "image": "https://77kaodedai.b-cdn.net/2026/01/07/news-20260107-132640-001-MRSUTTIPONGSETTARANGSRI.webp",
   "official": null,
   "sources": [
    {
@@ -1026362,7 +1026397,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://travel.kapook.com/view304179.html",
-  "imageFrom": "https://travel.kapook.com/view304179.html",
+  "imageFrom": "https://77kaoded.news/07/01/2026/travel/mr-suttipongsettarangsri/59433/",
   "placeChecked": true,
   "imageHash": null,
   "hidden": true,
@@ -1026462,7 +1026497,7 @@
    "concert"
   ],
   "summary_th": "เดอะ แจ็คสันส์ แสดงสดที่ O2 Apollo เมืองแมนเชสเตอร์",
-  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
+  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
   "official": null,
   "sources": [
    {
@@ -1026480,7 +1026515,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
+  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
   "placeChecked": true,
   "imageHash": null
  },
@@ -1029396,7 +1029431,7 @@
    "concert"
   ],
   "summary_th": "เดอะแจ็คสันส์จะแสดงคอนเสิร์ตที่วูล์ฟแฮมป์ตัน",
-  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
+  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
   "official": null,
   "sources": [
    {
@@ -1029413,7 +1029448,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
+  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
   "placeChecked": true,
   "imageHash": null,
   "dateTried": true
@@ -1053046,7 +1053081,7 @@
    "concert"
   ],
   "summary_th": "ฟอล์เอาท์บอยประกาศทัวร์โลก 2027 พร้อมโชว์ที่ลอนดอนสเตเดียม",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/fall-out-boy@2000x1270.jpg",
+  "image": "https://media.timeout.com/images/106465886/image.jpg",
   "official": null,
   "sources": [
    {
@@ -1053070,7 +1053105,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.timeout.com/uk/news/fall-out-boy-uk-tour-2027-dates-presale-prices-111026",
-  "imageFrom": "https://www.nme.com/news/music/fall-out-boy-return-with-intense-single-aces-and-announce-2027-uk-european-and-north-american-twilight-of-the-punks-tour-3975527",
+  "imageFrom": "https://www.timeout.com/uk/news/fall-out-boy-uk-tour-2027-dates-presale-prices-111026",
   "imageHash": null,
   "placeChecked": true,
   "dateTried": true
@@ -1089599,7 +1089634,7 @@
   "enriched": true,
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
-  "article": null,
+  "article": "https://www.qsrmagazine.com/news/wendys-celebrates-second-annual-frosty-day-with-free-frosty-offer-on-november-15/",
   "placeChecked": true,
   "imageFrom": "https://www.yahoo.com/lifestyle/articles/wendy-celebrates-second-annual-frosty-161645643.html",
   "imageHash": "1e9c9b87faae62a1"
@@ -1096628,7 +1096663,7 @@
    "concert"
   ],
   "summary_th": "จังเกิลประกาศชุดโชว์ฤดูร้อน 2027 ในสหราชอาณาจักร",
-  "image": "https://i2-prod.manchestereveningnews.co.uk/article34973949.ece/ALTERNATES/s1200d/1_Jungle-PR-300b3209_Jungle_44A2048_landscape.jpg",
+  "image": "https://www.nme.com/wp-content/uploads/2026/11/jungle@2000x1270.jpg",
   "official": null,
   "sources": [
    {
@@ -1096645,7 +1096680,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
-  "imageFrom": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/jungle-announce-massive-manchester-2027-34973627",
+  "imageFrom": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1098358,7 +1098393,7 @@
   "article": "https://www.chortle.co.uk/news/2026/06/19/60810/ricky_gervais_announces_2026-27_tour_legend?share=pinterest&nb=1",
   "imageFrom": "https://www.oxfordmail.co.uk/news/26806548.celebrities-coming-oxfordshire-2027-including-ricky-gervais/",
   "placeChecked": true,
-  "imageHash": null
+  "imageHash": "6b0370790209fc1d"
  },
  {
   "id": "f5b698380124",
@@ -1098908,7 +1098943,7 @@
    "concert"
   ],
   "summary_th": "วง Echo & The Bunnymen และ Happy Mondays ประกาศทัวร์ร่วมกันปี 2027 ทั่วสหราชอาณาจักร",
-  "image": "https://i2-prod.liverpoolecho.co.uk/article34974403.ece/ALTERNATES/s1200d/0_The-MS-Bank-ArenaKings-DockLiverpoolPic-Andrew-Teebay.jpg",
+  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
   "official": null,
   "sources": [
    {
@@ -1098925,7 +1098960,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.liverpoolecho.co.uk/whats-on/music-nightlife-news/two-music-legends-announce-joint-34974140",
+  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1102752,7 +1102787,7 @@
    "concert"
   ],
   "summary_th": "แฮปปี้ มันเดย์ส์ และ อีโค แอนด์ เดอะ บันนี่เมน ประกาศทัวร์ร่วมกันทั่ว UK ในปี 2027",
-  "image": "https://www.music-news.com/images/news/EchoandtheBunnymen5.jpg",
+  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
   "official": null,
   "sources": [
    {
@@ -1102804,7 +1102839,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.music-news.com/news/Underground/192523/Echo-The-Bunnymen-and-Happy-Mondays-announce-joint-UK-tour",
+  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1104088,7 +1104123,7 @@
    "concert"
   ],
   "summary_th": "อีโค แอนด์ เดอะ บันนีเมนร่วมกับแฮปปี้ มันเดย์ส์ ประกาศทัวร์ 6 วันที่สหราชอาณาจักรในปี 2027",
-  "image": "https://i2-prod.liverpoolecho.co.uk/article34974403.ece/ALTERNATES/s1200d/0_The-MS-Bank-ArenaKings-DockLiverpoolPic-Andrew-Teebay.jpg",
+  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
   "official": null,
   "sources": [
    {
@@ -1104119,7 +1104154,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.liverpoolecho.co.uk/whats-on/music-nightlife-news/two-music-legends-announce-joint-34974140",
+  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1104452,7 +1104487,7 @@
    "concert"
   ],
   "summary_th": "เอโค แอนด์ เดอะ บันนี่เมน ร่วมกับ แฮปปี้ มันเดย์ส์ ประกาศทัวร์ร่วมกันทั่วสหราชอาณาจักร",
-  "image": null,
+  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
   "official": null,
   "sources": [
    {
@@ -1104467,9 +1104502,9 @@
   "updated": "2026-11-28",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-25",
+  "imageTriedAt": "2026-12-28",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.scotsman.com/whats-on/echo-the-bunnymen-happy-mondays-2027-edinburgh-tour-dates-tickets-prices-presales-9378792",
+  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1106031,7 +1106066,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลภาพยนตร์ประจำปีที่ 3 ของเกทเธอส์เบิร์ก",
-  "image": null,
+  "image": "https://s.yimg.com/lo/mysterio/api/b18d02e7fb25fc7d42afee3d96491f28ea61e55d70ce9e914f93617a0e9fe776/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwdvm_articles_310%2Febc605ed437e2d8720418145be2092c6",
   "official": null,
   "sources": [
    {
@@ -1106046,9 +1106081,9 @@
   "updated": "2026-11-28",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-25",
+  "imageTriedAt": "2026-12-28",
   "article": "https://www.somdnews.com/archive/news/gaithersburg-filmmaker-wins-at-three-film-festivals/article_0496e43c-d5f2-56d6-967f-959e44d856de.html",
-  "imageFrom": null,
+  "imageFrom": "https://www.yahoo.com/entertainment/articles/invited-first-ever-gaithersburg-film-215130540.html",
   "placeChecked": true,
   "imageHash": "2029da14251dfb74"
  },
@@ -1114473,7 +1114508,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลเบียร์ฤดูหนาว St. Johns และ NoPo จะจัดขึ้นในเดือนมกราคม 2027",
-  "image": null,
+  "image": "https://s.yimg.com/lo/mysterio/api/19ba375278184af9fd22d25efbbd2fbe8213e689f45ca91420b4d007c9c0451f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkoin_articles_940%2Fa450fafce00a9918a1509a475b3e0546",
   "official": null,
   "sources": [
    {
@@ -1114488,10 +1114523,10 @@
   "updated": "2026-12-01",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-25",
+  "imageTriedAt": "2026-12-28",
   "article": "https://www.koin.com/entertainment-news/nopo-winter-beer-festival-broadway-rave-among-things-to-do-in-portland-this-weekend/",
   "placeChecked": true,
-  "imageFrom": null,
+  "imageFrom": "https://www.yahoo.com/lifestyle/articles/nopo-winter-beer-festival-broadway-153000447.html",
   "imageHash": "56989522bd45d81c"
  },
  {
@@ -1119546,7 +1119581,7 @@
    "expo"
   ],
   "summary_th": "งาน DreamHack ที่ Anaheim รัฐแคลิฟอร์เนีย ในปี 2027",
-  "image": null,
+  "image": "https://bleedingcool.com/wp-content/uploads/2026/11/DreamHack-2027-Locations-2000x1125.jpg",
   "official": null,
   "sources": [
    {
@@ -1119561,7 +1119596,7 @@
   "updated": "2026-12-03",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-25",
+  "imageTriedAt": "2026-12-28",
   "article": "https://bleedingcool.com/games/dreamhack-will-come-to-orlando-return-to-anaheim-in-2027/",
   "imageFrom": "https://bleedingcool.com/games/dreamhack-will-come-to-orlando-return-to-anaheim-in-2027/",
   "imageHash": null,
@@ -1130626,7 +1130661,7 @@
    "museum"
   ],
   "summary_th": "นิทรรศการชุดพระราชินีเอลิซาเบธที่ 2 ณ หอศิลป์พระราชวังบัคกิงแฮม ลอนดอน จนถึง 18 เม.ย. 2027",
-  "image": null,
+  "image": "https://s.yimg.com/lo/mysterio/api/6580e6f9fcba03f15d16215b2bf40082a619b00a4c684757e04e3e667708b45a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2F8761239408dbc5f1c0460de3dfdab73c",
   "official": null,
   "sources": [
    {
@@ -1130641,9 +1130676,9 @@
   "updated": "2026-12-06",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-25",
+  "imageTriedAt": "2026-12-28",
   "article": "https://www.hellomagazine.com/fashion/royal-style/886982/queen-elizabeth-family-heirloom-worn-by-prince-harry-on-display/",
-  "imageFrom": null,
+  "imageFrom": "https://uk.news.yahoo.com/queen-elizabeth-ii-her-life-143032679.html",
   "placeChecked": true,
   "imageHash": "603c9bdf1c07561a"
  },
@@ -1140020,7 +1140055,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลดนตรีฟรี แจมบาลู 2027 จะจัดคอนเสิร์ตฟรีมากกว่า 60 ศิลปินทั่ว 12 สถานที่ในดัลลัส-ฟอร์ทเวิร์ธ",
-  "image": "https://www.ticketnews.com/wp-content/uploads/2026/12/QCNH-Jambaloo_021126-02-justin-ipko-scaled.webp",
+  "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
   "official": "https://jambaloo.live/music-prize-2026/?utm_source=TicketNews&utm_medium=content",
   "sources": [
    {
@@ -1140039,7 +1140074,7 @@
   "imageTried": true,
   "imageTriedAt": "2026-12-28",
   "article": "https://www.dallasobserver.com/music/jambaloo-festival-unveils-its-2027-lineup-and-its-stacked-40741497/",
-  "imageFrom": "https://www.ticketnews.com/2026/12/jambaloo-free-music-festival-lineup-2027/"
+  "imageFrom": "https://www.morningstar.com/news/pr-newswire/20260923da54644/jambaloo-announces-2027-free-week-festival-music-prize-dates"
  },
  {
   "id": "1cc33d4d49d7",
