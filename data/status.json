@@ -1,32 +1,32 @@
 {
- "finishedAt": "2026-12-30T18:42:29.825Z",
+ "finishedAt": "2026-12-31T01:22:21.469Z",
  "runner": "github",
  "total": 22219,
  "upcoming": 8729,
  "added": 0,
- "pending": 28891,
+ "pending": 29300,
  "withDate": 41,
  "withImage": 90,
  "withPrice": 12,
  "ai": {
-  "calls": 1066,
-  "failed": 1066,
+  "calls": 1033,
+  "failed": 1033,
   "quota": [
-   "txc_bd70",
-   "txc_a9b5"
+   "txc_345f",
+   "txc_bd70"
   ],
   "billing": false,
   "billingBy": [],
   "billingText": "",
   "errorSample": {
-   "tenixe": "503: {\"error\":{\"message\":\"The text generation API is temporarily under maintenance. Please try again later.\",\"type\":\"api_error\",\"code\":\"ERR_MAINTENANCE_PUBLIC_T",
+   "tenixe": "402: {\"error\":{\"message\":\"Quota exceeded. Enable overusage or upgrade your plan to continue.\",\"type\":\"insufficient_quota\",\"code\":\"insufficient_quota\",\"param\":nu",
    "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 52,
-    "failed": 52
+    "calls": 19,
+    "failed": 19
    },
    "aiu": {
     "calls": 1014,
@@ -38,10 +38,10 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 41,
+  "failed": 42,
   "billing": 0
  },
  "problems": [
-  "เรียก AI ล้มเหลว 1066/1066 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "เรียก AI ล้มเหลว 1033/1033 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
