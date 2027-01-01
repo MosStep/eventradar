@@ -81006,7 +81006,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": "http://www.bing.com/th?id=ONUT.Jl3UqnGtY8ddlxTGw9NPPA&pid=News",
+  "image": null,
   "official": "https://www.eventpop.me/e/162785",
   "sources": [
    {
@@ -81024,7 +81024,7 @@
   "enriched": true,
   "imageHash": "52b092486c3fa92b",
   "imageTried": true,
-  "imageFrom": "https://mgronline.com/around/detail/9690000122659",
+  "imageFrom": null,
   "imageTriedAt": "2027-01-01",
   "article": "https://thethaiger.com/th/news/1643131/",
   "placeChecked": true,
@@ -457500,7 +457500,7 @@
    "local"
   ],
   "summary_th": "กิจกรรมเตรียมพร้อมเทศกาลตรุษจีนที่พื้นที่ปลูกพีช",
-  "image": "https://ichef.bbci.co.uk/news/1200/branded_thai/1f4a/live/948491f0-9774-11ed-bc01-eb8b9b2b3407.png",
+  "image": "http://www.bing.com/th?id=ONUT.a8TU4m_JRZjTDpOL7n9pGA&pid=News",
   "official": null,
   "sources": [
    {
@@ -457515,10 +457515,11 @@
   "updated": "2026-11-18",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-11-18",
+  "imageTriedAt": "2027-01-01",
   "article": "https://www.bbc.com/thai/articles/cd13p8rgr4no",
-  "imageFrom": "https://www.bbc.com/thai/articles/cd13p8rgr4no",
-  "placeChecked": true
+  "imageFrom": "https://www.sanook.com/news/9916842/",
+  "placeChecked": true,
+  "imageHash": "32b6a55997e99b0b"
  },
  {
   "id": "e5fd8630822a",
@@ -497398,7 +497399,7 @@
    "festival"
   ],
   "summary_th": "เทศกาลดั้งเดิมของชาวพื้นเมืองเฉลิมฉลองเก็บเกี่ยวและสืบทอดวัฒนธรรมที่เขตจางอาน",
-  "image": "https://s.yimg.com/lo/mysterio/api/a26b54cf9b9f6c0f4d288baed5aa85709271c0a2dfa3a49769ad538b5371025c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Fcdns.com.tw%2Fe6167c72f0bcc6d32a034b3d4df4553f.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/de9f3da9bbffe38d76fedca2be859906f2960e81b9734de88dbe464d295ca2b0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fko%2Ftssdnews.com.tw%2F8b03d33b2fdcaab8a99078cf4a1436ed.jpg",
   "official": null,
   "sources": [
    {
@@ -497415,7 +497416,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://n.yam.com/Article/20260815614482",
-  "imageFrom": "https://tw.news.yahoo.com/%E9%95%B7%E5%AE%89%E8%B1%90%E5%B9%B4%E7%A5%AD%E7%99%BB%E5%A0%B4-%E8%88%9E%E5%87%BA%E5%8E%9F%E6%B0%91%E5%8A%9B-121008907.html",
+  "imageFrom": "https://tw.news.yahoo.com/%E5%82%B3%E6%89%BF%E5%8E%9F%E6%B0%91%E6%96%87%E5%8C%96-%E9%95%B7%E5%AE%89%E5%9C%B0%E5%8D%80%E8%B1%90%E5%B9%B4%E7%A5%AD%E7%86%B1%E9%AC%A7%E7%99%BB%E5%A0%B4-113821665.html",
   "placeChecked": true
  },
  {
@@ -699815,7 +699816,7 @@
    "local"
   ],
   "summary_th": "จัดพิธีเปิดเทศกาลส้มและส้มแมนดารินที่ตำบลบัคทอง ปี 2569",
-  "image": "https://www.thaipr.net/wp-content/uploads/2026/12/Feature_Image_ThaiPR.png",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -699830,10 +699831,10 @@
   "updated": "2026-12-05",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-26",
+  "imageTriedAt": "2027-01-01",
   "article": "https://www.thaipr.net/business/3514951",
   "placeChecked": true,
-  "imageFrom": "https://www.thaipr.net/business/3514951"
+  "imageFrom": null
  },
  {
   "id": "9297e8249730",
@@ -768842,7 +768843,7 @@
    "expo"
   ],
   "summary_th": null,
-  "image": null,
+  "image": "http://www.bing.com/th?id=ONUT.bnKfPCihRmiTKLQ7hnSfWQ&pid=News",
   "official": "https://www.eventpop.me/e/184618",
   "sources": [
    {
@@ -768865,9 +768866,9 @@
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
-  "imageHash": "ceb36e0be3045eea",
+  "imageHash": "15e31b62a0911ed1",
   "imageTried": true,
-  "imageFrom": null,
+  "imageFrom": "https://policywatch.thaipbs.or.th/article/education-18",
   "imageTriedAt": "2027-01-01",
   "article": "https://policywatch.thaipbs.or.th/article/education-18",
   "placeChecked": true,
@@ -776371,7 +776372,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -786792,7 +786793,7 @@
    "festival"
   ],
   "summary_th": "งานเคานต์ดาวน์ที่สยามสแควร์ ยาว 11 วัน เข้าชมฟรี",
-  "image": "http://www.bing.com/th?id=ONUT.AqryXkBMxR-xuoKasCAnrg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.gikd89ZEWuzqE_TPY6rFEA&pid=News",
   "official": "https://www.eventpop.me/e/186596",
   "sources": [
    {
@@ -786815,9 +786816,9 @@
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
-  "imageHash": "4364d2c40f47d21e",
+  "imageHash": "040a4f2706e14a1e",
   "imageTried": true,
-  "imageFrom": "https://bangkok-today.com/ais-siam-x-pmcu-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%8F%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B9%80%E0%B8%84%E0%B8%B2%E0%B8%99%E0%B8%95/",
+  "imageFrom": "https://techmx.net/ais-siam-and-pmcu-present-the-siam-square-countdown-party-2027/",
   "imageTriedAt": "2027-01-01",
   "article": "https://www.posttoday.com/pr-news/pr-news/753621",
   "placeChecked": true,
@@ -790560,7 +790561,7 @@
    "market"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202612/0R9hqToM1796627752_1796627752061.jpg",
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/Pjv6LZdL1796367342_1796367342523.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008641",
   "sources": [
    {
@@ -790607,7 +790608,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -813116,7 +813117,7 @@
    "concert"
   ],
   "summary_th": "งานเฉลิมฉลองปีใหม่ 4 วันที่ทะเลสาบฮว่านเกี๋ยม และเทศกาลดนตรีใหญ่ที่เมืองซ็อกซอน ฮานอย",
-  "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/02/1796224938926_1791642838588-779735608230039480-g5043696633176468628-779be44a86f2f68a7f779a2c19281a32-jpg.webp",
+  "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/03/1796287891562_ha-noi-ban-phao-hoa-tai-4-diem-don-nam-moi-2027-1896.png",
   "official": null,
   "sources": [
    {
@@ -813133,8 +813134,9 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/ha-noi-chot-4-tran-dia-ban-phao-hoa-tet-duong-lich-2027",
-  "imageFrom": "https://www.vietnam.vn/th/ha-noi-chot-4-tran-dia-ban-phao-hoa-tet-duong-lich-2027",
-  "placeChecked": true
+  "imageFrom": "https://www.vietnam.vn/th/ha-noi-ban-phao-hoa-tai-4-diem-don-nam-moi-2027",
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "ed0c316a4382",
@@ -825657,7 +825659,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -830420,7 +830422,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/trao-tang-gan-29-300-cuon-sach-cho-thu-vien-cong-dong-tai-5-xa-cua-ha-noi",
   "imageFrom": "https://www.vietnam.vn/th/trao-tang-gan-29-300-cuon-sach-cho-thu-vien-cong-dong-tai-5-xa-cua-ha-noi",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "5146b29e64069130"
  },
  {
   "id": "ecb3bc561a9c",
@@ -830464,7 +830467,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/tp-hcm-to-chuc-dai-nhac-hoi-say-hi-nam-2027-don-nam-moi-ben-song-sai-gon",
   "imageFrom": "https://www.vietnam.vn/th/tp-hcm-to-chuc-dai-nhac-hoi-say-hi-nam-2027-don-nam-moi-ben-song-sai-gon",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "8758f3b814dfd7cc"
  },
  {
   "id": "cb757e6d5101",
@@ -830591,7 +830595,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลดนตรีฤดูหนาวสากลที่เชียงจู (Seogwipo) เปิดตัวปี 2570 ด้วยผลงานของเบโธเฟน",
-  "image": "http://www.bing.com/th?id=ONUT.spyuwjukx9scUV-Ixun_VQ&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.4UQlEu45hOM68QWZWFwOVA&pid=News",
   "official": null,
   "sources": [
    {
@@ -830608,8 +830612,8 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.newsnjeju.com/news/articleView.html?idxno=308199",
-  "imageFrom": "https://www.newsnjeju.com/news/articleView.html?idxno=308199",
-  "imageHash": "31446910f1ff4abf",
+  "imageFrom": "https://www.jejunews.biz/news/articleView.html?idxno=108789",
+  "imageHash": "05bf92c52ad9a0fa",
   "placeChecked": true
  },
  {
@@ -832459,7 +832463,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -832619,7 +832623,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -832725,7 +832729,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -839611,7 +839615,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -839646,7 +839650,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -839681,7 +839685,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -839805,7 +839809,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -840946,7 +840950,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://hololive.hololivepro.com/news/20251208-02-77/",
   "imageFrom": "https://hololive.hololivepro.com/news/20251208-02-77/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "96b6167cf92d822b"
  },
  {
   "id": "c856ab92c166",
@@ -840989,7 +840994,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.manilatimes.net/2026/06/12/tmt-newswire/sienna-spiro-announces-my-house-tour-coming-to-manila-on-january-9-2027/2364019",
   "imageFrom": "https://www.manilatimes.net/2026/06/12/tmt-newswire/sienna-spiro-announces-my-house-tour-coming-to-manila-on-january-9-2027/2364019",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "bde4bc214d98f98c"
  },
  {
   "id": "3f28781b7c1b",
@@ -841062,7 +841068,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.jiji.com/jc/article?k=000003559.000003639&g=prt",
   "imageFrom": "https://prtimes.jp/main/html/rd/p/000000708.000037629.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "ce7f059e7aae22fc"
  },
  {
   "id": "054a4445c425",
@@ -842144,7 +842151,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -845196,7 +845203,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://animeanime.jp/article/2026/12/15/105648.html",
   "imageFrom": "https://animeanime.jp/article/2026/12/15/105648.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "e63d4a0344f82f52"
  },
  {
   "id": "4cd01af85c2d",
@@ -845233,7 +845241,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://prtimes.jp/main/html/rd/p/000000297.000085936.html",
   "imageFrom": "https://prtimes.jp/main/html/rd/p/000000297.000085936.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "3a08ae5691588fd1"
  },
  {
   "id": "b980583ec248",
@@ -848335,7 +848344,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848549,7 +848558,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848584,7 +848593,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848626,7 +848635,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848661,7 +848670,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848696,7 +848705,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -848988,7 +848997,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://prtimes.jp/main/html/rd/p/000001503.000006976.html",
   "imageFrom": "https://prtimes.jp/main/html/rd/p/000001503.000006976.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "0bfff32062bc3c1b"
  },
  {
   "id": "ba74c34bf58a",
@@ -849025,6 +849035,76 @@
   "article": "https://news.dellows.jp/1891756/",
   "imageFrom": "https://news.dellows.jp/1891756/",
   "imageHash": "88bb70769485f014",
+  "placeChecked": true
+ },
+ {
+  "id": "e73f6aa84aff",
+  "name": "上海·原恒星乐队X孤独摇滚SP",
+  "name_th": null,
+  "start": "2027-01-16",
+  "end": "2027-01-16",
+  "venue": "MissMaid Cafe",
+  "city": "上海市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥20",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i0.hdslb.com/bfs/openplatform/202612/HqyuirXX1798696296_1798696296857.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009460",
+  "sources": [
+   {
+    "title": "上海·原恒星乐队X孤独摇滚SP",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009460",
+    "source": "bilibili会员购",
+    "date": "2027-01-01",
+    "image": "https://i0.hdslb.com/bfs/openplatform/202612/HqyuirXX1798696296_1798696296857.jpg"
+   }
+  ],
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "14b0cc573e4a5500",
+  "placeChecked": true
+ },
+ {
+  "id": "4f7f5220a302",
+  "name": "天津·1.16”须芋不寐“粉丝见面会",
+  "name_th": null,
+  "start": "2027-01-16",
+  "end": "2027-01-16",
+  "venue": "嘉礼宴会艺术中心（天津店）",
+  "city": "天津市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥138",
+  "tags": [
+   "anime"
+  ],
+  "summary_th": null,
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/F8nTXeCj1798438897_1798438897426.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009412",
+  "sources": [
+   {
+    "title": "天津·1.16”须芋不寐“粉丝见面会",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009412",
+    "source": "bilibili会员购",
+    "date": "2027-01-01",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202612/F8nTXeCj1798438897_1798438897426.jpg"
+   }
+  ],
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "1ac278d2af4e5fca",
   "placeChecked": true
  },
  {
@@ -849808,7 +849888,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849843,7 +849923,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849917,7 +849997,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849952,7 +850032,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -849988,7 +850068,7 @@
    }
   ],
   "added": "2026-12-28",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855016,7 +855096,7 @@
    }
   ],
   "added": "2026-11-13",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "enriched": true,
   "imageHash": "d5295ebc9d87db8e",
   "placeChecked": true,
@@ -855699,7 +855779,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855773,7 +855853,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855808,7 +855888,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -855993,7 +856073,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856028,7 +856108,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856063,7 +856143,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856098,7 +856178,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856134,7 +856214,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856206,7 +856286,7 @@
    }
   ],
   "added": "2026-12-23",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856241,7 +856321,7 @@
    }
   ],
   "added": "2026-12-25",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -856475,7 +856555,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.daradaily.com/news/167648/read",
   "imageFrom": "https://www.daradaily.com/news/167648/read",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "f88f60ff91b6702c"
  },
  {
   "id": "123a1919fea0",
@@ -856569,7 +856650,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลดนตรีฤดูหนาวนานาชาติเซกวิโป จัดขึ้นวันที่ 23-31 มกราคม 2027 ที่เซกวิโป เกาะเจจู",
-  "image": "http://www.bing.com/th?id=ONUT.spyuwjukx9scUV-Ixun_VQ&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.4UQlEu45hOM68QWZWFwOVA&pid=News",
   "official": null,
   "sources": [
    {
@@ -856593,8 +856674,8 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.newsnjeju.com/news/articleView.html?idxno=308199",
-  "imageFrom": "https://www.newsnjeju.com/news/articleView.html?idxno=308199",
-  "imageHash": "31446910f1ff4abf",
+  "imageFrom": "https://www.jejunews.biz/news/articleView.html?idxno=108789",
+  "imageHash": "05bf92c52ad9a0fa",
   "placeChecked": true
  },
  {
@@ -857455,7 +857536,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857490,7 +857571,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857548,7 +857629,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i0.hdslb.com/bfs/openplatform/202612/ZbinlXZD1798163911_1798163911265.png",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/QOjV0FJe1798685531_1798685531121.png",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008975",
   "sources": [
    {
@@ -857567,7 +857648,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857602,7 +857683,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -857638,7 +857719,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -858657,7 +858738,7 @@
    "concert"
   ],
   "summary_th": null,
-  "image": "https://www.ticketnews.com/wp-content/uploads/2026/12/Reggae-Rise-Up-Florida.jpg",
+  "image": null,
   "official": "https://www.eventpop.me/e/187055",
   "sources": [
    {
@@ -858675,7 +858756,7 @@
   "enriched": true,
   "imageHash": null,
   "imageTried": true,
-  "imageFrom": "https://www.ticketnews.com/2026/12/reggae-rise-up-florida-2027-lineup/",
+  "imageFrom": null,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.ticketnews.com/2026/12/reggae-rise-up-florida-2027-lineup/",
   "placeChecked": true
@@ -859194,6 +859275,42 @@
   "verified": true,
   "enriched": true,
   "imageHash": "139271e4a4f362f8",
+  "placeChecked": true
+ },
+ {
+  "id": "ce94937e4549",
+  "name": "无锡·九州国风动漫",
+  "name_th": null,
+  "start": "2027-01-28",
+  "end": "2027-01-28",
+  "venue": "宜兴氿洲开元名都大酒店",
+  "city": "无锡市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥48",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i2.hdslb.com/bfs/openplatform/202612/XHwF3Mpf1797575814_1797575814459.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009481",
+  "sources": [
+   {
+    "title": "无锡·九州国风动漫",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009481",
+    "source": "bilibili会员购",
+    "date": "2027-01-01",
+    "image": "https://i2.hdslb.com/bfs/openplatform/202612/XHwF3Mpf1797575814_1797575814459.jpg"
+   }
+  ],
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "a342ca677bf22942",
   "placeChecked": true
  },
  {
@@ -860452,7 +860569,7 @@
    }
   ],
   "added": "2026-11-05",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863067,7 +863184,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863102,7 +863219,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863137,7 +863254,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863329,7 +863446,7 @@
    "comic"
   ],
   "summary_th": null,
-  "image": "https://i1.hdslb.com/bfs/openplatform/202612/qgYuiFI21796253831_1796253831667.jpg",
+  "image": "https://i1.hdslb.com/bfs/openplatform/202611/lzRnPVFc1796038451_1796038451378.jpg",
   "official": "https://show.bilibili.com/platform/detail.html?id=1008694",
   "sources": [
    {
@@ -863362,7 +863479,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863554,7 +863671,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863589,7 +863706,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863625,7 +863742,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863660,7 +863777,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863695,7 +863812,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863731,7 +863848,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863766,7 +863883,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863802,7 +863919,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -863948,7 +864065,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -864023,7 +864140,7 @@
    }
   ],
   "added": "2026-12-28",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -864058,7 +864175,7 @@
    }
   ],
   "added": "2026-12-28",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865131,7 +865248,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865167,7 +865284,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -865203,7 +865320,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867324,7 +867441,7 @@
    }
   ],
   "added": "2026-12-02",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -867669,7 +867786,7 @@
    }
   ],
   "added": "2026-12-05",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868547,7 +868664,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868619,7 +868736,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868911,7 +869028,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -868947,7 +869064,7 @@
    }
   ],
   "added": "2026-12-09",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873446,7 +873563,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873481,7 +873598,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873553,7 +873670,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873625,7 +873742,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873661,7 +873778,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873805,7 +873922,7 @@
    }
   ],
   "added": "2026-12-29",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -873846,6 +873963,42 @@
   "verified": true,
   "enriched": true,
   "imageHash": "eb1d89787e29b17f",
+  "placeChecked": true
+ },
+ {
+  "id": "f571b8dae938",
+  "name": "贵州·IL01交织动漫嘉年华",
+  "name_th": null,
+  "start": "2027-02-10",
+  "end": "2027-02-10",
+  "venue": "百鸟河双创园会展中心",
+  "city": "黔南布依族苗族自治州",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥40",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/E7jZSlCf1798303438_1798303438848.png",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009478",
+  "sources": [
+   {
+    "title": "贵州·IL01交织动漫嘉年华",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009478",
+    "source": "bilibili会员购",
+    "date": "2027-01-01",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/E7jZSlCf1798303438_1798303438848.png"
+   }
+  ],
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "fd0ebcbc99dd0a97",
   "placeChecked": true
  },
  {
@@ -874512,7 +874665,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874585,7 +874738,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874656,7 +874809,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -874727,7 +874880,7 @@
    }
   ],
   "added": "2026-12-24",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -875649,7 +875802,7 @@
    }
   ],
   "added": "2026-12-10",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -875721,7 +875874,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -875793,7 +875946,7 @@
    }
   ],
   "added": "2026-12-26",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -875818,7 +875971,7 @@
    "local"
   ],
   "summary_th": "มหกรรมไม้ดอกไม้ประดับ ครั้งที่ 50 ที่เชียงใหม่ วันที่ 12-14 กุมภาพันธ์ 2570",
-  "image": "https://www.thaipr.net/wp-content/uploads/2026/12/Feature_Image_ThaiPR.png",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -875836,7 +875989,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.thaipr.net/general/3125321",
   "imageFrom": "https://www.thaipr.net/general/3125321",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "a23bda617fe6",
@@ -876960,7 +877114,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877033,7 +877187,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877140,7 +877294,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877176,7 +877330,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877212,7 +877366,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877247,7 +877401,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877500,7 +877654,7 @@
    }
   ],
   "added": "2026-12-30",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -877975,7 +878129,7 @@
    }
   ],
   "added": "2026-11-12",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -879364,7 +879518,7 @@
    "festival"
   ],
   "summary_th": "จังหวัดตรังจัดแสดงพลุเฉลิมฉลองเทศกาลตรุษจีนปีแพะ 2027 ที่ 5 สถานที่",
-  "image": "https://ichef.bbci.co.uk/news/1200/branded_thai/1f4a/live/948491f0-9774-11ed-bc01-eb8b9b2b3407.png",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -879381,8 +879535,9 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.bbc.com/thai/articles/cd13p8rgr4no",
-  "imageFrom": "https://www.bbc.com/thai/articles/cd13p8rgr4no",
-  "placeChecked": true
+  "imageFrom": null,
+  "placeChecked": true,
+  "imageHash": "f6d2d3c015874bd2"
  },
  {
   "id": "4807e54ffc14",
@@ -879818,7 +879973,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.sortiraparis.com/th/khaw/wan-ba-sti-y/articles/53977-khbwn-phaherd-thang-thhar-wan-thi-14-krkdakhm-2026-kahndkar-cad-ngan-bn-thnn-ch-xng-se-li-se-hokumitinin",
   "imageFrom": "https://www.sortiraparis.com/th/khaw/wan-ba-sti-y/articles/53977-khbwn-phaherd-thang-thhar-wan-thi-14-krkdakhm-2026-kahndkar-cad-ngan-bn-thnn-ch-xng-se-li-se-hokumitinin",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "34d9984b74b392e8"
  },
  {
   "id": "96ededa7409d",
@@ -880220,7 +880376,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -880262,7 +880418,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nba.com/news/lil-wayne-kaskade-to-headline-all-star-festival",
   "imageFrom": "https://www.nba.com/news/lil-wayne-kaskade-to-headline-all-star-festival",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "7eaa8201333ef732"
  },
  {
   "id": "d21196be08ec",
@@ -881667,7 +881824,7 @@
    }
   ],
   "added": "2026-12-04",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -881702,7 +881859,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -881737,7 +881894,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -881772,7 +881929,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -881854,6 +882011,42 @@
   "updated": "2027-01-01",
   "enriched": true,
   "imageHash": "f678446fc29b0e5f",
+  "placeChecked": true
+ },
+ {
+  "id": "c1405a5b74cb",
+  "name": "麻阳·聆空动漫嘉年华",
+  "name_th": null,
+  "start": "2027-02-20",
+  "end": "2027-02-20",
+  "venue": "麻阳味之源(壹号公馆店)",
+  "city": "怀化市",
+  "country": "CN",
+  "region": null,
+  "online": false,
+  "price_th": "เริ่มต้น ¥19",
+  "tags": [
+   "anime",
+   "comic"
+  ],
+  "summary_th": null,
+  "image": "https://i1.hdslb.com/bfs/openplatform/202612/wtb9AfrU1798426538_1798426538196.jpg",
+  "official": "https://show.bilibili.com/platform/detail.html?id=1009348",
+  "sources": [
+   {
+    "title": "麻阳·聆空动漫嘉年华",
+    "link": "https://show.bilibili.com/platform/detail.html?id=1009348",
+    "source": "bilibili会员购",
+    "date": "2027-01-01",
+    "image": "https://i1.hdslb.com/bfs/openplatform/202612/wtb9AfrU1798426538_1798426538196.jpg"
+   }
+  ],
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "6bc937c3fb23a46c",
   "placeChecked": true
  },
  {
@@ -882613,7 +882806,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://ev.iphonemod.net/porsche-boxster-ev-first-look-2027-debut/",
   "imageFrom": "https://ev.iphonemod.net/porsche-boxster-ev-first-look-2027-debut/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "e63ffd96f68b4332"
  },
  {
   "id": "41a28ae55b37",
@@ -884876,7 +885070,7 @@
    }
   ],
   "added": "2026-12-07",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -884948,7 +885142,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -885164,7 +885358,7 @@
    }
   ],
   "added": "2026-12-23",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -895986,7 +896180,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://car.kapook.com/gallery/279335/922715",
   "imageFrom": "https://car.kapook.com/gallery/279335/922715",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "262f8a41ff9543c6"
  },
  {
   "id": "2d3285c1996f",
@@ -897725,7 +897920,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://exclaim.ca/comedy/article/ali-wong-adds-vancouver-date-to-2026-north-american-tour",
   "imageFrom": "https://www.thestar.com/entertainment/ali-wong-is-a-comedy-juggernaut-in-toronto-adds-fifth-show/article_3f939bbd-6bf2-508b-a162-c264ef4a105f.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "71254ca8790d352e"
  },
  {
   "id": "95953667a870",
@@ -901623,7 +901819,7 @@
    }
   ],
   "added": "2026-12-22",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "imageOfficial": true,
   "verified": true,
   "enriched": true,
@@ -912292,7 +912488,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.news.in.th/news/entertainment/40242",
   "imageFrom": "https://thestandard.co/gmmtv-postpones-jasper-temptation-concert/",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "7fb3d3a28fa6e10d"
  },
  {
   "id": "6d9a9d80df98",
@@ -914409,6 +914606,41 @@
   "imageFrom": "https://www.laprovence.com/article/culture-loisirs/28332801782980/vitalic-annonce-au-festival-electro-le-bon-air-a-marseille-le-dimanche-16-mai-2027",
   "placeChecked": true,
   "imageHash": "86f3bee356d81c9d"
+ },
+ {
+  "id": "ad9e21a50fae",
+  "name": "Implementing MCP Server and Agentic AI Use Case for Developer",
+  "name_th": null,
+  "start": "2027-05-17",
+  "end": "2027-05-19",
+  "venue": "IMC Institute",
+  "city": "Bangkok",
+  "country": "TH",
+  "region": null,
+  "online": false,
+  "price_th": null,
+  "tags": [
+   "expo"
+  ],
+  "summary_th": null,
+  "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/725/large/f4e9e918bc16512cf4d672804284a347a727f76d.png?1796803333",
+  "official": "https://www.eventpop.me/e/185725",
+  "sources": [
+   {
+    "title": "Implementing MCP Server and Agentic AI Use Case for Developer",
+    "link": "https://www.eventpop.me/e/185725",
+    "source": "Eventpop",
+    "date": "2027-01-01",
+    "image": "https://p-u.popcdn.net/event_details/poster_squares/000/185/725/large/f4e9e918bc16512cf4d672804284a347a727f76d.png?1796803333"
+   }
+  ],
+  "added": "2027-01-01",
+  "updated": "2027-01-01",
+  "imageOfficial": true,
+  "verified": true,
+  "enriched": true,
+  "imageHash": "c61bdb04215f990f",
+  "placeChecked": true
  },
  {
   "id": "41b3dd5a5d73",
@@ -937995,7 +938227,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://getnews.jp/archives/3650554",
   "imageFrom": "https://getnews.jp/archives/3650554",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "52bf039cafd9dcb5"
  },
  {
   "id": "818121400c92",
@@ -976828,7 +977061,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลดนตรีที่ไทยเหงียน แจกบัตรฟรี 8,000 ใบ",
-  "image": "https://ichef.bbci.co.uk/news/1200/branded_thai/1f4a/live/948491f0-9774-11ed-bc01-eb8b9b2b3407.png",
+  "image": "https://vovworld.vn/sites/default/files/styles/og_image/public/2026-10/31.10-fms-5.jpg",
   "official": null,
   "sources": [
    {
@@ -976843,9 +977076,9 @@
   "updated": "2026-10-28",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-10-28",
+  "imageTriedAt": "2027-01-01",
   "article": "https://www.bbc.com/thai/articles/cd13p8rgr4no",
-  "imageFrom": "https://www.bbc.com/thai/articles/cd13p8rgr4no",
+  "imageFrom": "https://vovworld.vn/th-TH/khawedn/canghwadelimdngcadnganethskaldntriiaecsewiiydnam-n-emuuexngdaladepnkhrangaerk-2476932.vov5",
   "placeChecked": true,
   "imageHash": "888189792db25b09",
   "dateTried": true
@@ -985927,7 +986160,7 @@
    "edu"
   ],
   "summary_th": "เปิดรับสมัครสอบรับรองคุณสมบัติผู้จัดอีเวนต์และผู้ตัดสินโปเกมอนการ์ดอย่างเป็นทางการ ครั้งที่ 13",
-  "image": "https://www.thaipr.net/wp-content/uploads/2026/12/Feature_Image_ThaiPR.png",
+  "image": null,
   "official": "https://th.portal-pokemon.com",
   "sources": [
    {
@@ -985941,11 +986174,11 @@
   "updated": "2026-10-29",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-29",
+  "imageTriedAt": "2027-01-01",
   "article": "https://www.thaipr.net/business/3656749",
   "imageFrom": "https://www.thaipr.net/business/3656749",
   "placeChecked": true,
-  "imageHash": "8ed29531b55bb65a",
+  "imageHash": null,
   "regionTried": true,
   "dateTried": true,
   "hidden": true,
@@ -1038041,7 +1038274,7 @@
    "concert"
   ],
   "summary_th": "เดอะแจ็คสันส์จะแสดงคอนเสิร์ตที่วูล์ฟแฮมป์ตัน",
-  "image": "https://www.nme.com/wp-content/uploads/2026/06/the_jacksons_live.jpg",
+  "image": "https://s.yimg.com/lo/mysterio/api/7349d222139713920e4f6d447cc3e421c535dd23830063e4e45e8bbfe32ba816/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_309%2Fa22acdfeafee988ae20a2521d69bff74",
   "official": null,
   "sources": [
    {
@@ -1038058,7 +1038291,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
-  "imageFrom": "https://www.nme.com/news/music/the-jacksons-featuring-original-jackson-5-members-announce-2026-uk-tour-3952253",
+  "imageFrom": "https://uk.news.yahoo.com/jacksons-announce-2026-uk-tour-230239772.html",
   "placeChecked": true,
   "imageHash": null,
   "dateTried": true
@@ -1061693,7 +1061926,7 @@
    "concert"
   ],
   "summary_th": "ฟอล์เอาท์บอยประกาศทัวร์โลก 2027 พร้อมโชว์ที่ลอนดอนสเตเดียม",
-  "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/uu54gz1resvkulttlgie.jpg",
+  "image": "https://media.timeout.com/images/106465886/image.jpg",
   "official": null,
   "sources": [
    {
@@ -1061717,7 +1061950,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.timeout.com/uk/news/fall-out-boy-uk-tour-2027-dates-presale-prices-111026",
-  "imageFrom": "https://www.mlb.com/dbacks/press-release/fall-out-boy-announces-2027-twilight-of-the-punks-headline-world-tour-returns-with-highly-anticipated-new-single-aces",
+  "imageFrom": "https://www.timeout.com/uk/news/fall-out-boy-uk-tour-2027-dates-presale-prices-111026",
   "imageHash": null,
   "placeChecked": true,
   "dateTried": true
@@ -1105289,7 +1105522,7 @@
    "concert"
   ],
   "summary_th": "จังเกิลประกาศชุดโชว์ฤดูร้อน 2027 ในสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/jungle@2000x1270.jpg",
+  "image": "https://i2-prod.manchestereveningnews.co.uk/article34973949.ece/ALTERNATES/s1200d/1_Jungle-PR-300b3209_Jungle_44A2048_landscape.jpg",
   "official": null,
   "sources": [
    {
@@ -1105306,7 +1105539,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
-  "imageFrom": "https://www.nme.com/news/music/jungle-announce-huge-run-of-summer-2027-uk-shows-tickets-3976960",
+  "imageFrom": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/jungle-announce-massive-manchester-2027-34973627",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1107569,7 +1107802,7 @@
    "concert"
   ],
   "summary_th": "วง Echo & The Bunnymen และ Happy Mondays ประกาศทัวร์ร่วมกันปี 2027 ทั่วสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://www.music-news.com/images/news/EchoandtheBunnymen5.jpg",
   "official": null,
   "sources": [
    {
@@ -1107586,7 +1107819,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://www.music-news.com/news/Underground/192523/Echo-The-Bunnymen-and-Happy-Mondays-announce-joint-UK-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1111413,7 +1111646,7 @@
    "concert"
   ],
   "summary_th": "แฮปปี้ มันเดย์ส์ และ อีโค แอนด์ เดอะ บันนี่เมน ประกาศทัวร์ร่วมกันทั่ว UK ในปี 2027",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://www.music-news.com/images/news/EchoandtheBunnymen5.jpg",
   "official": null,
   "sources": [
    {
@@ -1111465,7 +1111698,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://www.music-news.com/news/Underground/192523/Echo-The-Bunnymen-and-Happy-Mondays-announce-joint-UK-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1113113,7 +1113346,7 @@
    "concert"
   ],
   "summary_th": "เอโค แอนด์ เดอะ บันนี่เมน ร่วมกับ แฮปปี้ มันเดย์ส์ ประกาศทัวร์ร่วมกันทั่วสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2026/11/echo-bunnymen-happy-mondays@2000x1270.jpg",
+  "image": "https://www.music-news.com/images/news/EchoandtheBunnymen5.jpg",
   "official": null,
   "sources": [
    {
@@ -1113130,7 +1113363,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
-  "imageFrom": "https://www.nme.com/news/music/echo-the-bunnymen-happy-mondays-announce-joint-2027-uk-greatest-hits-tour-3977113",
+  "imageFrom": "https://www.music-news.com/news/Underground/192523/Echo-The-Bunnymen-and-Happy-Mondays-announce-joint-UK-tour",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1118726,7 +1118959,7 @@
    "idol"
   ],
   "summary_th": "คอนเสิร์ตของ EXO-KASE ในปี 2027 ที่มาเก๊า เปิดขายบัตรแล้ว",
-  "image": "https://aphrodite.gmanetwork.com/entertainment/articles/1200_675_63_13-11-2026-1834_-20261113183438.jpg",
+  "image": "https://images.gmanews.tv/webpics/2026/12/eco_2026_12_16_13_27_53.jpg",
   "official": null,
   "sources": [
    {
@@ -1118743,7 +1118976,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.gmanetwork.com/entertainment/showbiznews/exo-kase-to-bring-silent-city-2027-fancon-tour-to-manila/141149/",
-  "imageFrom": "https://www.gmanetwork.com/entertainment/showbiznews/exo-kase-to-bring-silent-city-2027-fancon-tour-to-manila/141149/",
+  "imageFrom": "https://www.gmanetwork.com/news/lifestyle/content/1012797/exo-kase-fancon-in-manila-ticket-prices-seat-plan-announced/story/",
   "placeChecked": true,
   "imageHash": null
  },
@@ -1128219,7 +1128452,7 @@
    "expo"
   ],
   "summary_th": "งาน DreamHack ที่ Anaheim รัฐแคลิฟอร์เนีย ในปี 2027",
-  "image": "https://bleedingcool.com/wp-content/uploads/2026/11/DreamHack-2027-Locations-2000x1125.jpg",
+  "image": "https://storage.ghost.io/c/50/c6/50c61f91-0165-4605-93bc-f8598149e466/content/images/size/w1200/2026/11/DreamHack-2027-Tour-Key-Image.png",
   "official": null,
   "sources": [
    {
@@ -1128236,7 +1128469,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://bleedingcool.com/games/dreamhack-will-come-to-orlando-return-to-anaheim-in-2027/",
-  "imageFrom": "https://bleedingcool.com/games/dreamhack-will-come-to-orlando-return-to-anaheim-in-2027/",
+  "imageFrom": "https://gamingtrend.com/news/dreamhack-announces-2027-global-tour-anaheim-returns-and-orlando-debuts/",
   "imageHash": null,
   "placeChecked": true
  },
@@ -1135094,7 +1135327,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลโอเปราเบิร์กเชียร์ประกาศฤดูกาลซัมเมอร์ 2027",
-  "image": "https://www.broadwayworld.com/bworld1523/assets/img/bww-social-default.jpg",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -1148674,7 +1148907,7 @@
    "concert"
   ],
   "summary_th": "เทศกาลดนตรีฟรี แจมบาลู 2027 จะจัดคอนเสิร์ตฟรีมากกว่า 60 ศิลปินทั่ว 12 สถานที่ในดัลลัส-ฟอร์ทเวิร์ธ",
-  "image": "https://images.contentstack.io/v3/assets/blt4eb669caa7dc65b2/blta7dd42ebdd7b93b8/61899b34a3c7df383578294c/morningstar-og.png",
+  "image": "https://www.ticketnews.com/wp-content/uploads/2026/12/QCNH-Jambaloo_021126-02-justin-ipko-scaled.webp",
   "official": "https://jambaloo.live/music-prize-2026/?utm_source=TicketNews&utm_medium=content",
   "sources": [
    {
@@ -1148693,7 +1148926,7 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.dallasobserver.com/music/jambaloo-festival-unveils-its-2027-lineup-and-its-stacked-40741497/",
-  "imageFrom": "https://www.morningstar.com/news/pr-newswire/20260923da54644/jambaloo-announces-2027-free-week-festival-music-prize-dates"
+  "imageFrom": "https://www.ticketnews.com/2026/12/jambaloo-free-music-festival-lineup-2027/"
  },
  {
   "id": "1cc33d4d49d7",
@@ -1159168,7 +1159401,7 @@
    "idol"
   ],
   "summary_th": "ทัวร์แฟนมีตติ้งของนักแสดงเกาหลี Lee Jong-suk ประจำปี 2570 มีจุดจัดในกรุงเทพฯ และมานิลา",
-  "image": "http://www.bing.com/th?id=ONUT.BVn2IjMnJeL1sFv2QUbLCg&pid=News",
+  "image": "http://www.bing.com/th?id=ONUT.Lcp4KD_iO88Cy_l5W4Z_vQ&pid=News",
   "official": null,
   "sources": [
    {
@@ -1159183,10 +1159416,10 @@
   "updated": "2026-12-31",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-31",
+  "imageTriedAt": "2027-01-01",
   "article": "https://www.korseries.com/lee-jong-suk-announces-2027-fanmeeting-tour-for-my-with-the-royal-invitation/",
-  "imageFrom": "https://www.korseries.com/lee-jong-suk-announces-2027-fanmeeting-tour-for-my-with-the-royal-invitation/",
-  "imageHash": "5df05a8391c92c38",
+  "imageFrom": "https://manilastandard.net/music-concerts/lee-jong-suk-to-return-to-manila-for-fan-meeting-tour",
+  "imageHash": "287bc800fdb92aec",
   "placeSuspect": true
  },
  {
@@ -1160108,7 +1160341,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ตของวง First Aid Kit ที่นิวคาสเซิล ประเทศสหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2022/08/FIRSTAIDKIT_black_highres-Olof-Grind.jpg",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -1160130,11 +1160363,11 @@
   "updated": "2026-12-31",
   "enriched": true,
   "imageTried": true,
-  "imageTriedAt": "2026-12-31",
+  "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/first-aid-kit-announce-2027-visions-of-the-past-uk-ireland-tour-dates-buy-tickets-3972158",
   "imageFrom": "https://www.nme.com/news/music/first-aid-kit-announce-2027-visions-of-the-past-uk-ireland-tour-dates-buy-tickets-3972158",
   "placeChecked": true,
-  "imageHash": "d49cbd52e724067b"
+  "imageHash": null
  },
  {
   "id": "b5ff53931a40",
@@ -1160397,7 +1160630,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/hai-phong-thuc-day-thuong-mai-da-kenh-mo-rong-thi-truong-nong-san-vu-dong-va-san-pham-ocop",
   "imageFrom": "https://www.vietnam.vn/th/hai-phong-thuc-day-thuong-mai-da-kenh-mo-rong-thi-truong-nong-san-vu-dong-va-san-pham-ocop",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "2ceb503f98664258"
  },
  {
   "id": "fd487e687c79",
@@ -1160578,7 +1160812,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/12-doi-tranh-tai-tai-giai-bong-da-thieu-nien-quoc-te-viet-nam-nhat-ban",
   "imageFrom": "https://www.vietnam.vn/th/12-doi-tranh-tai-tai-giai-bong-da-thieu-nien-quoc-te-viet-nam-nhat-ban",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "b7a8d6f1fe854149"
  },
  {
   "id": "ae90606a5d9a",
@@ -1160597,7 +1160832,7 @@
    "national"
   ],
   "summary_th": "จังหวัดลำดงจัดแสดงพลุเฉลิมฉลองเทศกาลตรุษจีนปี 2027 ที่ 18 สถานที่",
-  "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/02/1796224938926_1791642838588-779735608230039480-g5043696633176468628-779be44a86f2f68a7f779a2c19281a32-jpg.webp",
+  "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/14/1797236746580_an-giang-du-kien-ban_2999_1797228543.jpeg",
   "official": null,
   "sources": [
    {
@@ -1160614,8 +1160849,9 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/ha-noi-chot-4-tran-dia-ban-phao-hoa-tet-duong-lich-2027",
-  "imageFrom": "https://www.vietnam.vn/th/ha-noi-chot-4-tran-dia-ban-phao-hoa-tet-duong-lich-2027",
-  "placeChecked": true
+  "imageFrom": "https://www.vietnam.vn/th/an-giang-du-kien-ban-phao-hoa-don-giao-thua-tai-4-dia-diem",
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "6ffd504f156d",
@@ -1160725,7 +1160961,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.thaipr.net/auto/3783019",
   "imageFrom": "https://www.thaipr.net/auto/3783019",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "aaad1eecc4ba3629"
  },
  {
   "id": "bfbe789ef1ae",
@@ -1160835,7 +1161072,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/cong-bo-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027",
   "imageFrom": "https://www.vietnam.vn/th/cong-bo-le-hoi-ca-phe-buon-ma-thuot-lan-thu-10-nam-2027",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "c5af9c68f3888835"
  },
  {
   "id": "9429ec6b39ca",
@@ -1161172,7 +1161410,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.pptvhd36.com/sport/news/273665",
   "imageFrom": "https://www.pptvhd36.com/sport/news/273665",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "2680bac763089d95"
  },
  {
   "id": "1cdd4ac4226d",
@@ -1161302,7 +1161541,7 @@
    "lights"
   ],
   "summary_th": "จังหวัดฮาติ๋งจัดแสดงพลุเฉลิมฉลองปีใหม่จันทรคติปีแพะ 2027 ที่ 3 สถานที่",
-  "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/02/1796224938926_1791642838588-779735608230039480-g5043696633176468628-779be44a86f2f68a7f779a2c19281a32-jpg.webp",
+  "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797422601265_1la1-jpg.webp",
   "official": null,
   "sources": [
    {
@@ -1161319,8 +1161558,9 @@
   "imageTried": true,
   "imageTriedAt": "2027-01-01",
   "article": "https://www.vietnam.vn/th/ha-noi-chot-4-tran-dia-ban-phao-hoa-tet-duong-lich-2027",
-  "imageFrom": "https://www.vietnam.vn/th/ha-noi-chot-4-tran-dia-ban-phao-hoa-tet-duong-lich-2027",
-  "placeChecked": true
+  "imageFrom": "https://www.vietnam.vn/th/nui-ba-den-to-chuc-countdown-ban-phao-hoa-chao-nam-moi-2027",
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "5a24145817b4",
@@ -1161689,7 +1161929,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.detik.com/pop/music/d-8801383/dongker-gaspol-tur-asia-awal-2027-mulai-taipei-sampai-singapura",
   "imageFrom": "https://www.detik.com/pop/music/d-8801383/dongker-gaspol-tur-asia-awal-2027-mulai-taipei-sampai-singapura",
-  "placeSuspect": true
+  "placeSuspect": true,
+  "imageHash": "2d2fd526378577ac"
  },
  {
   "id": "ce9b0e25278d",
@@ -1161725,7 +1161966,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.ad-hoc-news.de/unterhaltung/musik/sienna-spiro-joined-abc-s-jingle-ball-special-on-december-17/70690929",
   "imageFrom": "https://www.ad-hoc-news.de/unterhaltung/musik/sienna-spiro-joined-abc-s-jingle-ball-special-on-december-17/70690929",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "a6c9cf2f05561fc3"
  },
  {
   "id": "3f1464e5ba6d",
@@ -1161863,7 +1162105,7 @@
    "idol"
   ],
   "summary_th": "ลีจองซอกจัดแฟนมีต For My WITH: The Royal Invitation ที่กรุงเทพฯ ในปี 2027",
-  "image": "http://www.bing.com/th?id=ONUT.BVn2IjMnJeL1sFv2QUbLCg&pid=News",
+  "image": "https://i0.wp.com/www.korseries.com/wp-content/uploads/2026/12/2027-Lee-Jong-Suk-Fanmeeting-cover.jpg",
   "official": null,
   "sources": [
    {
@@ -1161881,7 +1162123,7 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.korseries.com/lee-jong-suk-announces-2027-fanmeeting-tour-for-my-with-the-royal-invitation/",
   "imageFrom": "https://www.korseries.com/lee-jong-suk-announces-2027-fanmeeting-tour-for-my-with-the-royal-invitation/",
-  "imageHash": "5df05a8391c92c38",
+  "imageHash": null,
   "placeChecked": true
  },
  {
@@ -1162033,7 +1162275,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.ocregister.com/2026/12/05/olivia-rodrigo-onedirection-hilary-duff-shine-bright-at-kiis-fms-jingle-ball/",
   "imageFrom": "https://www.yahoo.com/entertainment/music/concerts/articles/onerepublic-had-one-condition-play-170942625.html",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "219deaf30a284e02"
  },
  {
   "id": "79b618813b19",
@@ -1162131,7 +1162374,7 @@
    "concert"
   ],
   "summary_th": "คอนเสิร์ตของวง First Aid Kit ที่เมืองวูล์ฟแฮมป์ตัน สหราชอาณาจักร",
-  "image": "https://www.nme.com/wp-content/uploads/2022/08/FIRSTAIDKIT_black_highres-Olof-Grind.jpg",
+  "image": null,
   "official": null,
   "sources": [
    {
@@ -1162149,7 +1162392,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.nme.com/news/music/first-aid-kit-announce-2027-visions-of-the-past-uk-ireland-tour-dates-buy-tickets-3972158",
   "imageFrom": "https://www.nme.com/news/music/first-aid-kit-announce-2027-visions-of-the-past-uk-ireland-tour-dates-buy-tickets-3972158",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": null
  },
  {
   "id": "bab9dc10e74d",
@@ -1162229,7 +1162473,8 @@
   "imageTriedAt": "2027-01-01",
   "article": "https://www.pulse.ng/story/burna-boy-london-stadium-2027-concert-2026080320110335368",
   "imageFrom": "https://www.pulse.ng/story/burna-boy-london-stadium-2027-concert-2026080320110335368",
-  "placeChecked": true
+  "placeChecked": true,
+  "imageHash": "d90c4c3184fdc9e3"
  },
  {
   "id": "9dcf21808226",
