@@ -1,36 +1,40 @@
 {
- "finishedAt": "2027-01-01T01:19:40.746Z",
+ "finishedAt": "2027-01-01T08:50:47.018Z",
  "runner": "github",
- "total": 22337,
- "upcoming": 8820,
- "added": 0,
- "pending": 30997,
- "withDate": 41,
+ "total": 22482,
+ "upcoming": 8650,
+ "added": 9,
+ "pending": 30848,
+ "withDate": 39,
  "withImage": 89,
- "withPrice": 13,
+ "withPrice": 12,
  "ai": {
-  "calls": 1104,
-  "failed": 1104,
+  "calls": 549,
+  "failed": 487,
   "quota": [
    "txc_345f",
-   "txc_bd70"
+   "txc_bd70",
+   "txc_a9b5",
+   "txc_9fec"
   ],
-  "billing": false,
-  "billingBy": [],
-  "billingText": "",
+  "billing": true,
+  "billingBy": [
+   "tenixe"
+  ],
+  "billingText": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0 left until it resets. Turn on Use Credit to pay the rest from your wallet, wait for ",
   "errorSample": {
-   "tenixe": "402: {\"error\":{\"message\":\"Quota exceeded. Enable overusage or upgrade your plan to continue.\",\"type\":\"insufficient_quota\",\"code\":\"insufficient_quota\",\"param\":nu",
+   "tenixe": "402: {\"error\":{\"message\":\"Not enough plan credits for this request: it needs about 0.03 credits and your plan has 0 left until it resets. Turn on Use Credit to ",
    "aiu": "522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <!"
   },
   "keys": 5,
   "providers": {
    "tenixe": {
-    "calls": 18,
-    "failed": 18
+    "calls": 69,
+    "failed": 7
    },
    "aiu": {
-    "calls": 1086,
-    "failed": 1086
+    "calls": 480,
+    "failed": 480
    }
   },
   "down": false,
@@ -38,10 +42,11 @@
  },
  "streak": {
   "rate": 0,
-  "failed": 45,
-  "billing": 0
+  "failed": 46,
+  "billing": 1
  },
  "problems": [
-  "เรียก AI ล้มเหลว 1104/1104 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
+  "คีย์ Tenixe ติดปัญหาค่าใช้จ่าย/ยอดค้างชำระ — ต้องเปลี่ยนคีย์หรือชำระที่ Tenixe",
+  "เรียก AI ล้มเหลว 487/549 ครั้ง (โควตาหมดหรือคีย์ใช้ไม่ได้)"
  ]
 }
